@@ -84,24 +84,39 @@ attribute [legal_auxiliary "身高句的读法未能确定分档时保留判断�
 @[legal_model] def band (interval : Bool) (c : Child) : Band :=
   if c.realName then ageBand c.years else heightBand interval c.numerator c.denominatorPred
 
-@[legal_model] def intervalRule := LegalModel.mk
-  { source := heightText
-    methods := [.systematic]
-    supporting := [⟨ageText, .relatedProvision, "实名分档及制度分流。"⟩]
-    conclusion := "非实名结合相邻两档，将1.2米作为优惠区间下限。"
-    scopeNote := "连续分档为本专题暂用口径，待法学复核，不代表有权解释。"
-    assumptions := ["三档连续覆盖。"]
-    externalFacts := ["实名制、周岁、实际身高。"] }
-  (band true)
+/-- 用同一输入并列计算两种身高读法。实名制下两者都只按周岁分档。 -/
+@[legal_model] def bandRule : LegalModel (Bool → Child → Band) :=
+  ⟨{ source := heightText
+     methods := [.systematic, .literal]
+     supporting := [⟨ageText, .relatedProvision, "实名分档及制度分流。"⟩]
+     conclusion := "非实名时，连续分档以1.2米为下限。严格相等读法保留中间区间票种未定。"
+     scopeNote := "true 为区间读法，false 为相等读法。暂用区间读法，二者均待复核。"
+     assumptions := ["区间读法假定相邻三档连续覆盖。严格读法不据此推定免票。"]
+     externalFacts := ["实名制、周岁、实际身高。"] }, band⟩
 
-@[legal_model] def equalityRule := LegalModel.mk
-  { source := heightText
-    methods := [.literal]
-    supporting := [⟨ageText, .relatedProvision, "实名分档不变。"⟩]
-    conclusion := "若严格限于恰好1.2米，中间开区间不能从本句确定票种。"
-    scopeNote := "严格相等仅作文义对照，未据此推定中间区间免票。"
-    externalFacts := ["实名制、周岁、实际身高。"] }
-  (band false)
+/-- 只比较第12条第3款能否据身高直接确定优惠档，未定不等同于否定购票义务。 -/
+@[legal_model] def heightCandidate (interval : Bool) : Interpretation.Candidate Child where
+  id := if interval then "railway.child.interval" else "railway.child.equality"
+  provisionId := "mot-railway-passenger-2022#12.3"
+  methods := if interval then [.systematic] else [.literal]
+  basis := {
+    kind := .adminNormative
+    sourceTitle := "铁路旅客运输规程"
+    documentNumber := "交通运输部令2022年第37号"
+    effectiveDate := some 20230101
+    scopeNote := if interval then "相邻两档连续覆盖，1.2米为优惠档下限。"
+                 else "仅以明示数值确定优惠档，开区间留待核实。"
+  }
+  status := .unverified
+  applies := fun c => c.realName = false
+  holds := fun c => bandRule.expected interval c = .discount
+
+@[legal_model] def candidateRule : LegalModel (Bool → Interpretation.Candidate Child) :=
+  ⟨{ source := heightText
+     methods := [.systematic, .literal]
+     conclusion := "非实名身高优惠档的两种解释均登记为未完成核查。"
+     scopeNote := "依据同一段原文并列对照，未将任一读法当作有权解释。" },
+    heightCandidate⟩
 
 /-- 一名持票成年人实际携带的低档儿童。两组互斥，分别计不单独占席和单独占席者。
 返回可免人数上限和用足名额后应购优惠票人数。 -/
@@ -254,6 +269,19 @@ theorem open_interval (y n p : Nat) (lo : 1200 * (p+1) < n) (hi : n < 1500 * (p+
   rw [escort_iff]
   simp [band, heightBand, Nat.not_lt_of_ge (Nat.le_of_lt lo), Nat.not_le_of_lt hi, Nat.ne_of_gt lo, hi]
 
+/-- 对同一非实名制旅客，只有开区间内两个候选对能否直接确定优惠档给出不同结果。 -/
+theorem candidate_difference_iff (y n p : Nat) :
+    let c : Child := ⟨false,y,n,p⟩
+    ((heightCandidate true).holds c ∧ ¬(heightCandidate false).holds c) ↔
+      1200 * (p+1) < n ∧ n < 1500 * (p+1) := by
+  change (band true ⟨false,y,n,p⟩ = .discount ∧ band false ⟨false,y,n,p⟩ ≠ .discount) ↔ _
+  constructor
+  · rintro ⟨h, hn⟩
+    exact (readings_differ_iff y n p).mp (fun eq => hn (eq.symm.trans h))
+  · rintro ⟨lo, hi⟩
+    obtain ⟨h, ok, _⟩ := open_interval y n p lo hi
+    exact ⟨ok, by rw [h]; decide⟩
+
 theorem free_iff (i : Bool) (c : Child) (a s u : FactStatus) :
     ticket i c a s u = .freeAllowed ↔ band i c = .checkCarriage ∧
       a = .established ∧ s = .negated ∧ u = .negated := by
@@ -363,10 +391,15 @@ theorem pending_exception (c : Child)
 
 /- 按发布页顺序核对各判断所引的条款，防止同名规则错引。 -/
 example :
-    [escortRule.reading.source, ageRule.reading.source, intervalRule.reading.source,
-     equalityRule.reading.source, comparisonRule.reading.source, allocationRule.reading.source,
+    [escortRule.reading.source, ageRule.reading.source, bandRule.reading.source,
+     candidateRule.reading.source, comparisonRule.reading.source, allocationRule.reading.source,
      procedureRule.reading.source].map (fun s => (s.provision.article, s.provision.paragraph)) =
     [(12,"1"), (12,"2"), (12,"3"), (12,"3"), (12,"4"), (12,"4"), (13,"1")] := by decide
+
+example : (candidateRule.expected true).status = .unverified ∧
+    (candidateRule.expected false).status = .unverified ∧
+    bandRule.expected true ⟨false,5,1300,0⟩ = .discount ∧
+    bandRule.expected false ⟨false,5,1300,0⟩ = .unresolved := by decide
 
 /- 合成回归例。已有通勤例外也不免除六岁儿童的优惠票义务。 -/
 example : escort ⟨true,6,1500,0⟩ .established .negated = .negated ∧
