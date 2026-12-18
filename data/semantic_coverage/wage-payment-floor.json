@@ -1,0 +1,92 @@
+[
+  {
+    "law_id": "cn_06_010",
+    "article": "46",
+    "module": "CnLaw.Semantics.Social.WagePaymentFloor.WageGuarantees",
+    "theorem": "CnLaw.Semantics.Social.WagePaymentFloor.WageGuarantees.equal_pay_iff"
+  },
+  {
+    "law_id": "cn_06_010",
+    "article": "46",
+    "module": "CnLaw.Semantics.Social.WagePaymentFloor.WageGuarantees",
+    "theorem": "CnLaw.Semantics.Social.WagePaymentFloor.WageGuarantees.equal_pay_boundaries"
+  },
+  {
+    "law_id": "cn_06_010",
+    "article": "48",
+    "module": "CnLaw.Semantics.Social.WagePaymentFloor.WageGuarantees",
+    "theorem": "CnLaw.Semantics.Social.WagePaymentFloor.WageGuarantees.procedure_boundaries"
+  },
+  {
+    "law_id": "cn_06_010",
+    "article": "48",
+    "module": "CnLaw.Semantics.Social.WagePaymentFloor.WageGuarantees",
+    "theorem": "CnLaw.Semantics.Social.WagePaymentFloor.WageGuarantees.procedure_unknown"
+  },
+  {
+    "law_id": "cn_06_010",
+    "article": "48",
+    "module": "CnLaw.Semantics.Social.WagePaymentFloor.WageGuarantees",
+    "theorem": "CnLaw.Semantics.Social.WagePaymentFloor.WageGuarantees.minimum_wage_strict_iff"
+  },
+  {
+    "law_id": "cn_06_010",
+    "article": "48",
+    "module": "CnLaw.Semantics.Social.WagePaymentFloor.WageGuarantees",
+    "theorem": "CnLaw.Semantics.Social.WagePaymentFloor.WageGuarantees.minimum_wage_boundaries"
+  },
+  {
+    "law_id": "cn_06_010",
+    "article": "50",
+    "module": "CnLaw.Semantics.Social.WagePaymentFloor.WageGuarantees",
+    "theorem": "CnLaw.Semantics.Social.WagePaymentFloor.WageGuarantees.payment_violation_iff"
+  },
+  {
+    "law_id": "cn_06_010",
+    "article": "50",
+    "module": "CnLaw.Semantics.Social.WagePaymentFloor.WageGuarantees",
+    "theorem": "CnLaw.Semantics.Social.WagePaymentFloor.WageGuarantees.payment_form_boundaries"
+  },
+  {
+    "law_id": "cn_06_010",
+    "article": "50",
+    "module": "CnLaw.Semantics.Social.WagePaymentFloor.WageGuarantees",
+    "theorem": "CnLaw.Semantics.Social.WagePaymentFloor.WageGuarantees.payment_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_06_010",
+    "article": "51",
+    "module": "CnLaw.Semantics.Social.WagePaymentFloor.WageGuarantees",
+    "theorem": "CnLaw.Semantics.Social.WagePaymentFloor.WageGuarantees.paid_leave_scope_iff"
+  },
+  {
+    "law_id": "cn_06_010",
+    "article": "51",
+    "module": "CnLaw.Semantics.Social.WagePaymentFloor.WageGuarantees",
+    "theorem": "CnLaw.Semantics.Social.WagePaymentFloor.WageGuarantees.paid_leave_boundaries"
+  },
+  {
+    "law_id": "cn_06_010",
+    "article": "51",
+    "module": "CnLaw.Semantics.Social.WagePaymentFloor.WageGuarantees",
+    "theorem": "CnLaw.Semantics.Social.WagePaymentFloor.WageGuarantees.paid_leave_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_06_010",
+    "article": "91",
+    "module": "CnLaw.Semantics.Social.WagePaymentFloor.WageGuarantees",
+    "theorem": "CnLaw.Semantics.Social.WagePaymentFloor.WageGuarantees.remedy_trigger_iff"
+  },
+  {
+    "law_id": "cn_06_010",
+    "article": "91",
+    "module": "CnLaw.Semantics.Social.WagePaymentFloor.WageGuarantees",
+    "theorem": "CnLaw.Semantics.Social.WagePaymentFloor.WageGuarantees.remedy_damages_track_trigger"
+  },
+  {
+    "law_id": "cn_06_010",
+    "article": "91",
+    "module": "CnLaw.Semantics.Social.WagePaymentFloor.WageGuarantees",
+    "theorem": "CnLaw.Semantics.Social.WagePaymentFloor.WageGuarantees.remedy_boundaries"
+  }
+]
