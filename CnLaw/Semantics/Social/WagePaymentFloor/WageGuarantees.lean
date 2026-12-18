@@ -30,12 +30,26 @@ theorem equal_pay_iff (sameWork unjustifiedDifference : FactStatus) :
       sameWork = .established ∧ unjustifiedDifference = .established :=
   FactStatus.and_eq_established_iff sameWork unjustifiedDifference
 
+theorem equal_pay_negated_iff (sameWork unjustifiedDifference : FactStatus) :
+    equalPay.expected sameWork unjustifiedDifference = .negated ↔
+      sameWork = .negated ∨ unjustifiedDifference = .negated := by
+  cases sameWork <;> cases unjustifiedDifference <;> decide
+
+theorem equal_pay_undetermined_iff (sameWork unjustifiedDifference : FactStatus) :
+    equalPay.expected sameWork unjustifiedDifference = .undetermined ↔
+      sameWork ≠ .negated ∧ unjustifiedDifference ≠ .negated ∧
+        (sameWork = .undetermined ∨ unjustifiedDifference = .undetermined) := by
+  cases sameWork <;> cases unjustifiedDifference <;> decide
+
 theorem equal_pay_boundaries :
     equalPay.expected .established .established = .established ∧
     equalPay.expected .negated .established = .negated ∧
     equalPay.expected .established .negated = .negated ∧
     equalPay.expected .undetermined .established = .undetermined ∧
-    equalPay.expected .established .undetermined = .undetermined := by
+    equalPay.expected .established .undetermined = .undetermined ∧
+    equalPay.expected .negated .undetermined = .negated ∧
+    equalPay.expected .undetermined .negated = .negated ∧
+    equalPay.expected .undetermined .undetermined = .undetermined := by
   decide
 
 @[legal_model, legal_non_action] inductive WageAuthority where
@@ -78,8 +92,30 @@ theorem procedure_boundaries (a : WageAuthority) :
 
 theorem procedure_unknown :
     wageStandardProcedure.expected none .established = .undetermined ∧
-    wageStandardProcedure.expected none .negated = .undetermined := by
+    wageStandardProcedure.expected none .negated = .undetermined ∧
+    wageStandardProcedure.expected none .undetermined = .undetermined := by
   decide
+
+theorem procedure_established_iff (setter : Option WageAuthority) (filed : FactStatus) :
+    wageStandardProcedure.expected setter filed = .established ↔
+      setter.isSome = true ∧ filed = .negated := by
+  cases setter with
+  | none => cases filed <;> decide
+  | some a => cases a <;> cases filed <;> decide
+
+theorem procedure_negated_iff (setter : Option WageAuthority) (filed : FactStatus) :
+    wageStandardProcedure.expected setter filed = .negated ↔
+      setter.isSome = true ∧ filed = .established := by
+  cases setter with
+  | none => cases filed <;> decide
+  | some a => cases a <;> cases filed <;> decide
+
+theorem procedure_undetermined_iff (setter : Option WageAuthority) (filed : FactStatus) :
+    wageStandardProcedure.expected setter filed = .undetermined ↔
+      setter = none ∨ filed = .undetermined := by
+  cases setter with
+  | none => cases filed <;> decide
+  | some a => cases a <;> cases filed <;> decide
 
 /-- 第48条第2款：实付工资低于当地有效最低工资标准即违反；等于或高于标准不违反。 -/
 @[legal_model] def minimumWage : LegalModel (Option (Nat × Nat) → FactStatus) :=
@@ -99,15 +135,36 @@ theorem minimum_wage_strict_iff (standard paid : Nat) :
     minimumWage.expected (some (standard, paid)) = .established ↔ paid < standard := by
   by_cases h : paid < standard <;> simp [minimumWage, FactStatus.ofBool, h]
 
+theorem minimum_wage_negated_iff (standard paid : Nat) :
+    minimumWage.expected (some (standard, paid)) = .negated ↔ ¬ paid < standard := by
+  by_cases h : paid < standard <;> simp [minimumWage, FactStatus.ofBool, h]
+
+theorem minimum_wage_undetermined_iff :
+    minimumWage.expected none = .undetermined := rfl
+
+theorem minimum_wage_not_below (standard paid : Nat) (h : standard ≤ paid) :
+    minimumWage.expected (some (standard, paid)) = .negated := by
+  simp [minimumWage, FactStatus.ofBool, Nat.not_lt.mpr h]
+
+theorem minimum_wage_trichotomy (standard paid : Nat) :
+    (minimumWage.expected (some (standard, paid)) = .established ↔ paid < standard) ∧
+    (minimumWage.expected (some (standard, paid)) = .negated ↔ ¬ paid < standard) ∧
+    (minimumWage.expected none = .undetermined) :=
+  ⟨minimum_wage_strict_iff standard paid, minimum_wage_negated_iff standard paid, rfl⟩
+
 theorem minimum_wage_boundaries (standard : Nat) :
     minimumWage.expected (some (standard, standard)) = .negated ∧
     minimumWage.expected (some (standard, standard + 1)) = .negated ∧
+    minimumWage.expected (some (standard, standard + 2)) = .negated ∧
     minimumWage.expected (some (standard + 1, standard)) = .established ∧
+    minimumWage.expected (some (standard + 2, standard)) = .established ∧
     minimumWage.expected none = .undetermined := by
   have h1 : ¬ standard < standard := by omega
   have h2 : ¬ standard + 1 < standard := by omega
+  have h2' : ¬ standard + 2 < standard := by omega
   have h3 : standard < standard + 1 := by omega
-  simp [minimumWage, FactStatus.ofBool, h1, h2, h3]
+  have h3' : standard < standard + 2 := by omega
+  simp [minimumWage, FactStatus.ofBool, h1, h2, h2', h3, h3']
 
 /-- 第50条：货币形式、按月支付、支付本人三项形式，以及不得克扣、不得无故拖欠两项禁止。 -/
 @[legal_model] def wagePayment :
@@ -135,8 +192,21 @@ theorem payment_unknown_boundaries :
     wagePayment.expected (.undetermined, .established, .established, .negated, .negated) = .undetermined ∧
     wagePayment.expected (.established, .established, .established, .undetermined, .negated) = .undetermined ∧
     wagePayment.expected (.negated, .undetermined, .established, .negated, .negated) = .established ∧
-    wagePayment.expected (.established, .established, .established, .negated, .undetermined) = .undetermined := by
+    wagePayment.expected (.established, .established, .established, .negated, .undetermined) = .undetermined ∧
+    wagePayment.expected (.established, .established, .established, .undetermined, .undetermined) = .undetermined ∧
+    wagePayment.expected (.undetermined, .undetermined, .undetermined, .undetermined, .undetermined) = .undetermined := by
   decide
+
+theorem payment_negated_iff (c m w d a : FactStatus) :
+    wagePayment.expected (c, m, w, d, a) = .negated ↔
+      c = .established ∧ m = .established ∧ w = .established ∧ d = .negated ∧ a = .negated := by
+  cases c <;> cases m <;> cases w <;> cases d <;> cases a <;> decide
+
+theorem payment_undetermined_iff (c m w d a : FactStatus) :
+    wagePayment.expected (c, m, w, d, a) = .undetermined ↔
+      c ≠ .negated ∧ m ≠ .negated ∧ w ≠ .negated ∧ d ≠ .established ∧ a ≠ .established ∧
+        (c = .undetermined ∨ m = .undetermined ∨ w = .undetermined ∨ d = .undetermined ∨ a = .undetermined) := by
+  cases c <;> cases m <;> cases w <;> cases d <;> cases a <;> decide
 
 theorem payment_violation_iff (c m w d a : FactStatus) :
     wagePayment.expected (c, m, w, d, a) = .established ↔
@@ -161,18 +231,60 @@ theorem paid_leave_scope_iff (h m s : FactStatus) :
       h = .established ∨ m = .established ∨ s = .established := by
   cases h <;> cases m <;> cases s <;> decide
 
+theorem paid_leave_obligation_iff (h m s paid : FactStatus) :
+    (paidLeave.expected h m s paid).1 = .established ↔
+      h = .established ∨ m = .established ∨ s = .established := by
+  cases h <;> cases m <;> cases s <;> cases paid <;> decide
+
+theorem paid_leave_obligation_negated_iff (h m s paid : FactStatus) :
+    (paidLeave.expected h m s paid).1 = .negated ↔
+      h = .negated ∧ m = .negated ∧ s = .negated := by
+  cases h <;> cases m <;> cases s <;> cases paid <;> decide
+
+theorem paid_leave_obligation_undetermined_iff (h m s paid : FactStatus) :
+    (paidLeave.expected h m s paid).1 = .undetermined ↔
+      h ≠ .established ∧ m ≠ .established ∧ s ≠ .established ∧
+        (h = .undetermined ∨ m = .undetermined ∨ s = .undetermined) := by
+  cases h <;> cases m <;> cases s <;> cases paid <;> decide
+
+theorem paid_leave_obligation_independent_of_payment (h m s p q : FactStatus) :
+    (paidLeave.expected h m s p).1 = (paidLeave.expected h m s q).1 := rfl
+
+theorem paid_leave_violation_established_iff (h m s paid : FactStatus) :
+    (paidLeave.expected h m s paid).2 = .established ↔
+      (h = .established ∨ m = .established ∨ s = .established) ∧ paid = .negated := by
+  cases h <;> cases m <;> cases s <;> cases paid <;> decide
+
+theorem paid_leave_violation_negated_iff (h m s paid : FactStatus) :
+    (paidLeave.expected h m s paid).2 = .negated ↔
+      (h = .negated ∧ m = .negated ∧ s = .negated) ∨ paid = .established := by
+  cases h <;> cases m <;> cases s <;> cases paid <;> decide
+
+theorem paid_leave_violation_undetermined_iff (h m s paid : FactStatus) :
+    (paidLeave.expected h m s paid).2 = .undetermined ↔
+      ¬ (h = .negated ∧ m = .negated ∧ s = .negated) ∧ paid ≠ .established ∧
+        ((h ≠ .established ∧ m ≠ .established ∧ s ≠ .established ∧
+            (h = .undetermined ∨ m = .undetermined ∨ s = .undetermined)) ∨
+          paid = .undetermined) := by
+  cases h <;> cases m <;> cases s <;> cases paid <;> decide
+
 theorem paid_leave_boundaries :
     paidLeave.expected .established .negated .negated .negated = (.established, .established) ∧
     paidLeave.expected .negated .established .negated .negated = (.established, .established) ∧
     paidLeave.expected .negated .negated .established .negated = (.established, .established) ∧
     paidLeave.expected .negated .negated .negated .negated = (.negated, .negated) ∧
     paidLeave.expected .established .negated .negated .established = (.established, .negated) ∧
-    paidLeave.expected .established .negated .negated .undetermined = (.established, .undetermined) := by
+    paidLeave.expected .established .negated .negated .undetermined = (.established, .undetermined) ∧
+    paidLeave.expected .negated .established .negated .established = (.established, .negated) ∧
+    paidLeave.expected .negated .negated .established .established = (.established, .negated) ∧
+    paidLeave.expected .negated .established .negated .undetermined = (.established, .undetermined) := by
   decide
 
 theorem paid_leave_unknown_boundaries :
     paidLeave.expected .undetermined .negated .negated .negated = (.undetermined, .undetermined) ∧
-    paidLeave.expected .undetermined .negated .negated .established = (.undetermined, .negated) := by
+    paidLeave.expected .undetermined .negated .negated .established = (.undetermined, .negated) ∧
+    paidLeave.expected .negated .undetermined .negated .negated = (.undetermined, .undetermined) ∧
+    paidLeave.expected .negated .negated .undetermined .negated = (.undetermined, .undetermined) := by
   decide
 
 /-- 第91条：四项侵害情形任一成立，劳动行政部门即应责令支付工资报酬、经济补偿；赔偿金为可并处的裁量。 -/
@@ -198,6 +310,17 @@ theorem remedy_trigger_iff (a b c d : FactStatus) :
       a = .established ∨ b = .established ∨ c = .established ∨ d = .established := by
   cases a <;> cases b <;> cases c <;> cases d <;> decide
 
+theorem remedy_trigger_negated_iff (a b c d : FactStatus) :
+    (wageRemedies.expected a b c d).1 = .negated ↔
+      a = .negated ∧ b = .negated ∧ c = .negated ∧ d = .negated := by
+  cases a <;> cases b <;> cases c <;> cases d <;> decide
+
+theorem remedy_trigger_undetermined_iff (a b c d : FactStatus) :
+    (wageRemedies.expected a b c d).1 = .undetermined ↔
+      a ≠ .established ∧ b ≠ .established ∧ c ≠ .established ∧ d ≠ .established ∧
+        (a = .undetermined ∨ b = .undetermined ∨ c = .undetermined ∨ d = .undetermined) := by
+  cases a <;> cases b <;> cases c <;> cases d <;> decide
+
 theorem remedy_damages_track_trigger (a b c d : FactStatus) :
     (wageRemedies.expected a b c d).2 = (wageRemedies.expected a b c d).1 := rfl
 
@@ -207,7 +330,9 @@ theorem remedy_boundaries :
     wageRemedies.expected .negated .negated .established .negated = (.established, .established) ∧
     wageRemedies.expected .negated .negated .negated .established = (.established, .established) ∧
     wageRemedies.expected .negated .negated .negated .negated = (.negated, .negated) ∧
-    wageRemedies.expected .negated .undetermined .negated .negated = (.undetermined, .undetermined) := by
+    wageRemedies.expected .negated .undetermined .negated .negated = (.undetermined, .undetermined) ∧
+    wageRemedies.expected .established .undetermined .negated .negated = (.established, .established) ∧
+    wageRemedies.expected .undetermined .undetermined .negated .negated = (.undetermined, .undetermined) := by
   decide
 
 -- 核对容易错挂的条款位置。
