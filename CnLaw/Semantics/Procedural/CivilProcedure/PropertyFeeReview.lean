@@ -104,6 +104,7 @@ theorem appeal_withdrawal (x : Option Nat) (xs : List (Option Nat)) :
   cases x <;> rfl
 
 /-- 全额以十万分之一元表示。折半后每整分对应原始单位 2000 个。 -/
+@[legal_auxiliary "将十万分之一元折半后换算成整分的整除条件，用于第二档费用证明。"]
 theorem whole_fen_iff (units : Nat) :
     (∃ n : Nat, yuan units / 2 = (n : Rat) / 100) ↔ 2000 ∣ units := by
   constructor
