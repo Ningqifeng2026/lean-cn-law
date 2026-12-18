@@ -116,6 +116,7 @@ theorem unequal_blocks_all (rank : List ExactRat) (a b : ExactRat)
   intro x hx
   exact hne (ExactRat.eqv_trans (ExactRat.eqv_symm (hx.2.2 a ha)) (hx.2.2 b hb))
 
+@[legal_auxiliary "非空有限有理数列有最小元，用于证明补差条件的可达性。"]
 private theorem minimum_exists (rank : List ExactRat) (hne : rank ≠ []) :
     ∃ x ∈ rank, ∀ y ∈ rank, x.le y := by
   induction rank with
