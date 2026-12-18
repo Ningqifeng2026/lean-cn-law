@@ -183,7 +183,7 @@ theorem public_free_service_unknown_boundaries :
        "国家农业技术推广机构以外的单位及科技人员以技术转让、技术服务、技术承包、技术咨询和技术入股等形式提供农业技术的，可以实行有偿服务，其合法收入和植物新品种、农业技术专利等知识产权受法律保护。进行农业技术转让、技术服务、技术承包、技术咨询和技术入股，当事人各方应当订立合同，约定各自的权利和义务。"⟩
      methods := [.literal]
      conclusion := "国家农业技术推广机构以外的单位及科技人员以技术转让、技术服务、技术承包、技术咨询或者技术入股等形式提供农业技术的，可以实行有偿服务，当事人各方应当订立合同约定各自权利义务。"
-     scopeNote := "只核第24条第2款两项后果的触发：主体属于国家农业技术推广机构以外的单位或科技人员，且采取五种形式之一；不判断合同效力、合法收入与知识产权的具体范围。“可以实行有偿服务”是许可而非义务，也不等于禁止无偿。"
+     scopeNote := "只核第24条第2款两项后果的触发：主体属于国家农业技术推广机构以外的单位或科技人员，且采取五种形式之一；不判断合同效力、合法收入与知识产权的具体范围。“可以实行有偿服务”是许可而非义务，也不等于禁止无偿。第二句“当事人各方应当订立合同”未重复写出主体，本模型按与第一句同一主体（国家农业技术推广机构以外的单位及科技人员）连续读取；该解释选择待法学复核。"
      externalFacts := [
        "提供农业技术的主体属于国家农业技术推广机构以外的单位或科技人员的事实",
        "以技术转让、技术服务、技术承包、技术咨询或者技术入股等形式提供农业技术的事实"
@@ -217,6 +217,12 @@ theorem paid_extension_contract_iff (nonPublic form : FactStatus) :
 theorem paid_extension_contract_negated_iff (nonPublic form : FactStatus) :
     (paidExtension.expected nonPublic form).contractRequired = .negated ↔
       nonPublic = .negated ∨ form = .negated := by
+  cases nonPublic <;> cases form <;> decide
+
+theorem paid_extension_contract_undetermined_iff (nonPublic form : FactStatus) :
+    (paidExtension.expected nonPublic form).contractRequired = .undetermined ↔
+      (nonPublic ≠ .negated ∧ form ≠ .negated) ∧
+        (nonPublic = .undetermined ∨ form = .undetermined) := by
   cases nonPublic <;> cases form <;> decide
 
 theorem paid_extension_boundaries :
@@ -360,6 +366,16 @@ theorem institution_duty_rectification_undetermined_iff (failDuty : FactStatus) 
 theorem institution_duty_discipline_iff (failDuty : FactStatus) :
     (institutionDutyLiability.expected failDuty).discipline = .established ↔
       failDuty = .established := by
+  cases failDuty <;> decide
+
+theorem institution_duty_discipline_negated_iff (failDuty : FactStatus) :
+    (institutionDutyLiability.expected failDuty).discipline = .negated ↔
+      failDuty = .negated := by
+  cases failDuty <;> decide
+
+theorem institution_duty_discipline_undetermined_iff (failDuty : FactStatus) :
+    (institutionDutyLiability.expected failDuty).discipline = .undetermined ↔
+      failDuty = .undetermined := by
   cases failDuty <;> decide
 
 theorem institution_duty_boundaries :
@@ -514,6 +530,19 @@ theorem extension_funds_discipline_undetermined_iff (intercept divert crime : Fa
 theorem extension_funds_criminal_iff (intercept divert crime : FactStatus) :
     (extensionFundsLiability.expected intercept divert crime).criminalLiability = .established ↔
       (intercept = .established ∨ divert = .established) ∧ crime = .established := by
+  cases intercept <;> cases divert <;> cases crime <;> decide
+
+theorem extension_funds_criminal_negated_iff (intercept divert crime : FactStatus) :
+    (extensionFundsLiability.expected intercept divert crime).criminalLiability = .negated ↔
+      (intercept = .negated ∧ divert = .negated) ∨ crime = .negated := by
+  cases intercept <;> cases divert <;> cases crime <;> decide
+
+theorem extension_funds_criminal_undetermined_iff (intercept divert crime : FactStatus) :
+    (extensionFundsLiability.expected intercept divert crime).criminalLiability = .undetermined ↔
+      ¬(intercept = .negated ∧ divert = .negated) ∧ crime ≠ .negated ∧
+        (((intercept ≠ .established ∧ divert ≠ .established) ∧
+            (intercept = .undetermined ∨ divert = .undetermined)) ∨
+          crime = .undetermined) := by
   cases intercept <;> cases divert <;> cases crime <;> decide
 
 theorem extension_funds_each_ground_sufficient :
