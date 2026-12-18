@@ -87,6 +87,17 @@ theorem fraud_gain_criminal_iff (deceive gain loss crime : FactStatus) :
       deceive = .established ∧ gain = .established ∧ crime = .established := by
   cases deceive <;> cases gain <;> cases loss <;> cases crime <;> decide
 
+theorem fraud_gain_criminal_negated_iff (deceive gain loss crime : FactStatus) :
+    (fraudGain.expected deceive gain loss crime).criminalLiability = .negated ↔
+      deceive = .negated ∨ gain = .negated ∨ crime = .negated := by
+  cases deceive <;> cases gain <;> cases loss <;> cases crime <;> decide
+
+theorem fraud_gain_criminal_undetermined_iff (deceive gain loss crime : FactStatus) :
+    (fraudGain.expected deceive gain loss crime).criminalLiability = .undetermined ↔
+      deceive ≠ .negated ∧ gain ≠ .negated ∧ crime ≠ .negated ∧
+        (deceive = .undetermined ∨ gain = .undetermined ∨ crime = .undetermined) := by
+  cases deceive <;> cases gain <;> cases loss <;> cases crime <;> decide
+
 theorem fraud_gain_rectification_boundaries :
     (fraudGain.expected .established .established .established .established).rectification = .established ∧
     (fraudGain.expected .established .established .negated .negated).rectification = .established ∧
@@ -164,14 +175,53 @@ theorem service_deceit_revocation_iff (falseInfo collusion serious loss crime : 
       (falseInfo = .established ∨ collusion = .established) ∧ serious = .established := by
   cases falseInfo <;> cases collusion <;> cases serious <;> cases loss <;> cases crime <;> decide
 
+theorem service_deceit_revocation_negated_iff (falseInfo collusion serious loss crime : FactStatus) :
+    (serviceDeceit.expected falseInfo collusion serious loss crime).licenseRevocation = .negated ↔
+      (falseInfo = .negated ∧ collusion = .negated) ∨ serious = .negated := by
+  cases falseInfo <;> cases collusion <;> cases serious <;> cases loss <;> cases crime <;> decide
+
+theorem service_deceit_revocation_undetermined_iff (falseInfo collusion serious loss crime : FactStatus) :
+    (serviceDeceit.expected falseInfo collusion serious loss crime).licenseRevocation = .undetermined ↔
+      ¬(falseInfo = .negated ∧ collusion = .negated) ∧ serious ≠ .negated ∧
+        ((falseInfo ≠ .established ∧ collusion ≠ .established ∧
+            (falseInfo = .undetermined ∨ collusion = .undetermined)) ∨
+          serious = .undetermined) := by
+  cases falseInfo <;> cases collusion <;> cases serious <;> cases loss <;> cases crime <;> decide
+
 theorem service_deceit_civil_iff (falseInfo collusion serious loss crime : FactStatus) :
     (serviceDeceit.expected falseInfo collusion serious loss crime).civilDamages = .established ↔
       (falseInfo = .established ∨ collusion = .established) ∧ loss = .established := by
   cases falseInfo <;> cases collusion <;> cases serious <;> cases loss <;> cases crime <;> decide
 
+theorem service_deceit_civil_negated_iff (falseInfo collusion serious loss crime : FactStatus) :
+    (serviceDeceit.expected falseInfo collusion serious loss crime).civilDamages = .negated ↔
+      (falseInfo = .negated ∧ collusion = .negated) ∨ loss = .negated := by
+  cases falseInfo <;> cases collusion <;> cases serious <;> cases loss <;> cases crime <;> decide
+
+theorem service_deceit_civil_undetermined_iff (falseInfo collusion serious loss crime : FactStatus) :
+    (serviceDeceit.expected falseInfo collusion serious loss crime).civilDamages = .undetermined ↔
+      ¬(falseInfo = .negated ∧ collusion = .negated) ∧ loss ≠ .negated ∧
+        ((falseInfo ≠ .established ∧ collusion ≠ .established ∧
+            (falseInfo = .undetermined ∨ collusion = .undetermined)) ∨
+          loss = .undetermined) := by
+  cases falseInfo <;> cases collusion <;> cases serious <;> cases loss <;> cases crime <;> decide
+
 theorem service_deceit_criminal_iff (falseInfo collusion serious loss crime : FactStatus) :
     (serviceDeceit.expected falseInfo collusion serious loss crime).criminalLiability = .established ↔
       (falseInfo = .established ∨ collusion = .established) ∧ crime = .established := by
+  cases falseInfo <;> cases collusion <;> cases serious <;> cases loss <;> cases crime <;> decide
+
+theorem service_deceit_criminal_negated_iff (falseInfo collusion serious loss crime : FactStatus) :
+    (serviceDeceit.expected falseInfo collusion serious loss crime).criminalLiability = .negated ↔
+      (falseInfo = .negated ∧ collusion = .negated) ∨ crime = .negated := by
+  cases falseInfo <;> cases collusion <;> cases serious <;> cases loss <;> cases crime <;> decide
+
+theorem service_deceit_criminal_undetermined_iff (falseInfo collusion serious loss crime : FactStatus) :
+    (serviceDeceit.expected falseInfo collusion serious loss crime).criminalLiability = .undetermined ↔
+      ¬(falseInfo = .negated ∧ collusion = .negated) ∧ crime ≠ .negated ∧
+        ((falseInfo ≠ .established ∧ collusion ≠ .established ∧
+            (falseInfo = .undetermined ∨ collusion = .undetermined)) ∨
+          crime = .undetermined) := by
   cases falseInfo <;> cases collusion <;> cases serious <;> cases loss <;> cases crime <;> decide
 
 theorem service_deceit_revocation_requires_serious (falseInfo collusion loss crime : FactStatus) :
@@ -212,6 +262,17 @@ theorem service_deceit_unknown_boundaries :
 theorem service_secret_leak_iff (stateSecret commercialSecret : FactStatus) :
     (serviceSecretLeak.expected stateSecret commercialSecret) = .established ↔
       stateSecret = .established ∨ commercialSecret = .established := by
+  cases stateSecret <;> cases commercialSecret <;> decide
+
+theorem service_secret_leak_negated_iff (stateSecret commercialSecret : FactStatus) :
+    (serviceSecretLeak.expected stateSecret commercialSecret) = .negated ↔
+      stateSecret = .negated ∧ commercialSecret = .negated := by
+  cases stateSecret <;> cases commercialSecret <;> decide
+
+theorem service_secret_leak_undetermined_iff (stateSecret commercialSecret : FactStatus) :
+    (serviceSecretLeak.expected stateSecret commercialSecret) = .undetermined ↔
+      stateSecret ≠ .established ∧ commercialSecret ≠ .established ∧
+        (stateSecret = .undetermined ∨ commercialSecret = .undetermined) := by
   cases stateSecret <;> cases commercialSecret <;> decide
 
 theorem service_secret_leak_boundaries :
@@ -276,6 +337,19 @@ theorem supervision_criminal_iff (abuse neglect favoritism crime : FactStatus) :
         crime = .established := by
   cases abuse <;> cases neglect <;> cases favoritism <;> cases crime <;> decide
 
+theorem supervision_criminal_negated_iff (abuse neglect favoritism crime : FactStatus) :
+    (supervisionAbuse.expected abuse neglect favoritism crime).criminalLiability = .negated ↔
+      (abuse = .negated ∧ neglect = .negated ∧ favoritism = .negated) ∨ crime = .negated := by
+  cases abuse <;> cases neglect <;> cases favoritism <;> cases crime <;> decide
+
+theorem supervision_criminal_undetermined_iff (abuse neglect favoritism crime : FactStatus) :
+    (supervisionAbuse.expected abuse neglect favoritism crime).criminalLiability = .undetermined ↔
+      ¬(abuse = .negated ∧ neglect = .negated ∧ favoritism = .negated) ∧ crime ≠ .negated ∧
+        ((abuse ≠ .established ∧ neglect ≠ .established ∧ favoritism ≠ .established ∧
+            (abuse = .undetermined ∨ neglect = .undetermined ∨ favoritism = .undetermined)) ∨
+          crime = .undetermined) := by
+  cases abuse <;> cases neglect <;> cases favoritism <;> cases crime <;> decide
+
 theorem supervision_boundaries :
     (supervisionAbuse.expected .established .negated .negated .negated).discipline = .established ∧
     (supervisionAbuse.expected .negated .negated .negated .established).discipline = .negated ∧
@@ -335,9 +409,31 @@ theorem encroachment_fine_available_iff (means encroach crime : FactStatus) :
       means = .established ∧ encroach = .established := by
   cases means <;> cases encroach <;> cases crime <;> decide
 
+theorem encroachment_fine_available_negated_iff (means encroach crime : FactStatus) :
+    (encroachment.expected means encroach crime).fineAvailable = .negated ↔
+      means = .negated ∨ encroach = .negated := by
+  cases means <;> cases encroach <;> cases crime <;> decide
+
+theorem encroachment_fine_available_undetermined_iff (means encroach crime : FactStatus) :
+    (encroachment.expected means encroach crime).fineAvailable = .undetermined ↔
+      means ≠ .negated ∧ encroach ≠ .negated ∧
+        (means = .undetermined ∨ encroach = .undetermined) := by
+  cases means <;> cases encroach <;> cases crime <;> decide
+
 theorem encroachment_criminal_iff (means encroach crime : FactStatus) :
     (encroachment.expected means encroach crime).criminalLiability = .established ↔
       means = .established ∧ encroach = .established ∧ crime = .established := by
+  cases means <;> cases encroach <;> cases crime <;> decide
+
+theorem encroachment_criminal_negated_iff (means encroach crime : FactStatus) :
+    (encroachment.expected means encroach crime).criminalLiability = .negated ↔
+      means = .negated ∨ encroach = .negated ∨ crime = .negated := by
+  cases means <;> cases encroach <;> cases crime <;> decide
+
+theorem encroachment_criminal_undetermined_iff (means encroach crime : FactStatus) :
+    (encroachment.expected means encroach crime).criminalLiability = .undetermined ↔
+      means ≠ .negated ∧ encroach ≠ .negated ∧ crime ≠ .negated ∧
+        (means = .undetermined ∨ encroach = .undetermined ∨ crime = .undetermined) := by
   cases means <;> cases encroach <;> cases crime <;> decide
 
 theorem encroachment_boundaries :
@@ -412,6 +508,22 @@ theorem employee_breach_criminal_iff (leakSecret unauthorizedTransfer postDepart
     (employeeBreach.expected leakSecret unauthorizedTransfer postDeparture loss crime).criminalLiability = .established ↔
       (leakSecret = .established ∨ unauthorizedTransfer = .established ∨
         postDeparture = .established) ∧ crime = .established := by
+  cases leakSecret <;> cases unauthorizedTransfer <;> cases postDeparture <;> cases loss <;> cases crime <;> decide
+
+theorem employee_breach_criminal_negated_iff (leakSecret unauthorizedTransfer postDeparture loss crime : FactStatus) :
+    (employeeBreach.expected leakSecret unauthorizedTransfer postDeparture loss crime).criminalLiability = .negated ↔
+      (leakSecret = .negated ∧ unauthorizedTransfer = .negated ∧ postDeparture = .negated) ∨
+        crime = .negated := by
+  cases leakSecret <;> cases unauthorizedTransfer <;> cases postDeparture <;> cases loss <;> cases crime <;> decide
+
+theorem employee_breach_criminal_undetermined_iff (leakSecret unauthorizedTransfer postDeparture loss crime : FactStatus) :
+    (employeeBreach.expected leakSecret unauthorizedTransfer postDeparture loss crime).criminalLiability = .undetermined ↔
+      ¬(leakSecret = .negated ∧ unauthorizedTransfer = .negated ∧ postDeparture = .negated) ∧
+        crime ≠ .negated ∧
+        ((leakSecret ≠ .established ∧ unauthorizedTransfer ≠ .established ∧ postDeparture ≠ .established ∧
+            (leakSecret = .undetermined ∨ unauthorizedTransfer = .undetermined ∨
+              postDeparture = .undetermined)) ∨
+          crime = .undetermined) := by
   cases leakSecret <;> cases unauthorizedTransfer <;> cases postDeparture <;> cases loss <;> cases crime <;> decide
 
 theorem employee_breach_boundaries :
