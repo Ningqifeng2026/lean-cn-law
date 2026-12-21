@@ -253,6 +253,54 @@
   },
   {
     "law_id": "cn_04_069",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.VaccineAdministration.BatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.VaccineAdministration.BatchRelease.art26_exempt_duty_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.VaccineAdministration.BatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.VaccineAdministration.BatchRelease.art26_exempt_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.VaccineAdministration.BatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.VaccineAdministration.BatchRelease.art26_exempt_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.VaccineAdministration.BatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.VaccineAdministration.BatchRelease.art26_exempt_violation_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.VaccineAdministration.BatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.VaccineAdministration.BatchRelease.art26_exempt_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.VaccineAdministration.BatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.VaccineAdministration.BatchRelease.art26_exempt_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.VaccineAdministration.BatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.VaccineAdministration.BatchRelease.art26_exempt_table"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.VaccineAdministration.BatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.VaccineAdministration.BatchRelease.art26_exempt_general_agree"
+  },
+  {
+    "law_id": "cn_04_069",
     "article": "29",
     "module": "CnLaw.Semantics.Administrative.VaccineAdministration.BatchRelease",
     "theorem": "CnLaw.Semantics.Administrative.VaccineAdministration.BatchRelease.art29_batch_duty_iff"
