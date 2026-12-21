@@ -281,6 +281,15 @@ theorem art45Core_both_required (b h : FactStatus) :
       b = .established ∧ h = .established := by
   cases b <;> cases h <;> decide
 
+/-- 第45条第2款取值与两要件状态的完整等式：只有两要件同时确认时输出核心数据档，
+其余全部状态组合（含只确认其一、明确否定与未确认）一律不输出罚款。 -/
+theorem art45Core_exact (b h : FactStatus) :
+    art45CorePenalty.expected b h =
+      match b, h with
+      | .established, .established => some coreBand
+      | _, _ => none := by
+  cases b <;> cases h <;> rfl
+
 theorem art45Core_no_individual_fine :
     art45CorePenalty.expected .established .established = some coreBand ∧
     coreBand.person = none := by
