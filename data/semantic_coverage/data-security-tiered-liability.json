@@ -69,6 +69,12 @@
     "law_id": "cn_05_061",
     "article": "45",
     "module": "CnLaw.Semantics.Economic.DataSecurityTieredLiability.TieredLiability",
+    "theorem": "CnLaw.Semantics.Economic.DataSecurityTieredLiability.TieredLiability.art45Core_exact"
+  },
+  {
+    "law_id": "cn_05_061",
+    "article": "45",
+    "module": "CnLaw.Semantics.Economic.DataSecurityTieredLiability.TieredLiability",
     "theorem": "CnLaw.Semantics.Economic.DataSecurityTieredLiability.TieredLiability.art45Core_no_individual_fine"
   },
   {
