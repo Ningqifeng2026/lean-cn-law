@@ -31,6 +31,12 @@
   },
   {
     "law_id": "cn_05_061",
+    "article": "30",
+    "module": "CnLaw.Semantics.Economic.DataSecurityTieredLiability.TieredLiability",
+    "theorem": "CnLaw.Semantics.Economic.DataSecurityTieredLiability.TieredLiability.riskAssessmentScope_four_profiles"
+  },
+  {
+    "law_id": "cn_05_061",
     "article": "31",
     "module": "CnLaw.Semantics.Economic.DataSecurityTieredLiability.TieredLiability",
     "theorem": "CnLaw.Semantics.Economic.DataSecurityTieredLiability.TieredLiability.exportRoute_cii"
@@ -124,6 +130,24 @@
     "article": "27",
     "module": "CnLaw.Semantics.Economic.DataSecurityTieredLiability.TieredLiability",
     "theorem": "CnLaw.Semantics.Economic.DataSecurityTieredLiability.TieredLiability.importantCatalog_true_duties"
+  },
+  {
+    "law_id": "cn_05_061",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.DataSecurityTieredLiability.TieredLiability",
+    "theorem": "CnLaw.Semantics.Economic.DataSecurityTieredLiability.TieredLiability.importantDataScope_eq_catalog"
+  },
+  {
+    "law_id": "cn_05_061",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.DataSecurityTieredLiability.TieredLiability",
+    "theorem": "CnLaw.Semantics.Economic.DataSecurityTieredLiability.TieredLiability.importantDataScope_iff"
+  },
+  {
+    "law_id": "cn_05_061",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.DataSecurityTieredLiability.TieredLiability",
+    "theorem": "CnLaw.Semantics.Economic.DataSecurityTieredLiability.TieredLiability.importantDataScope_four_profiles"
   },
   {
     "law_id": "cn_05_061",
