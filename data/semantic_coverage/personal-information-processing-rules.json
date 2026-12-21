@@ -147,37 +147,37 @@
     "law_id": "cn_05_064",
     "article": "18",
     "module": "CnLaw.Semantics.Economic.PersonalInformation.ProcessingRules",
-    "theorem": "CnLaw.Semantics.PersonalInformation.ProcessingRules.art18_exemption_duty_iff"
+    "theorem": "CnLaw.Semantics.PersonalInformation.ProcessingRules.art18_exemption_available_iff"
   },
   {
     "law_id": "cn_05_064",
     "article": "18",
     "module": "CnLaw.Semantics.Economic.PersonalInformation.ProcessingRules",
-    "theorem": "CnLaw.Semantics.PersonalInformation.ProcessingRules.art18_exemption_duty_negated_iff"
+    "theorem": "CnLaw.Semantics.PersonalInformation.ProcessingRules.art18_exemption_available_negated_iff"
   },
   {
     "law_id": "cn_05_064",
     "article": "18",
     "module": "CnLaw.Semantics.Economic.PersonalInformation.ProcessingRules",
-    "theorem": "CnLaw.Semantics.PersonalInformation.ProcessingRules.art18_exemption_duty_undetermined_iff"
+    "theorem": "CnLaw.Semantics.PersonalInformation.ProcessingRules.art18_exemption_available_undetermined_iff"
   },
   {
     "law_id": "cn_05_064",
     "article": "18",
     "module": "CnLaw.Semantics.Economic.PersonalInformation.ProcessingRules",
-    "theorem": "CnLaw.Semantics.PersonalInformation.ProcessingRules.art18_exemption_violation_iff"
+    "theorem": "CnLaw.Semantics.PersonalInformation.ProcessingRules.art18_exemption_not_applicable_iff"
   },
   {
     "law_id": "cn_05_064",
     "article": "18",
     "module": "CnLaw.Semantics.Economic.PersonalInformation.ProcessingRules",
-    "theorem": "CnLaw.Semantics.PersonalInformation.ProcessingRules.art18_exemption_violation_negated_iff"
+    "theorem": "CnLaw.Semantics.PersonalInformation.ProcessingRules.art18_exemption_not_applicable_negated_iff"
   },
   {
     "law_id": "cn_05_064",
     "article": "18",
     "module": "CnLaw.Semantics.Economic.PersonalInformation.ProcessingRules",
-    "theorem": "CnLaw.Semantics.PersonalInformation.ProcessingRules.art18_exemption_violation_undetermined_iff"
+    "theorem": "CnLaw.Semantics.PersonalInformation.ProcessingRules.art18_exemption_not_applicable_undetermined_iff"
   },
   {
     "law_id": "cn_05_064",

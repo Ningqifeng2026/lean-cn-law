@@ -214,71 +214,76 @@ theorem art17_rules_unknown_boundaries :
     (art17Rules.expected .undetermined .undetermined).dutyApplies = .undetermined := by
   decide
 
-/-- 第18条第1款：法定保密或者不需要告知情形下不告知的边界。 -/
+/-- 第18条第1款：法定保密或者不需要告知情形下，本款例外是否可援引的边界（本模型不单独认定违反）。 -/
 @[legal_model] structure Art18ExemptionOutcome where
-  /-- 未告知时法定保密或者不需要告知情形的边界成立。 -/
-  dutyApplies : FactStatus
-  /-- 未告知第17条第1款规定事项且不存在法定应当保密或者不需要告知情形。 -/
-  violated : FactStatus
+  /-- 未告知第17条第1款规定事项且存在法定应当保密或者不需要告知情形，本款例外可援引。 -/
+  exemptionAvailable : FactStatus
+  /-- 未告知第17条第1款规定事项而法定情形明确否定，本款例外不适用（不等于本款单独成立违反，违反须回到第17条第1款告知义务判断）。 -/
+  exemptionNotApplicable : FactStatus
 
 @[legal_model] def art18Exemption :
     LegalModel (FactStatus → FactStatus → Art18ExemptionOutcome) :=
   ⟨{ source := ⟨⟨.registered "cn_05_064", "2021-11-01", 18, "1"⟩,
        "个人信息处理者处理个人信息，有法律、行政法规规定应当保密或者不需要告知的情形的，可以不向个人告知前条第一款规定的事项。"⟩
      methods := [.literal]
-     conclusion := "未向个人告知第17条第1款规定事项（`doesNotInformArticle17Items`）时，存在法律、行政法规规定应当保密或者不需要告知情形（`confidentialityOrNoNoticeRequiredByLaw`）的，不违反第18条第1款；该情形明确否定的，违反第18条第1款成立；未告知且该情形未定时未定。"
-     scopeNote := "只核第18条第1款不告知第17条第1款规定事项的法定例外边界。是否未告知前条第一款规定事项、是否存在法律、行政法规规定应当保密或者不需要告知的情形作为外部事实提供；第17条第1款告知义务本体不在本模型重复；第18条第2款紧急情况后的及时告知不在本模型展开；法律责任条款不在本模型展开。"
+     conclusion := "未向个人告知第17条第1款规定事项（`doesNotInformArticle17Items`）时，存在法律、行政法规规定应当保密或者不需要告知情形（`confidentialityOrNoNoticeRequiredByLaw`）的，第18条第1款例外可援引（`exemptionAvailable`）成立、例外不适用（`exemptionNotApplicable`）否定；该情形明确否定的，例外可援引否定、例外不适用成立；未告知且该情形未定时，例外可援引与例外不适用均未定，尚待补证。本模型只界定该项例外是否可援引，不以第18条第1款直接认定违反；第17条第1款告知义务是否违反由第17条第1款模型判断。"
+     scopeNote := "只核第18条第1款法定保密或者不需要告知情形这一例外是否可援引的边界，不单独产出违反第18条第1款或者第17条第1款的结论。是否未告知前条第一款规定事项、是否存在法律、行政法规规定应当保密或者不需要告知的情形作为外部事实提供；第17条第1款告知义务本体及其违反判断不在本模型重复；第18条第2款紧急情况下无法及时告知后的及时告知不在本模型展开；法律责任条款不在本模型展开。"
      externalFacts := [
        "未向个人告知第17条第1款规定事项",
        "存在法律、行政法规规定应当保密或者不需要告知的情形"
      ] },
    fun doesNotInformArticle17Items confidentialityOrNoNoticeRequiredByLaw =>
-     { dutyApplies := doesNotInformArticle17Items
-       violated := doesNotInformArticle17Items.and confidentialityOrNoNoticeRequiredByLaw.not }⟩
+     { exemptionAvailable := doesNotInformArticle17Items.and confidentialityOrNoNoticeRequiredByLaw
+       exemptionNotApplicable := doesNotInformArticle17Items.and confidentialityOrNoNoticeRequiredByLaw.not }⟩
 
-theorem art18_exemption_duty_iff (doesNotInformArticle17Items confidentialityOrNoNoticeRequiredByLaw : FactStatus) :
-    (art18Exemption.expected doesNotInformArticle17Items confidentialityOrNoNoticeRequiredByLaw).dutyApplies = .established ↔
-      doesNotInformArticle17Items = .established := by
+theorem art18_exemption_available_iff (doesNotInformArticle17Items confidentialityOrNoNoticeRequiredByLaw : FactStatus) :
+    (art18Exemption.expected doesNotInformArticle17Items confidentialityOrNoNoticeRequiredByLaw).exemptionAvailable = .established ↔
+      doesNotInformArticle17Items = .established ∧ confidentialityOrNoNoticeRequiredByLaw = .established := by
   cases doesNotInformArticle17Items <;> cases confidentialityOrNoNoticeRequiredByLaw <;> decide
 
-theorem art18_exemption_duty_negated_iff (doesNotInformArticle17Items confidentialityOrNoNoticeRequiredByLaw : FactStatus) :
-    (art18Exemption.expected doesNotInformArticle17Items confidentialityOrNoNoticeRequiredByLaw).dutyApplies = .negated ↔
-      doesNotInformArticle17Items = .negated := by
+theorem art18_exemption_available_negated_iff (doesNotInformArticle17Items confidentialityOrNoNoticeRequiredByLaw : FactStatus) :
+    (art18Exemption.expected doesNotInformArticle17Items confidentialityOrNoNoticeRequiredByLaw).exemptionAvailable = .negated ↔
+      doesNotInformArticle17Items = .negated ∨ confidentialityOrNoNoticeRequiredByLaw = .negated := by
   cases doesNotInformArticle17Items <;> cases confidentialityOrNoNoticeRequiredByLaw <;> decide
 
-theorem art18_exemption_duty_undetermined_iff (doesNotInformArticle17Items confidentialityOrNoNoticeRequiredByLaw : FactStatus) :
-    (art18Exemption.expected doesNotInformArticle17Items confidentialityOrNoNoticeRequiredByLaw).dutyApplies = .undetermined ↔
-      doesNotInformArticle17Items = .undetermined := by
+theorem art18_exemption_available_undetermined_iff (doesNotInformArticle17Items confidentialityOrNoNoticeRequiredByLaw : FactStatus) :
+    (art18Exemption.expected doesNotInformArticle17Items confidentialityOrNoNoticeRequiredByLaw).exemptionAvailable = .undetermined ↔
+      doesNotInformArticle17Items ≠ .negated ∧ confidentialityOrNoNoticeRequiredByLaw ≠ .negated ∧
+        (doesNotInformArticle17Items = .undetermined ∨ confidentialityOrNoNoticeRequiredByLaw = .undetermined) := by
   cases doesNotInformArticle17Items <;> cases confidentialityOrNoNoticeRequiredByLaw <;> decide
 
-theorem art18_exemption_violation_iff (doesNotInformArticle17Items confidentialityOrNoNoticeRequiredByLaw : FactStatus) :
-    (art18Exemption.expected doesNotInformArticle17Items confidentialityOrNoNoticeRequiredByLaw).violated = .established ↔
+theorem art18_exemption_not_applicable_iff (doesNotInformArticle17Items confidentialityOrNoNoticeRequiredByLaw : FactStatus) :
+    (art18Exemption.expected doesNotInformArticle17Items confidentialityOrNoNoticeRequiredByLaw).exemptionNotApplicable = .established ↔
       doesNotInformArticle17Items = .established ∧ confidentialityOrNoNoticeRequiredByLaw = .negated := by
   cases doesNotInformArticle17Items <;> cases confidentialityOrNoNoticeRequiredByLaw <;> decide
 
-theorem art18_exemption_violation_negated_iff (doesNotInformArticle17Items confidentialityOrNoNoticeRequiredByLaw : FactStatus) :
-    (art18Exemption.expected doesNotInformArticle17Items confidentialityOrNoNoticeRequiredByLaw).violated = .negated ↔
+theorem art18_exemption_not_applicable_negated_iff (doesNotInformArticle17Items confidentialityOrNoNoticeRequiredByLaw : FactStatus) :
+    (art18Exemption.expected doesNotInformArticle17Items confidentialityOrNoNoticeRequiredByLaw).exemptionNotApplicable = .negated ↔
       doesNotInformArticle17Items = .negated ∨ confidentialityOrNoNoticeRequiredByLaw = .established := by
   cases doesNotInformArticle17Items <;> cases confidentialityOrNoNoticeRequiredByLaw <;> decide
 
-theorem art18_exemption_violation_undetermined_iff (doesNotInformArticle17Items confidentialityOrNoNoticeRequiredByLaw : FactStatus) :
-    (art18Exemption.expected doesNotInformArticle17Items confidentialityOrNoNoticeRequiredByLaw).violated = .undetermined ↔
+theorem art18_exemption_not_applicable_undetermined_iff (doesNotInformArticle17Items confidentialityOrNoNoticeRequiredByLaw : FactStatus) :
+    (art18Exemption.expected doesNotInformArticle17Items confidentialityOrNoNoticeRequiredByLaw).exemptionNotApplicable = .undetermined ↔
       doesNotInformArticle17Items ≠ .negated ∧ confidentialityOrNoNoticeRequiredByLaw ≠ .established ∧
         (doesNotInformArticle17Items = .undetermined ∨ confidentialityOrNoNoticeRequiredByLaw = .undetermined) := by
   cases doesNotInformArticle17Items <;> cases confidentialityOrNoNoticeRequiredByLaw <;> decide
 
 theorem art18_exemption_boundaries :
-    (art18Exemption.expected .established .negated).violated = .established ∧
-    (art18Exemption.expected .established .established).violated = .negated ∧
-    (art18Exemption.expected .negated .negated).violated = .negated ∧
-    (art18Exemption.expected .established .negated).dutyApplies = .established := by
+    (art18Exemption.expected .established .negated).exemptionNotApplicable = .established ∧
+    (art18Exemption.expected .established .negated).exemptionAvailable = .negated ∧
+    (art18Exemption.expected .established .established).exemptionAvailable = .established ∧
+    (art18Exemption.expected .established .established).exemptionNotApplicable = .negated := by
   decide
 
 theorem art18_exemption_unknown_boundaries :
-    (art18Exemption.expected .established .undetermined).violated = .undetermined ∧
-    (art18Exemption.expected .undetermined .negated).violated = .undetermined ∧
-    (art18Exemption.expected .undetermined .established).violated = .negated ∧
-    (art18Exemption.expected .undetermined .undetermined).dutyApplies = .undetermined := by
+    (art18Exemption.expected .established .undetermined).exemptionAvailable = .undetermined ∧
+    (art18Exemption.expected .established .undetermined).exemptionNotApplicable = .undetermined ∧
+    (art18Exemption.expected .undetermined .negated).exemptionNotApplicable = .undetermined ∧
+    (art18Exemption.expected .undetermined .negated).exemptionAvailable = .negated ∧
+    (art18Exemption.expected .negated .established).exemptionAvailable = .negated ∧
+    (art18Exemption.expected .negated .negated).exemptionNotApplicable = .negated ∧
+    (art18Exemption.expected .undetermined .undetermined).exemptionAvailable = .undetermined ∧
+    (art18Exemption.expected .undetermined .undetermined).exemptionNotApplicable = .undetermined := by
   decide
 
 /-- 第18条第2款：紧急情况消除后的及时告知义务与违反。 -/
