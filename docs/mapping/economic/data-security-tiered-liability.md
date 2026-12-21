@@ -12,9 +12,9 @@
 | --- | --- | --- |
 | 21.1 | 分类分级以数据在经济社会发展中的重要程度，以及受到篡改、破坏、泄露或者非法获取、非法利用后的危害程度为根据；三档依次编码为一般、重要、核心。 | `classificationTiers_order` |
 | 21.2 | 只有关系国家安全、国民经济命脉、重要民生、重大公共利益等的国家核心数据，才适用更严格的管理制度；核心数据并不当然列入重要数据目录。 | `coreDataRegime_iff` |
-| 27.2 | 明确数据安全负责人和管理机构、落实保护责任的主体限于重要数据的处理者；所处理的数据已列入重要数据目录时两个入口均真，仅确认属于核心数据而未列入重要数据目录时本款不当然适用。 | `importantCatalog_true_duties`, `core_without_important_catalog_not_scope` |
+| 27.2 | 明确数据安全负责人和管理机构、落实保护责任的主体限于重要数据的处理者；所处理的数据已列入重要数据目录时两个入口均真，仅确认属于核心数据而未列入重要数据目录时本款不当然适用。对任意数据轮廓，本款主体入口输出恒等于“所处理的数据已列入重要数据目录”（`importantDataScope_eq_catalog`、`importantDataScope_iff`）；四种布尔组合逐一复核：已入目录（无论是否核心）为真，未入目录（含普通未入目录）为假（`importantDataScope_four_profiles`）。 | `importantCatalog_true_duties`, `core_without_important_catalog_not_scope`, `importantDataScope_eq_catalog`, `importantDataScope_iff`, `importantDataScope_four_profiles` |
 | 29.1 | 风险监测、补救、处置、告知与报告义务不按数据类别设限，所有数据轮廓均适用。 | `riskMonitoring_appliesToAll` |
-| 30.1 | 定期风险评估并报送报告的义务，主体范围与第27条重要数据处理者的范围相同；所处理的数据列入目录时与第27条入口同时为真，未列入目录的核心数据不当然适用。 | `riskAssessment_scope_eq_importantDataScope`, `importantCatalog_true_duties` |
+| 30.1 | 定期风险评估并报送报告的义务，主体范围与第27条重要数据处理者的范围相同；所处理的数据列入目录时与第27条入口同时为真，未列入目录的核心数据不当然适用；四种布尔组合逐一复核：已入目录（无论是否核心）为真，未入目录（含普通未入目录）为假。 | `riskAssessment_scope_eq_importantDataScope`, `importantCatalog_true_duties`, `riskAssessmentScope_four_profiles` |
 | 31.1 | 重要数据出境按处理者类型分流：关键信息基础设施运营者适用《网络安全法》，其他数据处理者适用国家网信部门会同国务院有关部门制定的办法。 | `exportRoute_cii`, `exportRoute_nonCii` |
 | 45.1 | 前提是已确认不履行第27、29、30条之一的数据安全保护义务；明确否定拒不改正或造成大量数据泄露等严重后果时，适用基准档：对单位可并处 5万至50万元、对直接责任人员可处 1万至10万元；明确确认该等事实时，适用加重档：对单位处 50万至200万元、对直接责任人员处 5万至20万元；未确认（unknown）时不出档。 | `art45General_base_literal`, `art45General_aggravated_literal`, `art45General_undetermined` |
 | 45.2 | 违反国家核心数据管理制度且危害国家主权、安全和发展利益，两要件同时确认时，对单位处 200万至1000万元；其余任一状态组合（含只确认其一、明确否定、未确认）均不出档；本款未规定对直接责任人员的罚款。 | `art45Core_literal`, `art45Core_both_required`, `art45Core_exact`, `art45Core_no_individual_fine` |
