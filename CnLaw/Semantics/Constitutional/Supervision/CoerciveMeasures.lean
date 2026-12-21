@@ -211,7 +211,7 @@ theorem art25_guardianship_unknown_boundaries :
        "对未被留置的下列人员，监察机关发现存在逃跑、自杀等重大安全风险的，经依法审批，可以进行管护：（一）涉嫌严重职务违法或者职务犯罪的自动投案人员；（二）在接受谈话、函询、询问过程中，交代涉嫌严重职务违法或者职务犯罪问题的人员；（三）在接受讯问过程中，主动交代涉嫌重大职务犯罪问题的人员。采取管护措施后，应当立即将被管护人员送留置场所，至迟不得超过二十四小时。"
      methods := [.literal]
      conclusion := "采取管护措施（`guardianshipAdopted`）后，应当立即将被管护人员送留置场所，至迟不得超过二十四小时：实际经过的小时数（`deliveryHours`）超过二十四小时的，违反成立；未超过二十四小时或者未采取管护措施的，违反否定；小时数未提供时未定。"
-     scopeNote := "只核第25条第2款管护后送留置场所的二十四小时上限：`guardianshipAdopted` 表示已经采取管护措施，`deliveryHours` 为送留置场所实际经过的小时数（`none` 表示未核实）。立即送达的具体要求和留置场所是否特定不在本模型范围。"
+     scopeNote := "只核第25条第2款管护后送留置场所的二十四小时上限：`guardianshipAdopted` 表示已经采取管护措施，`deliveryHours` 为送留置场所实际经过的小时数（`none` 表示未核实）。未超过二十四小时只表示未突破该上限，不等于已经履行“立即”送达的要求；立即送达的具体要求和留置场所是否特定不在本模型范围。"
      externalFacts := [
        "监察机关已经采取管护措施的事实",
        "将被管护人员送留置场所实际经过的小时数（未核实的填 none）"
@@ -242,6 +242,24 @@ theorem art25_transfer_unknown_boundaries :
       art25Transfer.expected .established (some 0) = .negated ∧
       art25Transfer.expected .negated (some 0) = .negated := by
   decide
+
+theorem art25_transfer_spec_none (flag : FactStatus) :
+    art25Transfer.expected flag none = .undetermined := by
+  cases flag <;> rfl
+
+theorem art25_transfer_spec_some (flag : FactStatus) (n : Nat) :
+    art25Transfer.expected flag (some n) = flag.and (FactStatus.ofBool (24 < n)) := by
+  cases flag <;> rfl
+
+theorem art25_transfer_over (n : Nat) (h : 24 < n) :
+    art25Transfer.expected .established (some n) = .established := by
+  rw [art25_transfer_spec_some, decide_eq_true h]
+  rfl
+
+theorem art25_transfer_not_over (n : Nat) (h : ¬ 24 < n) :
+    art25Transfer.expected .established (some n) = .negated := by
+  rw [art25_transfer_spec_some, decide_eq_false h]
+  rfl
 /-- 第46条第1款：采取三类措施的批准要求 -/
 @[legal_model] structure Art46ApprovalOutcome where
   /-- 采取强制到案、责令候查或者管护措施时经主要负责人批准的义务成立 -/
@@ -347,6 +365,37 @@ theorem art46_forced_unknown_boundaries :
       art46ForcedAppearance.expected (some 25) .undetermined = .established ∧
       art46ForcedAppearance.expected (some 24) .established = .negated := by
   decide
+
+theorem art46_forced_spec_none (flag : FactStatus) :
+    art46ForcedAppearance.expected none flag = .undetermined := by
+  cases flag <;> rfl
+
+theorem art46_forced_spec_established (n : Nat) :
+    art46ForcedAppearance.expected (some n) .established = FactStatus.ofBool (24 < n) := by
+  rfl
+
+theorem art46_forced_spec_negated (n : Nat) :
+    art46ForcedAppearance.expected (some n) .negated = FactStatus.ofBool (12 < n) := by
+  rfl
+
+theorem art46_forced_spec_undetermined (n : Nat) :
+    art46ForcedAppearance.expected (some n) .undetermined =
+      if 24 < n then .established else if 12 < n then .undetermined else .negated := by
+  rfl
+
+theorem art46_forced_undetermined_over (n : Nat) (h : 24 < n) :
+    art46ForcedAppearance.expected (some n) .undetermined = .established := by
+  rw [art46_forced_spec_undetermined]
+  exact ite_eq_left h
+
+theorem art46_forced_undetermined_interval (n : Nat) (h1 : 12 < n) (h2 : ¬ 24 < n) :
+    art46ForcedAppearance.expected (some n) .undetermined = .undetermined := by
+  rw [art46_forced_spec_undetermined, ite_eq_right h2, ite_eq_left h1]
+
+theorem art46_forced_undetermined_short (n : Nat) (h : ¬ 12 < n) :
+    art46ForcedAppearance.expected (some n) .undetermined = .negated := by
+  rw [art46_forced_spec_undetermined,
+    ite_eq_right (fun h24 => h (Nat.lt_of_le_of_lt (by decide : 12 ≤ 24) h24)), ite_eq_right h]
 /-- 第46条第2款第二句：不得以连续强制到案的方式变相拘禁 -/
 @[legal_model] def art46Continuous :
     LegalModel (FactStatus → FactStatus → FactStatus) :=
@@ -421,17 +470,35 @@ theorem art46_retention_boundaries :
       art46RetentionLimit.expected (some 0) = .negated ∧
       art46RetentionLimit.expected none = .undetermined := by
   decide
+
+theorem art46_retention_spec_none :
+    art46RetentionLimit.expected none = .undetermined := by
+  rfl
+
+theorem art46_retention_spec_some (n : Nat) :
+    art46RetentionLimit.expected (some n) = FactStatus.ofBool (12 < n) := by
+  rfl
+
+theorem art46_retention_over (n : Nat) (h : 12 < n) :
+    art46RetentionLimit.expected (some n) = .established := by
+  rw [art46_retention_spec_some, decide_eq_true h]
+  rfl
+
+theorem art46_retention_not_over (n : Nat) (h : ¬ 12 < n) :
+    art46RetentionLimit.expected (some n) = .negated := by
+  rw [art46_retention_spec_some, decide_eq_false h]
+  rfl
 /-- 第46条第4款：管护后作出决定的期限 -/
 @[legal_model] def art46GuardianshipDecision :
     LegalModel (Option Nat → FactStatus → FactStatus) :=
   ⟨{ source := .inEdition ⟨"cn_02_043", "2025-06-01"⟩ 46 "4"
        "采取管护措施的，应当在七日以内依法作出留置或者解除管护的决定，特殊情况下可以延长一日至三日。"
      methods := [.literal]
-     conclusion := "采取管护措施后，应当在七日以内依法作出留置或者解除管护的决定，特殊情况下可以延长一日至三日：存在特殊情况（`specialCircumstances`）的，期限为十日；不存在的，为七日。决定实际经过的天数（`decisionDays`）超过相应期限的，违反成立；未超过的，违反否定；天数未提供或者特殊情况未定时按各阈值格给出未定或相应结果。"
-     scopeNote := "只核第46条第4款管护后作出留置或者解除管护决定的期限：一般为七日以内，特殊情况可以延长一日至三日即最长十日。`decisionDays` 为采取管护措施至作出决定实际经过的天数（`none` 表示未核实）；决定的内容和是否依法作出不在本模型范围。"
+     conclusion := "采取管护措施后，应当在七日以内依法作出留置或者解除管护的决定，特殊情况下可以延长一日至三日。本模型只核查决定实际经过的天数（`decisionDays`）是否突破法定最宽上限：存在特殊情况（`specialCircumstances` 为肯定）时，无论实际批准延长几日，最宽上限均为十日，超过十日的违反成立、未超过十日的不认定突破最宽上限；不存在特殊情况的，最宽上限为七日，超过七日的违反成立、未超过七日的不认定突破最宽上限；天数未提供或者特殊情况未定时按各阈值格给出未定或相应结果。实际只延长一日、二日或者三日的，本次实际期限分别至第八日、第九日或者第十日，是否超过本次实际期限不在本模型结论范围。"
+     scopeNote := "只核第46条第4款管护后作出留置或者解除管护决定期限的最宽上限：一般为七日以内，特殊情况下可以延长一日至三日，即无论实际批准延长几日，法定最宽上限均为十日。`decisionDays` 为采取管护措施至作出决定实际经过的天数（`none` 表示未核实）；`specialCircumstances` 只表示是否存在可以延长一日至三日的特殊情况，不表示实际已经延长至最长期限。本模型输出为“是否突破最宽上限”，不判断是否超过本次实际获准的期限（实际延长一日、二日、三日的本次期限分别为第八日、第九日、第十日，须另取实际延长量核查）；决定的内容和是否依法作出不在本模型范围。"
      externalFacts := [
        "采取管护措施至作出留置或者解除管护决定实际经过的天数（未核实的填 none）",
-       "存在可以延长一日至三日的特殊情况的事实（不存在的填明确否定，未确定的填未定）"
+       "存在可以延长一日至三日的特殊情况的事实（只判断是否存在该情况，不表示已实际延长至最长期限；不存在的填明确否定，未确定的填未定）"
      ] },
    fun value flag =>
      match value with
@@ -446,7 +513,7 @@ theorem art46_retention_boundaries :
            else .negated⟩
 
 -- `decisionDays`：采取管护措施至作出留置或者解除管护决定实际经过的天数
--- `specialCircumstances`：存在可以延长一日至三日的特殊情况
+-- `specialCircumstances`：存在可以延长一日至三日的特殊情况（只判断是否存在，不表示已实际延长至最长期限）
 
 theorem art46_guardianship_boundaries :
     art46GuardianshipDecision.expected none .established = .undetermined ∧
@@ -462,6 +529,37 @@ theorem art46_guardianship_unknown_boundaries :
       art46GuardianshipDecision.expected (some 11) .undetermined = .established ∧
       art46GuardianshipDecision.expected (some 10) .established = .negated := by
   decide
+
+theorem art46_guardianship_spec_none (flag : FactStatus) :
+    art46GuardianshipDecision.expected none flag = .undetermined := by
+  cases flag <;> rfl
+
+theorem art46_guardianship_spec_established (n : Nat) :
+    art46GuardianshipDecision.expected (some n) .established = FactStatus.ofBool (10 < n) := by
+  rfl
+
+theorem art46_guardianship_spec_negated (n : Nat) :
+    art46GuardianshipDecision.expected (some n) .negated = FactStatus.ofBool (7 < n) := by
+  rfl
+
+theorem art46_guardianship_spec_undetermined (n : Nat) :
+    art46GuardianshipDecision.expected (some n) .undetermined =
+      if 10 < n then .established else if 7 < n then .undetermined else .negated := by
+  rfl
+
+theorem art46_guardianship_undetermined_over (n : Nat) (h : 10 < n) :
+    art46GuardianshipDecision.expected (some n) .undetermined = .established := by
+  rw [art46_guardianship_spec_undetermined]
+  exact ite_eq_left h
+
+theorem art46_guardianship_undetermined_interval (n : Nat) (h1 : 7 < n) (h2 : ¬ 10 < n) :
+    art46GuardianshipDecision.expected (some n) .undetermined = .undetermined := by
+  rw [art46_guardianship_spec_undetermined, ite_eq_right h2, ite_eq_left h1]
+
+theorem art46_guardianship_undetermined_short (n : Nat) (h : ¬ 7 < n) :
+    art46GuardianshipDecision.expected (some n) .undetermined = .negated := by
+  rw [art46_guardianship_spec_undetermined,
+    ite_eq_right (fun h10 => h (Nat.lt_of_le_of_lt (by decide : 7 ≤ 10) h10)), ite_eq_right h]
 /-- 第47条：留置措施的决定程序 -/
 @[legal_model] structure Art47ProcedureOutcome where
   /-- 采取留置措施时完成集体研究决定和报批或者备案程序的义务成立 -/
@@ -596,11 +694,11 @@ theorem art48_release_unknown_boundaries :
   ⟨{ source := .inEdition ⟨"cn_02_043", "2025-06-01"⟩ 48 "1"
        "留置时间不得超过三个月。在特殊情况下，可以延长一次，延长时间不得超过三个月。省级以下监察机关采取留置措施的，延长留置时间应当报上一级监察机关批准。监察机关发现采取留置措施不当或者不需要继续采取留置措施的，应当及时解除或者变更为责令候查措施。"
      methods := [.literal]
-     conclusion := "留置时间不得超过三个月；特殊情况下可以延长一次，延长时间不得超过三个月。已经依法延长一次留置时间（`extensionAdopted`）的，留置总时长（`detentionMonths`）不得超过六个月；未延长的，不得超过三个月。超过相应上限的，违反成立；未超出的，违反否定；月数未提供或者延长情况未定时按各阈值格给出未定或相应结果。"
-     scopeNote := "只核第48条第1款前段留置时间上限：一般不超过三个月，特殊情况下延长一次、延长时间不超过三个月（合计不超过六个月）。`detentionMonths` 为留置时间总月数（`none` 表示未核实）；省级以下延长报上一级监察机关批准、第2款再延长二个月、第3款重新计算留置时间不在本模型范围。"
+     conclusion := "留置时间不得超过三个月；特殊情况下可以延长一次，延长时间不得超过三个月。本模型只核查留置时间总月数（`detentionMonths`）是否突破法定最宽上限：已经依法延长一次留置时间（`extensionAdopted` 为肯定）的，无论实际延长一个月、二个月还是三个月，最宽上限合计均为六个月，超过六个月的违反成立、未超过六个月的不认定突破最宽上限；未延长（`extensionAdopted` 为否定）的，最宽上限为三个月，超过三个月的违反成立、未超过三个月的不认定突破最宽上限；月数未提供或者延长情况未定时按各阈值格给出未定或相应结果。实际延长一个月、二个月的本次期限分别为第四个月、第五个月，是否超过本次实际期限不在本模型结论范围。"
+     scopeNote := "只核第48条第1款前段留置时间的最宽上限：一般不超过三个月；特殊情况下延长一次、延长不得超过三个月，即无论实际延长几日，最宽上限合计为六个月。`detentionMonths` 为留置时间总月数（`none` 表示未核实）；`extensionAdopted` 只表示是否已经依法延长一次，不表示实际延长量。本模型输出为“是否突破最宽上限”，不判断是否超过本次实际获准的延长后期限（实际延长一个月、二个月、三个月的本次期限分别为第四个月、第五个月、第六个月，须另取实际延长量核查）。省级以下延长报上一级监察机关批准、第2款再延长二个月、第3款重新计算留置时间不在本模型范围。"
      externalFacts := [
        "留置时间总月数（未核实的填 none）",
-       "已经依法延长一次留置时间的事实（未延长的填明确否定，未确定的填未定）"
+       "已经依法延长一次留置时间的事实（只判断是否已延长，不表示已实际延长至六个月的满额；未延长的填明确否定，未确定的填未定）"
      ] },
    fun value flag =>
      match value with
@@ -615,7 +713,7 @@ theorem art48_release_unknown_boundaries :
            else .negated⟩
 
 -- `detentionMonths`：留置时间总月数
--- `extensionAdopted`：已经依法延长一次留置时间
+-- `extensionAdopted`：已经依法延长一次留置时间（只判断是否已延长，不表示已实际延长至六个月的满额）
 
 theorem art48_limit_boundaries :
     art48DetentionLimit.expected none .established = .undetermined ∧
@@ -631,6 +729,37 @@ theorem art48_limit_unknown_boundaries :
       art48DetentionLimit.expected (some 7) .undetermined = .established ∧
       art48DetentionLimit.expected (some 6) .established = .negated := by
   decide
+
+theorem art48_limit_spec_none (flag : FactStatus) :
+    art48DetentionLimit.expected none flag = .undetermined := by
+  cases flag <;> rfl
+
+theorem art48_limit_spec_established (n : Nat) :
+    art48DetentionLimit.expected (some n) .established = FactStatus.ofBool (6 < n) := by
+  rfl
+
+theorem art48_limit_spec_negated (n : Nat) :
+    art48DetentionLimit.expected (some n) .negated = FactStatus.ofBool (3 < n) := by
+  rfl
+
+theorem art48_limit_spec_undetermined (n : Nat) :
+    art48DetentionLimit.expected (some n) .undetermined =
+      if 6 < n then .established else if 3 < n then .undetermined else .negated := by
+  rfl
+
+theorem art48_limit_undetermined_over (n : Nat) (h : 6 < n) :
+    art48DetentionLimit.expected (some n) .undetermined = .established := by
+  rw [art48_limit_spec_undetermined]
+  exact ite_eq_left h
+
+theorem art48_limit_undetermined_interval (n : Nat) (h1 : 3 < n) (h2 : ¬ 6 < n) :
+    art48DetentionLimit.expected (some n) .undetermined = .undetermined := by
+  rw [art48_limit_spec_undetermined, ite_eq_right h2, ite_eq_left h1]
+
+theorem art48_limit_undetermined_short (n : Nat) (h : ¬ 3 < n) :
+    art48DetentionLimit.expected (some n) .undetermined = .negated := by
+  rw [art48_limit_spec_undetermined,
+    ite_eq_right (fun h6 => h (Nat.lt_of_le_of_lt (by decide : 3 ≤ 6) h6)), ite_eq_right h]
 /-- 第50条第1款：采取管护或者留置措施后的通知义务 -/
 @[legal_model] structure Art50NoticeOutcome where
   /-- 采取管护或者留置措施后的通知义务成立 -/
