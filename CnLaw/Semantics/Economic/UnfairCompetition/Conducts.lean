@@ -100,9 +100,9 @@ theorem art8_receiving_unknown_boundaries :
     art8ReceivingBribe.expected .undetermined .undetermined = .undetermined := by
   decide
 
-/-- 第8条第3款：以明示方式向交易相对方支付折扣或者向中间人支付佣金时如实入账的义务与违反。 -/
+/-- 第8条第3款：向交易相对方支付折扣或者向中间人支付佣金时如实入账的义务与违反（首句“以明示方式”支付的许可路径不在本模型判断）。 -/
 @[legal_model] structure Art8DiscountCommissionAccountingOutcome where
-  /-- 以明示方式向交易相对方支付折扣或者向中间人支付佣金时如实入账的义务成立。 -/
+  /-- 向交易相对方支付折扣或者向中间人支付佣金时如实入账的义务成立（不论是否以明示方式支付）。 -/
   dutyApplies : FactStatus
   /-- 未将支付的折扣或者佣金如实入账。 -/
   violated : FactStatus
@@ -112,10 +112,10 @@ theorem art8_receiving_unknown_boundaries :
   ⟨{ source := ⟨⟨.registered "cn_05_016", "2025-10-15", 8, "3"⟩,
        "经营者在交易活动中，可以以明示方式向交易相对方支付折扣，或者向中间人支付佣金。经营者向交易相对方支付折扣、向中间人支付佣金的，应当如实入账。接受折扣、佣金的经营者也应当如实入账。"⟩
      methods := [.literal]
-     conclusion := "以明示方式向交易相对方支付折扣或者向中间人支付佣金（`paysDiscountOrCommission`）时，如实入账的义务（`dutyApplies`）成立；义务成立而未如实入账（`recordsTruthfullyInBooks` 明确否定）时违反（`violated`）成立；义务成立而是否如实入账未定时未定。"
-     scopeNote := "只核第8条第3款经营者向交易相对方支付折扣、向中间人支付佣金时如实入账的义务。是否以明示方式支付折扣或者佣金、是否如实入账作为外部事实提供；接受折扣、佣金的经营者如实入账的义务由独立模型处理；第8条第1款经营者行贿、第8条第2款收受贿赂、第8条第4款工作人员贿赂归属规则不在本模型展开；法律责任条款不在本模型展开。"
+     conclusion := "经营者向交易相对方支付折扣或者向中间人支付佣金（`paysDiscountOrCommission`，是否以明示方式在所不问）时，如实入账的义务（`dutyApplies`）成立；义务成立而未如实入账（`recordsTruthfullyInBooks` 明确否定）时违反（`violated`）成立；义务成立而是否如实入账未定时未定。首句“可以以明示方式”支付的许可路径不在本模型核验；已支付但未以明示方式支付，并不免除如实入账义务。"
+     scopeNote := "只核第8条第3款经营者向交易相对方支付折扣、向中间人支付佣金时如实入账的义务。是否实际支付折扣或者佣金（是否以明示方式在所不问）、是否如实入账作为外部事实提供；首句“可以以明示方式”支付的许可路径不在本模型核验；接受折扣、佣金的经营者如实入账的义务由独立模型处理；第8条第1款经营者行贿、第8条第2款收受贿赂、第8条第4款工作人员贿赂归属规则不在本模型展开；法律责任条款不在本模型展开。"
      externalFacts := [
-       "经营者以明示方式向交易相对方支付折扣，或者向中间人支付佣金",
+       "经营者向交易相对方支付折扣，或者向中间人支付佣金（是否以明示方式在所不问）",
        "将支付的折扣或者佣金如实入账"
      ] },
    fun paysDiscountOrCommission recordsTruthfullyInBooks =>
@@ -156,6 +156,7 @@ theorem art8_discount_violation_undetermined_iff (paysDiscountOrCommission recor
 theorem art8_discount_boundaries :
     (art8DiscountCommissionAccounting.expected .established .negated).violated = .established ∧
     (art8DiscountCommissionAccounting.expected .established .established).violated = .negated ∧
+    (art8DiscountCommissionAccounting.expected .established .established).dutyApplies = .established ∧
     (art8DiscountCommissionAccounting.expected .negated .negated).violated = .negated ∧
     (art8DiscountCommissionAccounting.expected .established .negated).dutyApplies = .established := by
   decide
@@ -919,71 +920,119 @@ theorem art20_unknown_boundaries :
     (art20ReportHandling.expected .undetermined .undetermined).dutyApplies = .undetermined := by
   decide
 
-/-- 第20条第2款：监督检查部门向社会公开受理举报的电话、信箱或者电子邮件地址并为举报人保密的义务与违反。 -/
+/-- 第20条第2款：监督检查部门向社会公开受理举报渠道以及存在举报人时为举报人保密的义务与违反（两项义务分别成立）。 -/
 @[legal_model] structure Art20ChannelsAndConfidentialityOutcome where
-  /-- 监督检查部门向社会公开受理举报的电话、信箱或者电子邮件地址并为举报人保密的义务成立。 -/
-  dutyApplies : FactStatus
-  /-- 监督检查部门未向社会公开受理举报的电话、信箱或者电子邮件地址，或者未为举报人保密。 -/
-  violated : FactStatus
+  /-- 监督检查部门向社会公开受理举报的电话、信箱或者电子邮件地址的义务成立（不以受理举报为前提）。 -/
+  publishDutyApplies : FactStatus
+  /-- 监督检查部门未向社会公开受理举报的电话、信箱或者电子邮件地址。 -/
+  publishViolated : FactStatus
+  /-- 存在举报人时为举报人保密的义务成立。 -/
+  confidentialityDutyApplies : FactStatus
+  /-- 存在举报人时监督检查部门未为举报人保密。 -/
+  confidentialityViolated : FactStatus
 
 @[legal_model] def art20ChannelsAndConfidentiality :
-    LegalModel (FactStatus → FactStatus → Art20ChannelsAndConfidentialityOutcome) :=
+    LegalModel (FactStatus → FactStatus → FactStatus → FactStatus → Art20ChannelsAndConfidentialityOutcome) :=
   ⟨{ source := ⟨⟨.registered "cn_05_016", "2025-10-15", 20, "2"⟩,
        "监督检查部门应当向社会公开受理举报的电话、信箱或者电子邮件地址，并为举报人保密。"⟩
      methods := [.literal]
-     conclusion := "监督检查部门受理举报（`supervisionDepartmentHandlesReports`）时，向社会公开受理举报的电话、信箱或者电子邮件地址，并为举报人保密的义务（`dutyApplies`）成立；义务成立而未公开受理举报渠道或者未为举报人保密（`publicizesChannelsAndKeepsInformantConfidential` 明确否定）时违反（`violated`）成立；义务成立而是否公开渠道并保密未定时未定。"
-     scopeNote := "只核第20条第2款监督检查部门向社会公开受理举报的电话、信箱或者电子邮件地址并为举报人保密的义务。是否受理举报、是否公开受理举报渠道并保密作为外部事实提供；第20条第1款依法及时处理举报的义务、第20条第2款实名举报的处理结果及时告知义务由独立模型处理；法律责任条款不在本模型展开。"
+     conclusion := "监督检查部门（`isSupervisionDepartment`）向社会公开受理举报的电话、信箱或者电子邮件地址的义务（`publishDutyApplies`）成立，不以受理举报或者存在举报人为前提；义务成立而未向社会公开受理举报渠道（`publicizesChannels` 明确否定）时违反（`publishViolated`）成立。存在举报人（`hasInformant`）时，为举报人保密的义务（`confidentialityDutyApplies`）成立；义务成立而未为举报人保密（`keepsInformantConfidential` 明确否定）时违反（`confidentialityViolated`）成立。两项义务互不替代：已公开渠道但泄露举报人信息的，仍成立未保密违反。"
+     scopeNote := "只核第20条第2款监督检查部门向社会公开受理举报的电话、信箱或者电子邮件地址以及存在举报人时为举报人保密的义务。主体属于监督检查部门、是否存在举报人、是否向社会公开受理举报渠道、是否为举报人保密作为外部事实提供；公开渠道义务不以受理举报为前提，保密义务以存在举报人为前提；第20条第1款依法及时处理举报的义务、第20条第2款实名举报的处理结果及时告知义务由独立模型处理；法律责任条款不在本模型展开。"
      externalFacts := [
-       "监督检查部门受理举报",
-       "向社会公开受理举报的电话、信箱或者电子邮件地址，并为举报人保密"
+       "监督检查部门（主体属于监督检查部门）",
+       "存在举报人",
+       "向社会公开受理举报的电话、信箱或者电子邮件地址",
+       "为举报人保密"
      ] },
-   fun supervisionDepartmentHandlesReports publicizesChannelsAndKeepsInformantConfidential =>
-     { dutyApplies := supervisionDepartmentHandlesReports
-       violated := supervisionDepartmentHandlesReports.and publicizesChannelsAndKeepsInformantConfidential.not }⟩
+   fun isSupervisionDepartment hasInformant publicizesChannels keepsInformantConfidential =>
+     { publishDutyApplies := isSupervisionDepartment
+       publishViolated := isSupervisionDepartment.and publicizesChannels.not
+       confidentialityDutyApplies := isSupervisionDepartment.and hasInformant
+       confidentialityViolated := (isSupervisionDepartment.and hasInformant).and keepsInformantConfidential.not }⟩
 
-theorem art20_channels_duty_iff (supervisionDepartmentHandlesReports publicizesChannelsAndKeepsInformantConfidential : FactStatus) :
-    (art20ChannelsAndConfidentiality.expected supervisionDepartmentHandlesReports publicizesChannelsAndKeepsInformantConfidential).dutyApplies = .established ↔
-      supervisionDepartmentHandlesReports = .established := by
-  cases supervisionDepartmentHandlesReports <;> cases publicizesChannelsAndKeepsInformantConfidential <;> decide
+theorem art20_channels_publish_duty_iff (isSupervisionDepartment hasInformant publicizesChannels keepsInformantConfidential : FactStatus) :
+    (art20ChannelsAndConfidentiality.expected isSupervisionDepartment hasInformant publicizesChannels keepsInformantConfidential).publishDutyApplies = .established ↔
+      isSupervisionDepartment = .established := by
+  cases isSupervisionDepartment <;> cases hasInformant <;> cases publicizesChannels <;> cases keepsInformantConfidential <;> decide
 
-theorem art20_channels_duty_negated_iff (supervisionDepartmentHandlesReports publicizesChannelsAndKeepsInformantConfidential : FactStatus) :
-    (art20ChannelsAndConfidentiality.expected supervisionDepartmentHandlesReports publicizesChannelsAndKeepsInformantConfidential).dutyApplies = .negated ↔
-      supervisionDepartmentHandlesReports = .negated := by
-  cases supervisionDepartmentHandlesReports <;> cases publicizesChannelsAndKeepsInformantConfidential <;> decide
+theorem art20_channels_publish_duty_negated_iff (isSupervisionDepartment hasInformant publicizesChannels keepsInformantConfidential : FactStatus) :
+    (art20ChannelsAndConfidentiality.expected isSupervisionDepartment hasInformant publicizesChannels keepsInformantConfidential).publishDutyApplies = .negated ↔
+      isSupervisionDepartment = .negated := by
+  cases isSupervisionDepartment <;> cases hasInformant <;> cases publicizesChannels <;> cases keepsInformantConfidential <;> decide
 
-theorem art20_channels_duty_undetermined_iff (supervisionDepartmentHandlesReports publicizesChannelsAndKeepsInformantConfidential : FactStatus) :
-    (art20ChannelsAndConfidentiality.expected supervisionDepartmentHandlesReports publicizesChannelsAndKeepsInformantConfidential).dutyApplies = .undetermined ↔
-      supervisionDepartmentHandlesReports = .undetermined := by
-  cases supervisionDepartmentHandlesReports <;> cases publicizesChannelsAndKeepsInformantConfidential <;> decide
+theorem art20_channels_publish_duty_undetermined_iff (isSupervisionDepartment hasInformant publicizesChannels keepsInformantConfidential : FactStatus) :
+    (art20ChannelsAndConfidentiality.expected isSupervisionDepartment hasInformant publicizesChannels keepsInformantConfidential).publishDutyApplies = .undetermined ↔
+      isSupervisionDepartment = .undetermined := by
+  cases isSupervisionDepartment <;> cases hasInformant <;> cases publicizesChannels <;> cases keepsInformantConfidential <;> decide
 
-theorem art20_channels_violation_iff (supervisionDepartmentHandlesReports publicizesChannelsAndKeepsInformantConfidential : FactStatus) :
-    (art20ChannelsAndConfidentiality.expected supervisionDepartmentHandlesReports publicizesChannelsAndKeepsInformantConfidential).violated = .established ↔
-      supervisionDepartmentHandlesReports = .established ∧ publicizesChannelsAndKeepsInformantConfidential = .negated := by
-  cases supervisionDepartmentHandlesReports <;> cases publicizesChannelsAndKeepsInformantConfidential <;> decide
+theorem art20_channels_publish_violation_iff (isSupervisionDepartment hasInformant publicizesChannels keepsInformantConfidential : FactStatus) :
+    (art20ChannelsAndConfidentiality.expected isSupervisionDepartment hasInformant publicizesChannels keepsInformantConfidential).publishViolated = .established ↔
+      isSupervisionDepartment = .established ∧ publicizesChannels = .negated := by
+  cases isSupervisionDepartment <;> cases hasInformant <;> cases publicizesChannels <;> cases keepsInformantConfidential <;> decide
 
-theorem art20_channels_violation_negated_iff (supervisionDepartmentHandlesReports publicizesChannelsAndKeepsInformantConfidential : FactStatus) :
-    (art20ChannelsAndConfidentiality.expected supervisionDepartmentHandlesReports publicizesChannelsAndKeepsInformantConfidential).violated = .negated ↔
-      supervisionDepartmentHandlesReports = .negated ∨ publicizesChannelsAndKeepsInformantConfidential = .established := by
-  cases supervisionDepartmentHandlesReports <;> cases publicizesChannelsAndKeepsInformantConfidential <;> decide
+theorem art20_channels_publish_violation_negated_iff (isSupervisionDepartment hasInformant publicizesChannels keepsInformantConfidential : FactStatus) :
+    (art20ChannelsAndConfidentiality.expected isSupervisionDepartment hasInformant publicizesChannels keepsInformantConfidential).publishViolated = .negated ↔
+      isSupervisionDepartment = .negated ∨ publicizesChannels = .established := by
+  cases isSupervisionDepartment <;> cases hasInformant <;> cases publicizesChannels <;> cases keepsInformantConfidential <;> decide
 
-theorem art20_channels_violation_undetermined_iff (supervisionDepartmentHandlesReports publicizesChannelsAndKeepsInformantConfidential : FactStatus) :
-    (art20ChannelsAndConfidentiality.expected supervisionDepartmentHandlesReports publicizesChannelsAndKeepsInformantConfidential).violated = .undetermined ↔
-      supervisionDepartmentHandlesReports ≠ .negated ∧ publicizesChannelsAndKeepsInformantConfidential ≠ .established ∧
-        (supervisionDepartmentHandlesReports = .undetermined ∨ publicizesChannelsAndKeepsInformantConfidential = .undetermined) := by
-  cases supervisionDepartmentHandlesReports <;> cases publicizesChannelsAndKeepsInformantConfidential <;> decide
+theorem art20_channels_publish_violation_undetermined_iff (isSupervisionDepartment hasInformant publicizesChannels keepsInformantConfidential : FactStatus) :
+    (art20ChannelsAndConfidentiality.expected isSupervisionDepartment hasInformant publicizesChannels keepsInformantConfidential).publishViolated = .undetermined ↔
+      isSupervisionDepartment ≠ .negated ∧ publicizesChannels ≠ .established ∧
+        (isSupervisionDepartment = .undetermined ∨ publicizesChannels = .undetermined) := by
+  cases isSupervisionDepartment <;> cases hasInformant <;> cases publicizesChannels <;> cases keepsInformantConfidential <;> decide
+
+theorem art20_channels_confidentiality_duty_iff (isSupervisionDepartment hasInformant publicizesChannels keepsInformantConfidential : FactStatus) :
+    (art20ChannelsAndConfidentiality.expected isSupervisionDepartment hasInformant publicizesChannels keepsInformantConfidential).confidentialityDutyApplies = .established ↔
+      isSupervisionDepartment = .established ∧ hasInformant = .established := by
+  cases isSupervisionDepartment <;> cases hasInformant <;> cases publicizesChannels <;> cases keepsInformantConfidential <;> decide
+
+theorem art20_channels_confidentiality_duty_negated_iff (isSupervisionDepartment hasInformant publicizesChannels keepsInformantConfidential : FactStatus) :
+    (art20ChannelsAndConfidentiality.expected isSupervisionDepartment hasInformant publicizesChannels keepsInformantConfidential).confidentialityDutyApplies = .negated ↔
+      isSupervisionDepartment = .negated ∨ hasInformant = .negated := by
+  cases isSupervisionDepartment <;> cases hasInformant <;> cases publicizesChannels <;> cases keepsInformantConfidential <;> decide
+
+theorem art20_channels_confidentiality_duty_undetermined_iff (isSupervisionDepartment hasInformant publicizesChannels keepsInformantConfidential : FactStatus) :
+    (art20ChannelsAndConfidentiality.expected isSupervisionDepartment hasInformant publicizesChannels keepsInformantConfidential).confidentialityDutyApplies = .undetermined ↔
+      isSupervisionDepartment ≠ .negated ∧ hasInformant ≠ .negated ∧
+        (isSupervisionDepartment = .undetermined ∨ hasInformant = .undetermined) := by
+  cases isSupervisionDepartment <;> cases hasInformant <;> cases publicizesChannels <;> cases keepsInformantConfidential <;> decide
+
+theorem art20_channels_confidentiality_violation_iff (isSupervisionDepartment hasInformant publicizesChannels keepsInformantConfidential : FactStatus) :
+    (art20ChannelsAndConfidentiality.expected isSupervisionDepartment hasInformant publicizesChannels keepsInformantConfidential).confidentialityViolated = .established ↔
+      isSupervisionDepartment = .established ∧ hasInformant = .established ∧ keepsInformantConfidential = .negated := by
+  cases isSupervisionDepartment <;> cases hasInformant <;> cases publicizesChannels <;> cases keepsInformantConfidential <;> decide
+
+theorem art20_channels_confidentiality_violation_negated_iff (isSupervisionDepartment hasInformant publicizesChannels keepsInformantConfidential : FactStatus) :
+    (art20ChannelsAndConfidentiality.expected isSupervisionDepartment hasInformant publicizesChannels keepsInformantConfidential).confidentialityViolated = .negated ↔
+      isSupervisionDepartment = .negated ∨ hasInformant = .negated ∨ keepsInformantConfidential = .established := by
+  cases isSupervisionDepartment <;> cases hasInformant <;> cases publicizesChannels <;> cases keepsInformantConfidential <;> decide
+
+theorem art20_channels_confidentiality_violation_undetermined_iff (isSupervisionDepartment hasInformant publicizesChannels keepsInformantConfidential : FactStatus) :
+    (art20ChannelsAndConfidentiality.expected isSupervisionDepartment hasInformant publicizesChannels keepsInformantConfidential).confidentialityViolated = .undetermined ↔
+      isSupervisionDepartment ≠ .negated ∧ hasInformant ≠ .negated ∧ keepsInformantConfidential ≠ .established ∧
+        (isSupervisionDepartment = .undetermined ∨ hasInformant = .undetermined ∨ keepsInformantConfidential = .undetermined) := by
+  cases isSupervisionDepartment <;> cases hasInformant <;> cases publicizesChannels <;> cases keepsInformantConfidential <;> decide
 
 theorem art20_channels_boundaries :
-    (art20ChannelsAndConfidentiality.expected .established .negated).violated = .established ∧
-    (art20ChannelsAndConfidentiality.expected .established .established).violated = .negated ∧
-    (art20ChannelsAndConfidentiality.expected .negated .negated).violated = .negated ∧
-    (art20ChannelsAndConfidentiality.expected .established .negated).dutyApplies = .established := by
+    (art20ChannelsAndConfidentiality.expected .established .negated .negated .negated).publishViolated = .established ∧
+    (art20ChannelsAndConfidentiality.expected .established .negated .negated .negated).publishDutyApplies = .established ∧
+    (art20ChannelsAndConfidentiality.expected .established .negated .negated .negated).confidentialityDutyApplies = .negated ∧
+    (art20ChannelsAndConfidentiality.expected .established .established .established .negated).confidentialityViolated = .established ∧
+    (art20ChannelsAndConfidentiality.expected .established .established .established .negated).publishViolated = .negated ∧
+    (art20ChannelsAndConfidentiality.expected .established .established .established .established).publishViolated = .negated ∧
+    (art20ChannelsAndConfidentiality.expected .established .established .established .established).confidentialityViolated = .negated ∧
+    (art20ChannelsAndConfidentiality.expected .negated .established .negated .negated).publishViolated = .negated ∧
+    (art20ChannelsAndConfidentiality.expected .negated .established .negated .negated).confidentialityViolated = .negated := by
   decide
 
 theorem art20_channels_unknown_boundaries :
-    (art20ChannelsAndConfidentiality.expected .established .undetermined).violated = .undetermined ∧
-    (art20ChannelsAndConfidentiality.expected .undetermined .negated).violated = .undetermined ∧
-    (art20ChannelsAndConfidentiality.expected .undetermined .established).violated = .negated ∧
-    (art20ChannelsAndConfidentiality.expected .undetermined .undetermined).dutyApplies = .undetermined := by
+    (art20ChannelsAndConfidentiality.expected .established .negated .undetermined .established).publishViolated = .undetermined ∧
+    (art20ChannelsAndConfidentiality.expected .established .undetermined .established .undetermined).confidentialityViolated = .undetermined ∧
+    (art20ChannelsAndConfidentiality.expected .established .undetermined .established .established).confidentialityViolated = .negated ∧
+    (art20ChannelsAndConfidentiality.expected .established .undetermined .established .established).publishViolated = .negated ∧
+    (art20ChannelsAndConfidentiality.expected .undetermined .established .negated .negated).publishViolated = .undetermined ∧
+    (art20ChannelsAndConfidentiality.expected .undetermined .established .negated .negated).confidentialityDutyApplies = .undetermined ∧
+    (art20ChannelsAndConfidentiality.expected .undetermined .undetermined .undetermined .undetermined).confidentialityViolated = .undetermined := by
   decide
 
 /-- 第20条第2款：对实名举报并提供相关事实和证据的将处理结果及时告知举报人的义务与违反。 -/

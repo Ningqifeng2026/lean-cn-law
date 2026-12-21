@@ -633,37 +633,73 @@
     "law_id": "cn_05_016",
     "article": "20",
     "module": "CnLaw.Semantics.Economic.UnfairCompetition.Conducts",
-    "theorem": "CnLaw.Semantics.UnfairCompetition.Conducts.art20_channels_duty_iff"
+    "theorem": "CnLaw.Semantics.UnfairCompetition.Conducts.art20_channels_publish_duty_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "20",
     "module": "CnLaw.Semantics.Economic.UnfairCompetition.Conducts",
-    "theorem": "CnLaw.Semantics.UnfairCompetition.Conducts.art20_channels_duty_negated_iff"
+    "theorem": "CnLaw.Semantics.UnfairCompetition.Conducts.art20_channels_publish_duty_negated_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "20",
     "module": "CnLaw.Semantics.Economic.UnfairCompetition.Conducts",
-    "theorem": "CnLaw.Semantics.UnfairCompetition.Conducts.art20_channels_duty_undetermined_iff"
+    "theorem": "CnLaw.Semantics.UnfairCompetition.Conducts.art20_channels_publish_duty_undetermined_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "20",
     "module": "CnLaw.Semantics.Economic.UnfairCompetition.Conducts",
-    "theorem": "CnLaw.Semantics.UnfairCompetition.Conducts.art20_channels_violation_iff"
+    "theorem": "CnLaw.Semantics.UnfairCompetition.Conducts.art20_channels_publish_violation_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "20",
     "module": "CnLaw.Semantics.Economic.UnfairCompetition.Conducts",
-    "theorem": "CnLaw.Semantics.UnfairCompetition.Conducts.art20_channels_violation_negated_iff"
+    "theorem": "CnLaw.Semantics.UnfairCompetition.Conducts.art20_channels_publish_violation_negated_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "20",
     "module": "CnLaw.Semantics.Economic.UnfairCompetition.Conducts",
-    "theorem": "CnLaw.Semantics.UnfairCompetition.Conducts.art20_channels_violation_undetermined_iff"
+    "theorem": "CnLaw.Semantics.UnfairCompetition.Conducts.art20_channels_publish_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_016",
+    "article": "20",
+    "module": "CnLaw.Semantics.Economic.UnfairCompetition.Conducts",
+    "theorem": "CnLaw.Semantics.UnfairCompetition.Conducts.art20_channels_confidentiality_duty_iff"
+  },
+  {
+    "law_id": "cn_05_016",
+    "article": "20",
+    "module": "CnLaw.Semantics.Economic.UnfairCompetition.Conducts",
+    "theorem": "CnLaw.Semantics.UnfairCompetition.Conducts.art20_channels_confidentiality_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_05_016",
+    "article": "20",
+    "module": "CnLaw.Semantics.Economic.UnfairCompetition.Conducts",
+    "theorem": "CnLaw.Semantics.UnfairCompetition.Conducts.art20_channels_confidentiality_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_016",
+    "article": "20",
+    "module": "CnLaw.Semantics.Economic.UnfairCompetition.Conducts",
+    "theorem": "CnLaw.Semantics.UnfairCompetition.Conducts.art20_channels_confidentiality_violation_iff"
+  },
+  {
+    "law_id": "cn_05_016",
+    "article": "20",
+    "module": "CnLaw.Semantics.Economic.UnfairCompetition.Conducts",
+    "theorem": "CnLaw.Semantics.UnfairCompetition.Conducts.art20_channels_confidentiality_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_05_016",
+    "article": "20",
+    "module": "CnLaw.Semantics.Economic.UnfairCompetition.Conducts",
+    "theorem": "CnLaw.Semantics.UnfairCompetition.Conducts.art20_channels_confidentiality_violation_undetermined_iff"
   },
   {
     "law_id": "cn_05_016",
