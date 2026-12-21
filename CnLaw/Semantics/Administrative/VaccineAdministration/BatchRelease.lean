@@ -24,8 +24,8 @@ namespace CnLaw.Semantics.Administrative.VaccineAdministration.BatchRelease
   ⟨{ source := .inEdition ⟨"cn_04_069", "2019-12-01"⟩ 26 "2"
        "每批疫苗销售前或者进口时，应当经国务院药品监督管理部门指定的批签发机构按照相关技术要求进行审核、检验。符合要求的，发给批签发证明；不符合要求的，发给不予批签发通知书。"
      methods := [.literal]
-     conclusion := "每批疫苗销售前或者进口（`sellsOrImportsBatch`）时，经国务院药品监督管理部门指定的批签发机构按照相关技术要求进行审核、检验的义务（`dutyApplies`）成立；该义务成立而未经审核、检验并取得批签发证明（`obtainedBatchRelease` 明确否定）即销售或者进口的，违反（`violated`）成立；义务成立而是否取得批签发证明未定时未定。"
-     scopeNote := "只核第26条第2款的销售前或者进口时批签发义务，要求每批疫苗销售前或者进口时经指定的批签发机构按照相关技术要求审核、检验并取得批签发证明。审核、检验是否合格、发给批签发证明还是不予批签发通知书属于批签发机构的决定，不在本模型范围；不予批签发的疫苗不得销售（第3款）另设禁止模型，监督销毁或者依法其他处理另设义务模型，第4款的结果公布另设义务模型。批签发机构是否经指定、相关技术要求的内容以及是否取得批签发证明作为外部事实提供。"
+     conclusion := "每批疫苗销售前或者进口（`sellsOrImportsBatch`）时，经国务院药品监督管理部门指定的批签发机构按照相关技术要求进行审核、检验的义务（`dutyApplies`）成立；该义务成立而未经审核、检验并取得批签发证明（`obtainedBatchRelease` 明确否定）即销售或者进口的，违反（`violated`）成立；义务成立而是否取得批签发证明未定时未定。本入口只适用于已经核实不适用第28条免予批签发的一般批次；可能适用或者已经适用第28条的，应当先使用 `art26ReleaseWithExemption` 合并入口。"
+     scopeNote := "只核第26条第2款的销售前或者进口时批签发义务，要求每批疫苗销售前或者进口时经指定的批签发机构按照相关技术要求审核、检验并取得批签发证明。本入口只适用于已经核实不适用第28条免予批签发的一般批次（第28条输出否定已经由适用者核实）；同一批次是否适用第28条，应当先由 `art26ReleaseWithExemption` 合并入口核查第28条后，再判断第26条第2款的通常义务与违反。豁免成立（第28条输出肯定）或者豁免待核（第28条输出未定）时，不得依本入口输出最终违反结论。审核、检验是否合格、发给批签发证明还是不予批签发通知书属于批签发机构的决定，不在本模型范围；不予批签发的疫苗不得销售（第3款）另设禁止模型，监督销毁或者依法其他处理另设义务模型，第4款的结果公布另设义务模型。批签发机构是否经指定、相关技术要求的内容以及是否取得批签发证明作为外部事实提供。"
      externalFacts := [
        "每批疫苗销售前或者进口的事实",
        "经国务院药品监督管理部门指定的批签发机构按照相关技术要求审核、检验并取得批签发证明的事实（未取得批签发证明即销售或者进口的，填明确否定）"
@@ -352,6 +352,76 @@ theorem art28_exemption_unknown_boundaries :
       art28Exemption.expected .undetermined .undetermined = .undetermined := by
   decide
 
+/-- 第26条第2款与第28条同一批次适用判断：先核第28条免予批签发再判断通常批签发义务与违反 -/
+@[legal_model] def art26ReleaseWithExemption :
+    LegalModel (FactStatus → FactStatus → FactStatus → FactStatus → Art26ReleaseOutcome) :=
+  ⟨{ source := .inEdition ⟨"cn_04_069", "2019-12-01"⟩ 26 "2"
+       "每批疫苗销售前或者进口时，应当经国务院药品监督管理部门指定的批签发机构按照相关技术要求进行审核、检验。符合要求的，发给批签发证明；不符合要求的，发给不予批签发通知书。"
+     methods := [.literal]
+     conclusion := "对同一批次，先以第28条条件（预防、控制传染病疫情或者应对突发事件急需的疫苗 `urgentVaccine`、经国务院药品监督管理部门批准 `approvedByStateRegulator`）核查是否免予批签发：豁免否定（不存在免予批签发）时，按第26条第2款一般规则，销售前或者进口（`sellsOrImportsBatch`）时经指定批签发机构审核、检验并取得批签发证明（`obtainedBatchRelease`）的义务成立，义务成立而未取得批签发证明即销售或者进口的违反成立；豁免肯定（已免予批签发）时，通常批签发义务不成立，不因未取得通常批签发证明而认定违反；豁免未定时，销售前或者进口而缺通常批签发证明的，义务与违反均为未定，不得径行认定违反。"
+     scopeNote := "只核同一批次第26条第2款通常批签发要求与第28条免予批签发之间的适用顺序：先核第28条，再判断第26条第2款的通常义务与违反。第28条的两个条件（急需、经国务院药品监督管理部门批准）由 `art28Exemption` 的同一输出代入；第28条输出否定时本入口与 `art26BatchRelease` 一般规则一致；输出肯定时本入口不设通常批签发义务；输出未定时不得输出肯定的义务或者违反。批准的程序和形式、免予批签发后的质量监管、其他销售条件是否齐全均不在本模型范围；不得把有豁免填作有通常证明，也不得把实际销售填成否，由外部事实的忠实填写保证。"
+     externalFacts := [
+       "涉案疫苗属于预防、控制传染病疫情或者应对突发事件急需疫苗的事实",
+       "该疫苗经国务院药品监督管理部门批准的事实",
+       "每批疫苗销售前或者进口的事实",
+       "经国务院药品监督管理部门指定的批签发机构按照相关技术要求审核、检验并取得批签发证明的事实（未取得批签发证明即销售或者进口的，填明确否定）"
+     ] },
+   fun urgentVaccine approvedByStateRegulator sellsOrImportsBatch obtainedBatchRelease =>
+     let exempt := art28Exemption.expected urgentVaccine approvedByStateRegulator
+     let duty := sellsOrImportsBatch.and exempt.not
+     { dutyApplies := duty
+       violated := duty.and obtainedBatchRelease.not }⟩
+
+-- 参数说明：`urgentVaccine` = 预防、控制传染病疫情或者应对突发事件急需的疫苗；`approvedByStateRegulator` = 经国务院药品监督管理部门批准；`sellsOrImportsBatch` = 每批疫苗销售前或者进口；`obtainedBatchRelease` = 经指定批签发机构按照相关技术要求审核、检验并取得批签发证明。
+-- 本入口先以 `art28Exemption.expected urgentVaccine approvedByStateRegulator` 核查同一批次是否免予批签发，再判断第26条第2款的通常义务与违反。
+
+theorem art26_exempt_duty_iff (u p s o : FactStatus) :
+    (art26ReleaseWithExemption.expected u p s o).dutyApplies = .established ↔
+      s = .established ∧ art28Exemption.expected u p = .negated := by
+  cases u <;> cases p <;> cases s <;> cases o <;> decide
+
+theorem art26_exempt_duty_negated_iff (u p s o : FactStatus) :
+    (art26ReleaseWithExemption.expected u p s o).dutyApplies = .negated ↔
+      s = .negated ∨ art28Exemption.expected u p = .established := by
+  cases u <;> cases p <;> cases s <;> cases o <;> decide
+
+theorem art26_exempt_duty_undetermined_iff (u p s o : FactStatus) :
+    (art26ReleaseWithExemption.expected u p s o).dutyApplies = .undetermined ↔
+      s ≠ .negated ∧ art28Exemption.expected u p ≠ .established ∧
+        (s = .undetermined ∨ art28Exemption.expected u p = .undetermined) := by
+  cases u <;> cases p <;> cases s <;> cases o <;> decide
+
+theorem art26_exempt_violation_iff (u p s o : FactStatus) :
+    (art26ReleaseWithExemption.expected u p s o).violated = .established ↔
+      s = .established ∧ o = .negated ∧ art28Exemption.expected u p = .negated := by
+  cases u <;> cases p <;> cases s <;> cases o <;> decide
+
+theorem art26_exempt_violation_negated_iff (u p s o : FactStatus) :
+    (art26ReleaseWithExemption.expected u p s o).violated = .negated ↔
+      s = .negated ∨ o = .established ∨ art28Exemption.expected u p = .established := by
+  cases u <;> cases p <;> cases s <;> cases o <;> decide
+
+theorem art26_exempt_violation_undetermined_iff (u p s o : FactStatus) :
+    (art26ReleaseWithExemption.expected u p s o).violated = .undetermined ↔
+      s ≠ .negated ∧ o ≠ .established ∧ art28Exemption.expected u p ≠ .established ∧
+        (s = .undetermined ∨ o = .undetermined ∨ art28Exemption.expected u p = .undetermined) := by
+  cases u <;> cases p <;> cases s <;> cases o <;> decide
+
+theorem art26_exempt_table :
+    (art26ReleaseWithExemption.expected .established .negated .established .negated).dutyApplies = .established ∧
+      (art26ReleaseWithExemption.expected .established .negated .established .negated).violated = .established ∧
+      (art26ReleaseWithExemption.expected .established .established .established .negated).dutyApplies = .negated ∧
+      (art26ReleaseWithExemption.expected .established .established .established .negated).violated = .negated ∧
+      (art26ReleaseWithExemption.expected .established .undetermined .established .negated).dutyApplies = .undetermined ∧
+      (art26ReleaseWithExemption.expected .established .undetermined .established .negated).violated = .undetermined ∧
+      (art26ReleaseWithExemption.expected .established .undetermined .established .negated).violated ≠ .established := by
+  decide
+
+theorem art26_exempt_general_agree (s o : FactStatus) :
+    (art26ReleaseWithExemption.expected .established .negated s o).dutyApplies = (art26BatchRelease.expected s o).dutyApplies ∧
+      (art26ReleaseWithExemption.expected .established .negated s o).violated = (art26BatchRelease.expected s o).violated := by
+  cases s <;> cases o <;> decide
+
 /-- 第29条第1款前句：疫苗批签发逐批进行资料审核和抽样检验 -/
 @[legal_model] structure Art29BatchByBatchOutcome where
   /-- 疫苗批签发逐批进行资料审核和抽样检验的义务成立 -/
@@ -423,59 +493,71 @@ theorem art29_batch_unknown_boundaries :
   violated : FactStatus
 
 @[legal_model] def art29DynamicAdjustment :
-    LegalModel (FactStatus → FactStatus → Art29DynamicAdjustmentOutcome) :=
+    LegalModel (FactStatus → FactStatus → FactStatus → Art29DynamicAdjustmentOutcome) :=
   ⟨{ source := .inEdition ⟨"cn_04_069", "2019-12-01"⟩ 29 "1"
        "疫苗批签发应当逐批进行资料审核和抽样检验。疫苗批签发检验项目和检验频次应当根据疫苗质量风险评估情况进行动态调整。"
      methods := [.literal]
-     conclusion := "对疫苗批签发检验项目和检验频次是否适应质量风险进行审查（`testingProgramReviewed`）时，根据疫苗质量风险评估情况动态调整检验项目和检验频次（`adjustedByRiskAssessment`）的义务（`dutyApplies`）成立；义务成立而未动态调整的，违反（`violated`）成立；义务成立而调整情况未定时未定。"
-     scopeNote := "只核第29条第1款后句“疫苗批签发检验项目和检验频次应当根据疫苗质量风险评估情况进行动态调整”，对象为批签发机构。风险评估的具体方法、调整的幅度和周期不在本模型范围；是否已经进行风险评估以及是否据以调整作为外部事实提供。"
+     conclusion := "涉案疫苗批签发检验项目和检验频次属于本款动态调整机制的适用范围（`withinAdjustmentScope`），且根据疫苗质量风险评估情况需要调整检验项目和检验频次（`adjustmentIndicatedByAssessment`）时，动态调整的义务（`dutyApplies`）成立；义务成立而未完成动态调整（`adjustedByRiskAssessment` 明确否定）的，违反（`violated`）成立；义务成立而调整情况未定时未定。尚未开展评估或者评估结论未定的，应当把 `adjustmentIndicatedByAssessment` 填为未定，义务与违反不因评估缺位而被判定为否定；评估结论为无需调整时义务不成立；评估结论表明需要调整时义务成立。"
+     scopeNote := "只核第29条第1款后句“疫苗批签发检验项目和检验频次应当根据疫苗质量风险评估情况进行动态调整”，对象为批签发机构。三个事实分别对应适用范围、需否调整与履行：`withinAdjustmentScope` 表示涉案检验项目和检验频次属于本款动态调整机制的适用范围（批签发机构开展批签发的疫苗检验项目和检验频次，为肯定）；`adjustmentIndicatedByAssessment` 表示根据疫苗质量风险评估情况需要调整（只有评估结论表明需要调整时才填肯定；评估结论表明无需调整时填否定；尚未开展评估、评估结论待核或者无法据以判断是否需要调整时填未定，不得仅因未开展评估而填否定，也不得无评估结论支持即判定应当调整）；`adjustedByRiskAssessment` 表示是否已经根据评估情况完成动态调整（完成调整为肯定，未调整为否定，是否调整待核为未定）。本模型不对是否应当开展评估作出判断；风险评估的具体方法、调整的幅度和周期不在本模型范围。"
      externalFacts := [
-       "对疫苗批签发检验项目和检验频次进行风险评估审查的事实",
-       "根据疫苗质量风险评估情况对检验项目和检验频次进行动态调整的事实"
+       "涉案疫苗批签发检验项目和检验频次属于本款动态调整机制适用范围的事实（批签发机构开展批签发的疫苗检验项目和检验频次，为肯定）",
+       "根据疫苗质量风险评估情况需要调整检验项目和检验频次的事实（评估结论表明需要调整为肯定，表明无需调整为否定，尚未开展评估、评估结论待核或者无法据以判断时填未定，不得径行填否定）",
+       "已经根据疫苗质量风险评估情况完成检验项目和检验频次动态调整的事实（完成调整为肯定，未调整为否定，是否调整待核为未定）"
      ] },
-   fun testingProgramReviewed adjustedByRiskAssessment =>
-     { dutyApplies := testingProgramReviewed
-       violated := testingProgramReviewed.and adjustedByRiskAssessment.not }⟩
+   fun withinAdjustmentScope adjustmentIndicatedByAssessment adjustedByRiskAssessment =>
+     let duty := withinAdjustmentScope.and adjustmentIndicatedByAssessment
+     { dutyApplies := duty
+       violated := duty.and adjustedByRiskAssessment.not }⟩
 
--- 参数说明：`testingProgramReviewed` = 对疫苗批签发检验项目和检验频次是否适应质量风险进行审查；`adjustedByRiskAssessment` = 根据疫苗质量风险评估情况对检验项目和检验频次进行动态调整。
+-- 参数说明：`withinAdjustmentScope` = 属于动态调整机制适用范围；`adjustmentIndicatedByAssessment` = 根据质量风险评估情况需要调整；`adjustedByRiskAssessment` = 已完成动态调整。
 
-theorem art29_adjust_duty_iff (a b : FactStatus) :
-    (art29DynamicAdjustment.expected a b).dutyApplies = .established ↔ a = .established := by
-  cases a <;> cases b <;> decide
+theorem art29_adjust_duty_iff (a b c : FactStatus) :
+    (art29DynamicAdjustment.expected a b c).dutyApplies = .established ↔
+      a = .established ∧ b = .established := by
+  cases a <;> cases b <;> cases c <;> decide
 
-theorem art29_adjust_duty_negated_iff (a b : FactStatus) :
-    (art29DynamicAdjustment.expected a b).dutyApplies = .negated ↔ a = .negated := by
-  cases a <;> cases b <;> decide
+theorem art29_adjust_duty_negated_iff (a b c : FactStatus) :
+    (art29DynamicAdjustment.expected a b c).dutyApplies = .negated ↔
+      a = .negated ∨ b = .negated := by
+  cases a <;> cases b <;> cases c <;> decide
 
-theorem art29_adjust_duty_undetermined_iff (a b : FactStatus) :
-    (art29DynamicAdjustment.expected a b).dutyApplies = .undetermined ↔ a = .undetermined := by
-  cases a <;> cases b <;> decide
+theorem art29_adjust_duty_undetermined_iff (a b c : FactStatus) :
+    (art29DynamicAdjustment.expected a b c).dutyApplies = .undetermined ↔
+      a ≠ .negated ∧ b ≠ .negated ∧ (a = .undetermined ∨ b = .undetermined) := by
+  cases a <;> cases b <;> cases c <;> decide
 
-theorem art29_adjust_violation_iff (a b : FactStatus) :
-    (art29DynamicAdjustment.expected a b).violated = .established ↔ a = .established ∧ b = .negated := by
-  cases a <;> cases b <;> decide
+theorem art29_adjust_violation_iff (a b c : FactStatus) :
+    (art29DynamicAdjustment.expected a b c).violated = .established ↔
+      a = .established ∧ b = .established ∧ c = .negated := by
+  cases a <;> cases b <;> cases c <;> decide
 
-theorem art29_adjust_violation_negated_iff (a b : FactStatus) :
-    (art29DynamicAdjustment.expected a b).violated = .negated ↔ a = .negated ∨ b = .established := by
-  cases a <;> cases b <;> decide
+theorem art29_adjust_violation_negated_iff (a b c : FactStatus) :
+    (art29DynamicAdjustment.expected a b c).violated = .negated ↔
+      a = .negated ∨ b = .negated ∨ c = .established := by
+  cases a <;> cases b <;> cases c <;> decide
 
-theorem art29_adjust_violation_undetermined_iff (a b : FactStatus) :
-    (art29DynamicAdjustment.expected a b).violated = .undetermined ↔
-      a ≠ .negated ∧ b ≠ .established ∧ (a = .undetermined ∨ b = .undetermined) := by
-  cases a <;> cases b <;> decide
+theorem art29_adjust_violation_undetermined_iff (a b c : FactStatus) :
+    (art29DynamicAdjustment.expected a b c).violated = .undetermined ↔
+      a ≠ .negated ∧ b ≠ .negated ∧ c ≠ .established ∧
+        (a = .undetermined ∨ b = .undetermined ∨ c = .undetermined) := by
+  cases a <;> cases b <;> cases c <;> decide
 
 theorem art29_adjust_boundaries :
-    (art29DynamicAdjustment.expected .established .negated).violated = .established ∧
-      (art29DynamicAdjustment.expected .established .established).violated = .negated ∧
-      (art29DynamicAdjustment.expected .negated .negated).violated = .negated ∧
-      (art29DynamicAdjustment.expected .established .negated).dutyApplies = .established := by
+    (art29DynamicAdjustment.expected .established .established .negated).violated = .established ∧
+      (art29DynamicAdjustment.expected .established .established .established).violated = .negated ∧
+      (art29DynamicAdjustment.expected .established .negated .negated).violated = .negated ∧
+      (art29DynamicAdjustment.expected .established .negated .negated).dutyApplies = .negated ∧
+      (art29DynamicAdjustment.expected .established .established .negated).dutyApplies = .established := by
   decide
 
 theorem art29_adjust_unknown_boundaries :
-    (art29DynamicAdjustment.expected .established .undetermined).violated = .undetermined ∧
-      (art29DynamicAdjustment.expected .undetermined .negated).violated = .undetermined ∧
-      (art29DynamicAdjustment.expected .undetermined .established).violated = .negated ∧
-      (art29DynamicAdjustment.expected .undetermined .undetermined).dutyApplies = .undetermined := by
+    (art29DynamicAdjustment.expected .established .undetermined .negated).dutyApplies = .undetermined ∧
+      (art29DynamicAdjustment.expected .established .undetermined .negated).violated = .undetermined ∧
+      (art29DynamicAdjustment.expected .established .undetermined .negated).violated ≠ .established ∧
+      (art29DynamicAdjustment.expected .established .undetermined .negated).violated ≠ .negated ∧
+      (art29DynamicAdjustment.expected .established .established .undetermined).violated = .undetermined ∧
+      (art29DynamicAdjustment.expected .established .undetermined .established).violated = .negated ∧
+      (art29DynamicAdjustment.expected .undetermined .established .negated).dutyApplies = .undetermined := by
   decide
 
 /-- 第29条第2款：对存疑申请资料或者样品的核实义务 -/
@@ -680,7 +762,7 @@ theorem art30_inspect_unknown_boundaries :
        "接到报告的部门应当立即对疫苗上市许可持有人进行现场检查，根据检查结果通知批签发机构对疫苗上市许可持有人的相关产品或者所有产品不予批签发或者暂停批签发，并责令疫苗上市许可持有人整改。疫苗上市许可持有人应当立即整改，并及时将整改情况向责令其整改的部门报告。"
      methods := [.literal]
      conclusion := "根据现场检查结果应当对疫苗上市许可持有人的相关产品或者所有产品不予批签发或者暂停批签发（`suspensionRequiredByInspection`）时，通知批签发机构对相关产品或者所有产品不予批签发或者暂停批签发（`suspensionNotified`）的义务（`dutyApplies`）成立；义务成立而未通知的，违反（`violated`）成立；义务成立而通知情况未定时未定。"
-     scopeNote := "只核第30条第2款接到报告部门根据检查结果通知批签发机构不予批签发或者暂停批签发的义务。“相关产品”与“所有产品”的范围由检查结果确定，不属于本模型判断范围；批签发机构收到通知后如何处理不在本模型范围。责令整改以及持有人的整改义务另设义务模型。检查结果的具体内容和是否已经通知作为外部事实提供。"
+     scopeNote := "只核第30条第2款接到报告部门根据检查结果通知批签发机构不予批签发或者暂停批签发的义务。“相关产品”与“所有产品”的范围由检查结果确定，不属于本模型判断范围；批签发机构收到通知后如何处理不在本模型范围。责令整改本身的义务（接到报告的部门是否责令整改）不在本模型范围，本模型不认定该义务已经履行、成立或者违反；`art30Rectification` 只以持有人已被责令整改作为外部输入核查持有人的整改与报告义务，两者不互相代入，不得把外部输入的“已责令整改”当作部门责令义务已经履行的证明。检查结果的具体内容和是否已经通知作为外部事实提供。"
      externalFacts := [
        "现场检查结果要求对疫苗上市许可持有人的相关产品或者所有产品不予批签发或者暂停批签发的事实",
        "接到报告的部门已经通知批签发机构对相关产品或者所有产品不予批签发或者暂停批签发的事实"
@@ -743,9 +825,9 @@ theorem art30_suspend_unknown_boundaries :
        "接到报告的部门应当立即对疫苗上市许可持有人进行现场检查，根据检查结果通知批签发机构对疫苗上市许可持有人的相关产品或者所有产品不予批签发或者暂停批签发，并责令疫苗上市许可持有人整改。疫苗上市许可持有人应当立即整改，并及时将整改情况向责令其整改的部门报告。"
      methods := [.literal]
      conclusion := "疫苗上市许可持有人被责令整改（`rectificationOrdered`）时，立即整改并及时将整改情况向责令其整改的部门报告（`rectifiedAndReported`）的义务（`dutyApplies`）成立；义务成立而未立即整改或者未及时报告的，违反（`violated`）成立；义务成立而整改、报告情况未定时未定。"
-     scopeNote := "只核第30条第2款后句疫苗上市许可持有人立即整改并及时报告整改情况的义务，报告对象为责令其整改的部门。“立即”“及时”的具体时限、整改是否达到要求不在本模型范围；是否被责令整改、是否立即整改并报告作为外部事实提供。"
+     scopeNote := "只核第30条第2款后句疫苗上市许可持有人立即整改并及时报告整改情况的义务，报告对象为责令其整改的部门。`rectificationOrdered`（被责令整改）是外部输入，仅表示持有人已被责令整改的事实；本模型不据以证明接到报告的部门已经履行责令整改义务，部门责令整改的义务不在本模型范围。“立即”“及时”的具体时限、整改是否达到要求不在本模型范围；是否被责令整改、是否立即整改并报告作为外部事实提供。"
      externalFacts := [
-       "疫苗上市许可持有人被药品监督管理部门责令整改的事实",
+       "疫苗上市许可持有人被药品监督管理部门责令整改的事实（作为外部输入，不由本模型证明部门已履行责令整改义务）",
        "持有人立即整改并及时将整改情况向责令其整改的部门报告的事实"
      ] },
    fun rectificationOrdered rectifiedAndReported =>
