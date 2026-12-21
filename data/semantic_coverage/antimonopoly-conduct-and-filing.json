@@ -231,31 +231,31 @@
     "law_id": "cn_05_041",
     "article": "20",
     "module": "CnLaw.Semantics.Economic.AntiMonopoly.ConductAndFiling",
-    "theorem": "CnLaw.Semantics.Economic.AntiMonopoly.ConductAndFiling.art20_iff"
+    "theorem": "CnLaw.Semantics.Economic.AntiMonopoly.ConductAndFiling.art20_grounds_iff"
   },
   {
     "law_id": "cn_05_041",
     "article": "20",
     "module": "CnLaw.Semantics.Economic.AntiMonopoly.ConductAndFiling",
-    "theorem": "CnLaw.Semantics.Economic.AntiMonopoly.ConductAndFiling.art20_negated_iff"
+    "theorem": "CnLaw.Semantics.Economic.AntiMonopoly.ConductAndFiling.art20_grounds_negated_iff"
   },
   {
     "law_id": "cn_05_041",
     "article": "20",
     "module": "CnLaw.Semantics.Economic.AntiMonopoly.ConductAndFiling",
-    "theorem": "CnLaw.Semantics.Economic.AntiMonopoly.ConductAndFiling.art20_undetermined_iff"
+    "theorem": "CnLaw.Semantics.Economic.AntiMonopoly.ConductAndFiling.art20_grounds_undetermined_iff"
   },
   {
     "law_id": "cn_05_041",
     "article": "20",
     "module": "CnLaw.Semantics.Economic.AntiMonopoly.ConductAndFiling",
-    "theorem": "CnLaw.Semantics.Economic.AntiMonopoly.ConductAndFiling.art20_boundaries"
+    "theorem": "CnLaw.Semantics.Economic.AntiMonopoly.ConductAndFiling.art20_grounds_boundaries"
   },
   {
     "law_id": "cn_05_041",
     "article": "20",
     "module": "CnLaw.Semantics.Economic.AntiMonopoly.ConductAndFiling",
-    "theorem": "CnLaw.Semantics.Economic.AntiMonopoly.ConductAndFiling.art20_unknown_boundaries"
+    "theorem": "CnLaw.Semantics.Economic.AntiMonopoly.ConductAndFiling.art20_grounds_unknown_boundaries"
   },
   {
     "law_id": "cn_05_041",

@@ -349,14 +349,14 @@ theorem art19_unknown_boundaries :
     art19OrganizingAgreement.expected .negated .undetermined .undetermined = .negated := by
   decide
 
-/-- 第20条第1款：经营者证明协议属于法定情形之一时，不适用第17条、第18条第1款、第19条。 -/
-@[legal_model] def art20Exemption :
+/-- 第20条第1款：协议落入法定情形之一并经经营者证明的中间结论（豁免的前提，本身不等于最终豁免）。 -/
+@[legal_model] def art20EnumeratedGrounds :
     LegalModel (FactStatus → FactStatus → FactStatus) :=
   ⟨{ source := ⟨⟨.registered "cn_05_041", "2022-08-01", 20, "1"⟩,
        "经营者能够证明所达成的协议属于下列情形之一的，不适用本法第十七条、第十八条第一款、第十九条的规定："⟩
      methods := [.literal]
-     conclusion := "协议属于第20条第1款所列情形（`agreementWithinEnumeratedPurposes`）且经营者提供证明（`operatorProofProvided`）均确认时，不适用第17条、第18条第1款、第19条成立；任一明确否定时该不适用否定；无明确否定而仍有未核实项时未定。"
-     scopeNote := "只核第20条第1款所列七种情形之一时的豁免。协议是否属于为改进技术、研究开发新产品等七种情形之一以及经营者是否完成证明作为外部事实提供；第20条第2款对第一项至第五项情形的附加证明条件见 `art20AdditionalConditions`，法律责任条款不在本模型展开。"
+     conclusion := "协议属于第20条第1款所列七种情形之一（`agreementWithinEnumeratedPurposes`）且经营者提供证明（`operatorProofProvided`）均确认时，仅成立中间结论——协议落入第20条第1款所列情形并经证明；该中间结论本身不是“不适用第17条、第18条第1款、第19条”的最终豁免。属于第一项至第五项情形的，还须同时满足第20条第2款的附加证明条件（`art20AdditionalConditions`）才能宣告豁免；属于第六项或者第七项情形的，不附加不会严重限制竞争与消费者分享利益的要求。任一明确否定时中间结论否定；无明确否定而仍有未核实项时未定。"
+     scopeNote := "只核第20条第1款所列七种情形之一与经营者提供证明这两项前提，产出的是“落入所列情形并经证明”的中间结论：第17条、第18条第1款、第19条的最终不适用，须对本中间结论适用第20条第2款附加条件（第一项至第五项情形），本模型不单独宣告豁免。协议是否属于为改进技术、研究开发新产品等七种情形之一以及经营者是否完成证明作为外部事实提供；第六项、第七项不额外要求消费者分享利益，法律责任条款不在本模型展开。"
      externalFacts := [
        "协议属于第20条第1款所列七种情形之一",
        "经营者能够证明所达成的协议属于该情形"
@@ -364,34 +364,34 @@ theorem art19_unknown_boundaries :
    fun agreementWithinEnumeratedPurposes operatorProofProvided =>
      agreementWithinEnumeratedPurposes.and operatorProofProvided⟩
 
-theorem art20_iff (agreementWithinEnumeratedPurposes operatorProofProvided : FactStatus) :
-    art20Exemption.expected agreementWithinEnumeratedPurposes operatorProofProvided = .established ↔
+theorem art20_grounds_iff (agreementWithinEnumeratedPurposes operatorProofProvided : FactStatus) :
+    art20EnumeratedGrounds.expected agreementWithinEnumeratedPurposes operatorProofProvided = .established ↔
       agreementWithinEnumeratedPurposes = .established ∧ operatorProofProvided = .established := by
   cases agreementWithinEnumeratedPurposes <;> cases operatorProofProvided <;> decide
 
-theorem art20_negated_iff (agreementWithinEnumeratedPurposes operatorProofProvided : FactStatus) :
-    art20Exemption.expected agreementWithinEnumeratedPurposes operatorProofProvided = .negated ↔
+theorem art20_grounds_negated_iff (agreementWithinEnumeratedPurposes operatorProofProvided : FactStatus) :
+    art20EnumeratedGrounds.expected agreementWithinEnumeratedPurposes operatorProofProvided = .negated ↔
       agreementWithinEnumeratedPurposes = .negated ∨ operatorProofProvided = .negated := by
   cases agreementWithinEnumeratedPurposes <;> cases operatorProofProvided <;> decide
 
-theorem art20_undetermined_iff (agreementWithinEnumeratedPurposes operatorProofProvided : FactStatus) :
-    art20Exemption.expected agreementWithinEnumeratedPurposes operatorProofProvided = .undetermined ↔
+theorem art20_grounds_undetermined_iff (agreementWithinEnumeratedPurposes operatorProofProvided : FactStatus) :
+    art20EnumeratedGrounds.expected agreementWithinEnumeratedPurposes operatorProofProvided = .undetermined ↔
       agreementWithinEnumeratedPurposes ≠ .negated ∧ operatorProofProvided ≠ .negated ∧
         (agreementWithinEnumeratedPurposes = .undetermined ∨ operatorProofProvided = .undetermined) := by
   cases agreementWithinEnumeratedPurposes <;> cases operatorProofProvided <;> decide
 
-theorem art20_boundaries :
-    art20Exemption.expected .established .established = .established ∧
-    art20Exemption.expected .established .negated = .negated ∧
-    art20Exemption.expected .negated .established = .negated ∧
-    art20Exemption.expected .negated .negated = .negated := by
+theorem art20_grounds_boundaries :
+    art20EnumeratedGrounds.expected .established .established = .established ∧
+    art20EnumeratedGrounds.expected .established .negated = .negated ∧
+    art20EnumeratedGrounds.expected .negated .established = .negated ∧
+    art20EnumeratedGrounds.expected .negated .negated = .negated := by
   decide
 
-theorem art20_unknown_boundaries :
-    art20Exemption.expected .established .undetermined = .undetermined ∧
-    art20Exemption.expected .undetermined .established = .undetermined ∧
-    art20Exemption.expected .negated .undetermined = .negated ∧
-    art20Exemption.expected .undetermined .undetermined = .undetermined := by
+theorem art20_grounds_unknown_boundaries :
+    art20EnumeratedGrounds.expected .established .undetermined = .undetermined ∧
+    art20EnumeratedGrounds.expected .undetermined .established = .undetermined ∧
+    art20EnumeratedGrounds.expected .negated .undetermined = .negated ∧
+    art20EnumeratedGrounds.expected .undetermined .undetermined = .undetermined := by
   decide
 
 /-- 第20条第2款：属于第一项至第五项情形的，还应当证明不会严重限制竞争并使消费者分享利益。 -/
@@ -400,8 +400,8 @@ theorem art20_unknown_boundaries :
   ⟨{ source := ⟨⟨.registered "cn_05_041", "2022-08-01", 20, "2"⟩,
        "属于前款第一项至第五项情形，不适用本法第十七条、第十八条第一款、第十九条规定的，经营者还应当证明所达成的协议不会严重限制相关市场的竞争，并且能够使消费者分享由此产生的利益。"⟩
      methods := [.literal]
-     conclusion := "协议属于第20条第1款第一项至第五项情形（`agreementWithinItemsOneToFive`）、不会严重限制相关市场竞争（`doesNotSeriouslyRestrictCompetition`）且能够使消费者分享由此产生的利益（`consumersShareBenefits`）均确认时，第20条第2款附加证明条件成立；任一明确否定时条件否定；无明确否定而仍有未核实项时未定。"
-     scopeNote := "只核第20条第2款对第一项至第五项情形附加的两项证明条件。协议是否属于第一项至第五项情形、是否严重限制相关市场竞争以及消费者能否分享利益作为外部事实提供；第六项、第七项情形不适用附加条件，不在本模型判断。"
+     conclusion := "协议属于第20条第1款第一项至第五项情形（`agreementWithinItemsOneToFive`）、不会严重限制相关市场竞争（`doesNotSeriouslyRestrictCompetition`）且能够使消费者分享由此产生的利益（`consumersShareBenefits`）均确认时，第20条第2款附加证明条件成立；任一明确否定时条件否定；无明确否定而仍有未核实项时未定。附加条件只针对属于第一项至第五项情形的那部分豁免；属于第六项、第七项情形的不要求不会严重限制竞争，也不要求消费者分享利益。"
+     scopeNote := "只核第20条第2款对第一项至第五项情形附加的两项证明条件。协议是否属于第一项至第五项情形、是否严重限制相关市场竞争以及消费者能否分享利益作为外部事实提供；第六项、第七项情形不适用附加条件，不额外要求消费者分享利益，不在本模型判断。"
      externalFacts := [
        "协议属于第20条第1款第一项至第五项情形之一",
        "协议不会严重限制相关市场的竞争",
@@ -636,10 +636,10 @@ theorem art27_unknown_boundaries :
        "经营者提交的文件、资料不完备的，应当在国务院反垄断执法机构规定的期限内补交文件、资料。经营者逾期未补交文件、资料的，视为未申报。"⟩
      methods := [.literal]
      conclusion := "经营者提交的文件、资料不完备（`incompleteDocuments`）时，在国务院反垄断执法机构规定期限内补交文件、资料的义务（`dutyApplies`）成立；义务成立而未在规定期限内补交（`supplementedWithinPeriod` 明确否定）时违反（`violated`）成立，同一情形下视为未申报（`deemedNotFiled`）成立；义务成立而是否补交未定时未定。"
-     scopeNote := "只核第29条文件、资料不完备时的补交义务、逾期未补交的违反与视为未申报。文件、资料是否完备、国务院反垄断执法机构规定的期限以及是否在期限内补交，均作为外部事实提供；视为未申报后的申报处理与法律责任不在本模型展开。"
+     scopeNote := "只核第29条文件、资料不完备时的补交义务、逾期未补交的违反与视为未申报。`supplementedWithinPeriod` 的肯定方向为“在国务院反垄断执法机构规定的期限内补交文件、资料”：已按期补交填确认，逾期未补交填明确否定，是否按期补交待查填未定。文件、资料是否完备、规定期限以及是否按期补交，均作为外部事实提供；视为未申报后的申报处理与法律责任不在本模型展开。"
      externalFacts := [
        "经营者提交的文件、资料不完备",
-       "经营者未在国务院反垄断执法机构规定的期限内补交文件、资料"
+       "经营者在国务院反垄断执法机构规定的期限内补交文件、资料的事实（逾期未补交的，将本项填明确否定；是否按期补交待查的填未定）"
      ] },
    fun incompleteDocuments supplementedWithinPeriod =>
      { dutyApplies := incompleteDocuments
@@ -782,31 +782,31 @@ theorem art30_unknown_boundaries :
   ⟨{ source := ⟨⟨.registered "cn_05_041", "2022-08-01", 30, "1"⟩,
        "国务院反垄断执法机构作出决定前，经营者不得实施集中。"⟩
      methods := [.literal]
-     conclusion := "已收到符合规定的申报文件、资料（`qualifyingFilingReceived`）、国务院反垄断执法机构尚未作出决定（`decisionNotYetMade`）且经营者实施集中（`implementsConcentration`）均确认时，违反第30条第1款禁止成立；任一明确否定时违反否定；无明确否定而仍有未核实项时未定。"
-     scopeNote := "只核第30条第1款后句国务院反垄断执法机构作出决定前经营者不得实施集中。申报文件、资料是否符合规定、是否已作出决定以及是否实施集中作为外部事实提供；第30条第2款国务院反垄断执法机构作出不实施进一步审查决定或者逾期未作出决定时经营者可以实施集中的情形不在本模型展开。"
+     conclusion := "已收到符合第28条规定的申报文件、资料（`qualifyingFilingReceived`）、国务院反垄断执法机构尚未作出决定且仍在三十日初步审查期限内（`noDecisionWithinReviewPeriod`）且经营者实施集中（`implementsConcentration`）均确认时，违反第30条第1款禁止成立；任一明确否定时违反否定；无明确否定而仍有未核实项时未定。三十日初步审查期限已经届满或者已作出不实施进一步审查决定的，依第30条第2款经营者可以实施集中，`noDecisionWithinReviewPeriod` 应填明确否定，不构成本模型下的违反；审查期内抢先实施的肯定对拍照旧成立。"
+     scopeNote := "只核第30条第1款后句国务院反垄断执法机构作出决定前经营者不得实施集中。第二参 `noDecisionWithinReviewPeriod` 限定为“尚未作出决定且三十日初步审查期限尚未届满”：仍在审查期内且未获决定时填确认，已逾期未决定或者已作出不实施进一步审查决定时填明确否定（第30条第2款允许实施集中），是否仍在期限内待查的填未定。申报文件、资料是否符合规定、是否已作出决定、期限是否届满以及是否实施集中作为外部事实提供；第30条第2款的程序细节不在本模型展开。"
      externalFacts := [
        "国务院反垄断执法机构收到符合第28条规定的文件、资料",
-       "国务院反垄断执法机构尚未作出决定",
+       "三十日初步审查期限尚未届满且国务院反垄断执法机构尚未作出决定",
        "经营者实施集中"
      ] },
-   fun qualifyingFilingReceived decisionNotYetMade implementsConcentration =>
-     qualifyingFilingReceived.and (decisionNotYetMade.and implementsConcentration)⟩
+   fun qualifyingFilingReceived noDecisionWithinReviewPeriod implementsConcentration =>
+     qualifyingFilingReceived.and (noDecisionWithinReviewPeriod.and implementsConcentration)⟩
 
-theorem art30_premature_iff (qualifyingFilingReceived decisionNotYetMade implementsConcentration : FactStatus) :
-    art30PrematureConcentration.expected qualifyingFilingReceived decisionNotYetMade implementsConcentration = .established ↔
-      qualifyingFilingReceived = .established ∧ decisionNotYetMade = .established ∧ implementsConcentration = .established := by
-  cases qualifyingFilingReceived <;> cases decisionNotYetMade <;> cases implementsConcentration <;> decide
+theorem art30_premature_iff (qualifyingFilingReceived noDecisionWithinReviewPeriod implementsConcentration : FactStatus) :
+    art30PrematureConcentration.expected qualifyingFilingReceived noDecisionWithinReviewPeriod implementsConcentration = .established ↔
+      qualifyingFilingReceived = .established ∧ noDecisionWithinReviewPeriod = .established ∧ implementsConcentration = .established := by
+  cases qualifyingFilingReceived <;> cases noDecisionWithinReviewPeriod <;> cases implementsConcentration <;> decide
 
-theorem art30_premature_negated_iff (qualifyingFilingReceived decisionNotYetMade implementsConcentration : FactStatus) :
-    art30PrematureConcentration.expected qualifyingFilingReceived decisionNotYetMade implementsConcentration = .negated ↔
-      qualifyingFilingReceived = .negated ∨ decisionNotYetMade = .negated ∨ implementsConcentration = .negated := by
-  cases qualifyingFilingReceived <;> cases decisionNotYetMade <;> cases implementsConcentration <;> decide
+theorem art30_premature_negated_iff (qualifyingFilingReceived noDecisionWithinReviewPeriod implementsConcentration : FactStatus) :
+    art30PrematureConcentration.expected qualifyingFilingReceived noDecisionWithinReviewPeriod implementsConcentration = .negated ↔
+      qualifyingFilingReceived = .negated ∨ noDecisionWithinReviewPeriod = .negated ∨ implementsConcentration = .negated := by
+  cases qualifyingFilingReceived <;> cases noDecisionWithinReviewPeriod <;> cases implementsConcentration <;> decide
 
-theorem art30_premature_undetermined_iff (qualifyingFilingReceived decisionNotYetMade implementsConcentration : FactStatus) :
-    art30PrematureConcentration.expected qualifyingFilingReceived decisionNotYetMade implementsConcentration = .undetermined ↔
-      qualifyingFilingReceived ≠ .negated ∧ decisionNotYetMade ≠ .negated ∧ implementsConcentration ≠ .negated ∧
-        (qualifyingFilingReceived = .undetermined ∨ decisionNotYetMade = .undetermined ∨ implementsConcentration = .undetermined) := by
-  cases qualifyingFilingReceived <;> cases decisionNotYetMade <;> cases implementsConcentration <;> decide
+theorem art30_premature_undetermined_iff (qualifyingFilingReceived noDecisionWithinReviewPeriod implementsConcentration : FactStatus) :
+    art30PrematureConcentration.expected qualifyingFilingReceived noDecisionWithinReviewPeriod implementsConcentration = .undetermined ↔
+      qualifyingFilingReceived ≠ .negated ∧ noDecisionWithinReviewPeriod ≠ .negated ∧ implementsConcentration ≠ .negated ∧
+        (qualifyingFilingReceived = .undetermined ∨ noDecisionWithinReviewPeriod = .undetermined ∨ implementsConcentration = .undetermined) := by
+  cases qualifyingFilingReceived <;> cases noDecisionWithinReviewPeriod <;> cases implementsConcentration <;> decide
 
 theorem art30_premature_boundaries :
     art30PrematureConcentration.expected .established .established .established = .established ∧
