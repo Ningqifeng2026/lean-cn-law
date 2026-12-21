@@ -503,11 +503,11 @@ theorem art44_response_unknown_boundaries :
     (art44BreachResponse.expected .undetermined .undetermined).dutyApplies = .undetermined := by
   decide
 
-/-- 第45条：个人要求删除或者更正其个人信息时网络运营者采取措施的义务与违反。 -/
+/-- 第45条：个人提出适格删除或者更正请求时网络运营者针对相应请求采取措施的义务与违反。 -/
 @[legal_model] structure Art45DeletionCorrectionOutcome where
-  /-- 个人要求删除或者更正时的删除、更正义务成立。 -/
+  /-- 个人提出适格删除或者更正请求时的删除、更正义务成立。 -/
   dutyApplies : FactStatus
-  /-- 个人要求删除或者更正时网络运营者未采取措施予以删除或者更正。 -/
+  /-- 个人提出适格删除或者更正请求时网络运营者未针对该请求采取措施予以删除或者更正。 -/
   violated : FactStatus
 
 @[legal_model] def art45DeletionCorrection :
@@ -515,46 +515,46 @@ theorem art44_response_unknown_boundaries :
   ⟨{ source := ⟨⟨.registered "cn_05_048", "2026-01-01", 45, "1"⟩,
        "个人发现网络运营者违反法律、行政法规的规定或者双方的约定收集、使用其个人信息的，有权要求网络运营者删除其个人信息；发现网络运营者收集、存储的其个人信息有错误的，有权要求网络运营者予以更正。网络运营者应当采取措施予以删除或者更正。"⟩
      methods := [.literal]
-     conclusion := "个人要求网络运营者删除其个人信息，或者要求更正其收集、存储的有错误的信息（`requestsDeletionOrCorrection`）时，网络运营者采取措施予以删除或者更正的义务（`dutyApplies`）成立；义务成立而未采取措施予以删除或者更正（`takesMeasuresToDeleteOrCorrect` 明确否定）时违反（`violated`）成立；义务成立而是否采取措施未定时未定。"
-     scopeNote := "只核第45条个人要求删除或者更正时网络运营者采取措施的义务。个人是否提出删除或者更正要求、网络运营者是否采取措施予以删除或者更正作为外部事实提供；个人是否有权要求删除或者更正的前提（网络运营者违反法律、行政法规规定或者双方约定收集、使用，或者信息有错误）作为外部事实提供；删除、更正的具体程序与期限不在本模型展开；法律责任条款不在本模型展开。"
+     conclusion := "个人提出适格删除或者更正请求——个人发现网络运营者违反法律、行政法规的规定或者双方的约定收集、使用其个人信息而要求删除，或者发现网络运营者收集、存储的其个人信息有错误而要求更正（`eligibleDeletionOrCorrectionRequest`，请求权成立并已向网络运营者行使的复合事实）——时，网络运营者针对该相应请求采取措施予以删除或者更正的义务（`dutyApplies`）成立；义务成立而未针对该请求采取措施予以删除或者更正（`takesMeasuresToDeleteOrCorrect` 明确否定）时违反（`violated`）成立；义务成立而是否采取措施未定时未定。仅提出申请而请求权不成立（请求不适格）的，不得据本模型认定违反。"
+     scopeNote := "只核第45条个人提出适格删除或者更正请求后网络运营者针对相应请求采取措施的义务。是否提出请求、该请求是否适格（个人发现网络运营者违反法律、行政法规的规定或者双方的约定收集、使用其个人信息，或者其收集、存储的个人信息有错误）、网络运营者是否针对相应请求采取措施予以删除或者更正作为外部事实提供；本模型不把单纯提出申请视为已取得权利，请求权不成立（请求不适格）时不得据本模型认定违反；删除、更正的具体程序与期限不在本模型展开；法律责任条款不在本模型展开。"
      externalFacts := [
-       "个人要求网络运营者删除其个人信息，或者要求更正其收集、存储的有错误的信息",
-       "网络运营者采取措施予以删除或者更正"
+       "个人提出适格的删除或者更正请求（个人有权要求删除或者更正，并已要求网络运营者删除其个人信息或者更正其收集、存储的有错误的信息）",
+       "网络运营者针对该相应请求采取措施予以删除或者更正"
      ] },
-   fun requestsDeletionOrCorrection takesMeasuresToDeleteOrCorrect =>
-     { dutyApplies := requestsDeletionOrCorrection
-       violated := requestsDeletionOrCorrection.and takesMeasuresToDeleteOrCorrect.not }⟩
+   fun eligibleDeletionOrCorrectionRequest takesMeasuresToDeleteOrCorrect =>
+     { dutyApplies := eligibleDeletionOrCorrectionRequest
+       violated := eligibleDeletionOrCorrectionRequest.and takesMeasuresToDeleteOrCorrect.not }⟩
 
-theorem art45_duty_iff (requestsDeletionOrCorrection takesMeasuresToDeleteOrCorrect : FactStatus) :
-    (art45DeletionCorrection.expected requestsDeletionOrCorrection takesMeasuresToDeleteOrCorrect).dutyApplies = .established ↔
-      requestsDeletionOrCorrection = .established := by
-  cases requestsDeletionOrCorrection <;> cases takesMeasuresToDeleteOrCorrect <;> decide
+theorem art45_duty_iff (eligibleDeletionOrCorrectionRequest takesMeasuresToDeleteOrCorrect : FactStatus) :
+    (art45DeletionCorrection.expected eligibleDeletionOrCorrectionRequest takesMeasuresToDeleteOrCorrect).dutyApplies = .established ↔
+      eligibleDeletionOrCorrectionRequest = .established := by
+  cases eligibleDeletionOrCorrectionRequest <;> cases takesMeasuresToDeleteOrCorrect <;> decide
 
-theorem art45_duty_negated_iff (requestsDeletionOrCorrection takesMeasuresToDeleteOrCorrect : FactStatus) :
-    (art45DeletionCorrection.expected requestsDeletionOrCorrection takesMeasuresToDeleteOrCorrect).dutyApplies = .negated ↔
-      requestsDeletionOrCorrection = .negated := by
-  cases requestsDeletionOrCorrection <;> cases takesMeasuresToDeleteOrCorrect <;> decide
+theorem art45_duty_negated_iff (eligibleDeletionOrCorrectionRequest takesMeasuresToDeleteOrCorrect : FactStatus) :
+    (art45DeletionCorrection.expected eligibleDeletionOrCorrectionRequest takesMeasuresToDeleteOrCorrect).dutyApplies = .negated ↔
+      eligibleDeletionOrCorrectionRequest = .negated := by
+  cases eligibleDeletionOrCorrectionRequest <;> cases takesMeasuresToDeleteOrCorrect <;> decide
 
-theorem art45_duty_undetermined_iff (requestsDeletionOrCorrection takesMeasuresToDeleteOrCorrect : FactStatus) :
-    (art45DeletionCorrection.expected requestsDeletionOrCorrection takesMeasuresToDeleteOrCorrect).dutyApplies = .undetermined ↔
-      requestsDeletionOrCorrection = .undetermined := by
-  cases requestsDeletionOrCorrection <;> cases takesMeasuresToDeleteOrCorrect <;> decide
+theorem art45_duty_undetermined_iff (eligibleDeletionOrCorrectionRequest takesMeasuresToDeleteOrCorrect : FactStatus) :
+    (art45DeletionCorrection.expected eligibleDeletionOrCorrectionRequest takesMeasuresToDeleteOrCorrect).dutyApplies = .undetermined ↔
+      eligibleDeletionOrCorrectionRequest = .undetermined := by
+  cases eligibleDeletionOrCorrectionRequest <;> cases takesMeasuresToDeleteOrCorrect <;> decide
 
-theorem art45_violation_iff (requestsDeletionOrCorrection takesMeasuresToDeleteOrCorrect : FactStatus) :
-    (art45DeletionCorrection.expected requestsDeletionOrCorrection takesMeasuresToDeleteOrCorrect).violated = .established ↔
-      requestsDeletionOrCorrection = .established ∧ takesMeasuresToDeleteOrCorrect = .negated := by
-  cases requestsDeletionOrCorrection <;> cases takesMeasuresToDeleteOrCorrect <;> decide
+theorem art45_violation_iff (eligibleDeletionOrCorrectionRequest takesMeasuresToDeleteOrCorrect : FactStatus) :
+    (art45DeletionCorrection.expected eligibleDeletionOrCorrectionRequest takesMeasuresToDeleteOrCorrect).violated = .established ↔
+      eligibleDeletionOrCorrectionRequest = .established ∧ takesMeasuresToDeleteOrCorrect = .negated := by
+  cases eligibleDeletionOrCorrectionRequest <;> cases takesMeasuresToDeleteOrCorrect <;> decide
 
-theorem art45_violation_negated_iff (requestsDeletionOrCorrection takesMeasuresToDeleteOrCorrect : FactStatus) :
-    (art45DeletionCorrection.expected requestsDeletionOrCorrection takesMeasuresToDeleteOrCorrect).violated = .negated ↔
-      requestsDeletionOrCorrection = .negated ∨ takesMeasuresToDeleteOrCorrect = .established := by
-  cases requestsDeletionOrCorrection <;> cases takesMeasuresToDeleteOrCorrect <;> decide
+theorem art45_violation_negated_iff (eligibleDeletionOrCorrectionRequest takesMeasuresToDeleteOrCorrect : FactStatus) :
+    (art45DeletionCorrection.expected eligibleDeletionOrCorrectionRequest takesMeasuresToDeleteOrCorrect).violated = .negated ↔
+      eligibleDeletionOrCorrectionRequest = .negated ∨ takesMeasuresToDeleteOrCorrect = .established := by
+  cases eligibleDeletionOrCorrectionRequest <;> cases takesMeasuresToDeleteOrCorrect <;> decide
 
-theorem art45_violation_undetermined_iff (requestsDeletionOrCorrection takesMeasuresToDeleteOrCorrect : FactStatus) :
-    (art45DeletionCorrection.expected requestsDeletionOrCorrection takesMeasuresToDeleteOrCorrect).violated = .undetermined ↔
-      requestsDeletionOrCorrection ≠ .negated ∧ takesMeasuresToDeleteOrCorrect ≠ .established ∧
-        (requestsDeletionOrCorrection = .undetermined ∨ takesMeasuresToDeleteOrCorrect = .undetermined) := by
-  cases requestsDeletionOrCorrection <;> cases takesMeasuresToDeleteOrCorrect <;> decide
+theorem art45_violation_undetermined_iff (eligibleDeletionOrCorrectionRequest takesMeasuresToDeleteOrCorrect : FactStatus) :
+    (art45DeletionCorrection.expected eligibleDeletionOrCorrectionRequest takesMeasuresToDeleteOrCorrect).violated = .undetermined ↔
+      eligibleDeletionOrCorrectionRequest ≠ .negated ∧ takesMeasuresToDeleteOrCorrect ≠ .established ∧
+        (eligibleDeletionOrCorrectionRequest = .undetermined ∨ takesMeasuresToDeleteOrCorrect = .undetermined) := by
+  cases eligibleDeletionOrCorrectionRequest <;> cases takesMeasuresToDeleteOrCorrect <;> decide
 
 theorem art45_boundaries :
     (art45DeletionCorrection.expected .established .negated).violated = .established ∧
@@ -1125,11 +1125,11 @@ theorem art52_unknown_boundaries :
     (art52DomesticProhibitedInfo.expected .undetermined .undetermined).dutyApplies = .undetermined := by
   decide
 
-/-- 第52条：对来源于境外的法律、行政法规禁止发布或者传输的信息通知有关机构阻断传播的义务与违反。 -/
+/-- 第52条：对履职中发现的来源于境外的法律、行政法规禁止发布或者传输的信息，通知有关机构阻断传播的义务与违反。 -/
 @[legal_model] structure Art52OverseasProhibitedInfoOutcome where
-  /-- 对境外来源禁止信息通知有关机构阻断传播的义务成立。 -/
+  /-- 对履职中发现的境外来源禁止信息通知有关机构阻断传播的义务成立。 -/
   dutyApplies : FactStatus
-  /-- 对境外来源的禁止发布或者传输信息未通知有关机构阻断传播。 -/
+  /-- 对履职中发现的境外来源禁止发布或者传输信息未通知有关机构阻断传播。 -/
   violated : FactStatus
 
 @[legal_model] def art52OverseasProhibitedInfo :
@@ -1137,57 +1137,61 @@ theorem art52_unknown_boundaries :
   ⟨{ source := ⟨⟨.registered "cn_05_048", "2026-01-01", 52, "1"⟩,
        "国家网信部门和有关部门依法履行网络信息安全监督管理职责，发现法律、行政法规禁止发布或者传输的信息的，应当要求网络运营者停止传输，采取消除等处置措施，保存有关记录；对来源于中华人民共和国境外的上述信息，应当通知有关机构采取技术措施和其他必要措施阻断传播。"⟩
      methods := [.literal]
-     conclusion := "法律、行政法规禁止发布或者传输的信息来源于中华人民共和国境外（`prohibitedInfoOriginatesOverseas`）时，通知有关机构采取技术措施和其他必要措施阻断传播的义务（`dutyApplies`）成立；义务成立而未通知有关机构采取技术措施和其他必要措施阻断传播（`notifiesAgenciesToBlockDissemination` 明确否定）时违反（`violated`）成立；义务成立而是否通知阻断未定时未定。"
-     scopeNote := "只核第52条对来源于中华人民共和国境外的法律、行政法规禁止发布或者传输的信息通知有关机构采取技术措施和其他必要措施阻断传播的义务。信息来源是否在境外、是否通知有关机构并采取阻断措施作为外部事实提供；境内信息的停止传输、消除与记录义务不在本模型展开；技术措施的具体方式与部门职权依据不在本模型展开；法律责任条款不在本模型展开。"
+     conclusion := "国家网信部门和有关部门依法履行网络信息安全监督管理职责中发现来源于中华人民共和国境外的法律、行政法规禁止发布或者传输的信息（`findsOverseasProhibitedInfo`，由“履职中发现”与“信息来源在境外”复合而成）时，通知有关机构采取技术措施和其他必要措施阻断传播的义务（`dutyApplies`）成立；义务成立而未通知有关机构采取技术措施和其他必要措施阻断传播（`notifiesAgenciesToBlockDissemination` 明确否定）时违反（`violated`）成立；义务成立而是否发出通知未定时未定。部门尚未发现该境外禁止信息的，本款不触发，不得据本模型认定违反。"
+     scopeNote := "只核第52条对履职中发现的来源于中华人民共和国境外的法律、行政法规禁止发布或者传输的信息通知有关机构采取技术措施和其他必要措施阻断传播的义务。触发前提是复合外部事实“主管部门依法履职中发现”与“信息来源在境外”同时成立（`findsOverseasProhibitedInfo`）；境内信息的停止传输、消除与记录义务由 `art52DomesticProhibitedInfo` 处理，不在本模型展开；义务的履行以机关发出通知为准，不要求有关机构已实际完成阻断传播；技术措施的具体方式与部门职权依据不在本模型展开；法律责任条款不在本模型展开。"
      externalFacts := [
-       "法律、行政法规禁止发布或者传输的信息来源于中华人民共和国境外",
-       "通知有关机构采取技术措施和其他必要措施阻断传播"
+       "国家网信部门和有关部门依法履行网络信息安全监督管理职责中发现来源于中华人民共和国境外的法律、行政法规禁止发布或者传输的信息（“履职中发现”与“信息来源在境外”的复合事实）",
+       "通知有关机构采取技术措施和其他必要措施阻断传播（以机关发出通知为准，不要求有关机构实际完成阻断）"
      ] },
-   fun prohibitedInfoOriginatesOverseas notifiesAgenciesToBlockDissemination =>
-     { dutyApplies := prohibitedInfoOriginatesOverseas
-       violated := prohibitedInfoOriginatesOverseas.and notifiesAgenciesToBlockDissemination.not }⟩
+   fun findsOverseasProhibitedInfo notifiesAgenciesToBlockDissemination =>
+     { dutyApplies := findsOverseasProhibitedInfo
+       violated := findsOverseasProhibitedInfo.and notifiesAgenciesToBlockDissemination.not }⟩
 
-theorem art52_overseas_duty_iff (prohibitedInfoOriginatesOverseas notifiesAgenciesToBlockDissemination : FactStatus) :
-    (art52OverseasProhibitedInfo.expected prohibitedInfoOriginatesOverseas notifiesAgenciesToBlockDissemination).dutyApplies = .established ↔
-      prohibitedInfoOriginatesOverseas = .established := by
-  cases prohibitedInfoOriginatesOverseas <;> cases notifiesAgenciesToBlockDissemination <;> decide
+theorem art52_overseas_duty_iff (findsOverseasProhibitedInfo notifiesAgenciesToBlockDissemination : FactStatus) :
+    (art52OverseasProhibitedInfo.expected findsOverseasProhibitedInfo notifiesAgenciesToBlockDissemination).dutyApplies = .established ↔
+      findsOverseasProhibitedInfo = .established := by
+  cases findsOverseasProhibitedInfo <;> cases notifiesAgenciesToBlockDissemination <;> decide
 
-theorem art52_overseas_duty_negated_iff (prohibitedInfoOriginatesOverseas notifiesAgenciesToBlockDissemination : FactStatus) :
-    (art52OverseasProhibitedInfo.expected prohibitedInfoOriginatesOverseas notifiesAgenciesToBlockDissemination).dutyApplies = .negated ↔
-      prohibitedInfoOriginatesOverseas = .negated := by
-  cases prohibitedInfoOriginatesOverseas <;> cases notifiesAgenciesToBlockDissemination <;> decide
+theorem art52_overseas_duty_negated_iff (findsOverseasProhibitedInfo notifiesAgenciesToBlockDissemination : FactStatus) :
+    (art52OverseasProhibitedInfo.expected findsOverseasProhibitedInfo notifiesAgenciesToBlockDissemination).dutyApplies = .negated ↔
+      findsOverseasProhibitedInfo = .negated := by
+  cases findsOverseasProhibitedInfo <;> cases notifiesAgenciesToBlockDissemination <;> decide
 
-theorem art52_overseas_duty_undetermined_iff (prohibitedInfoOriginatesOverseas notifiesAgenciesToBlockDissemination : FactStatus) :
-    (art52OverseasProhibitedInfo.expected prohibitedInfoOriginatesOverseas notifiesAgenciesToBlockDissemination).dutyApplies = .undetermined ↔
-      prohibitedInfoOriginatesOverseas = .undetermined := by
-  cases prohibitedInfoOriginatesOverseas <;> cases notifiesAgenciesToBlockDissemination <;> decide
+theorem art52_overseas_duty_undetermined_iff (findsOverseasProhibitedInfo notifiesAgenciesToBlockDissemination : FactStatus) :
+    (art52OverseasProhibitedInfo.expected findsOverseasProhibitedInfo notifiesAgenciesToBlockDissemination).dutyApplies = .undetermined ↔
+      findsOverseasProhibitedInfo = .undetermined := by
+  cases findsOverseasProhibitedInfo <;> cases notifiesAgenciesToBlockDissemination <;> decide
 
-theorem art52_overseas_violation_iff (prohibitedInfoOriginatesOverseas notifiesAgenciesToBlockDissemination : FactStatus) :
-    (art52OverseasProhibitedInfo.expected prohibitedInfoOriginatesOverseas notifiesAgenciesToBlockDissemination).violated = .established ↔
-      prohibitedInfoOriginatesOverseas = .established ∧ notifiesAgenciesToBlockDissemination = .negated := by
-  cases prohibitedInfoOriginatesOverseas <;> cases notifiesAgenciesToBlockDissemination <;> decide
+theorem art52_overseas_violation_iff (findsOverseasProhibitedInfo notifiesAgenciesToBlockDissemination : FactStatus) :
+    (art52OverseasProhibitedInfo.expected findsOverseasProhibitedInfo notifiesAgenciesToBlockDissemination).violated = .established ↔
+      findsOverseasProhibitedInfo = .established ∧ notifiesAgenciesToBlockDissemination = .negated := by
+  cases findsOverseasProhibitedInfo <;> cases notifiesAgenciesToBlockDissemination <;> decide
 
-theorem art52_overseas_violation_negated_iff (prohibitedInfoOriginatesOverseas notifiesAgenciesToBlockDissemination : FactStatus) :
-    (art52OverseasProhibitedInfo.expected prohibitedInfoOriginatesOverseas notifiesAgenciesToBlockDissemination).violated = .negated ↔
-      prohibitedInfoOriginatesOverseas = .negated ∨ notifiesAgenciesToBlockDissemination = .established := by
-  cases prohibitedInfoOriginatesOverseas <;> cases notifiesAgenciesToBlockDissemination <;> decide
+theorem art52_overseas_violation_negated_iff (findsOverseasProhibitedInfo notifiesAgenciesToBlockDissemination : FactStatus) :
+    (art52OverseasProhibitedInfo.expected findsOverseasProhibitedInfo notifiesAgenciesToBlockDissemination).violated = .negated ↔
+      findsOverseasProhibitedInfo = .negated ∨ notifiesAgenciesToBlockDissemination = .established := by
+  cases findsOverseasProhibitedInfo <;> cases notifiesAgenciesToBlockDissemination <;> decide
 
-theorem art52_overseas_violation_undetermined_iff (prohibitedInfoOriginatesOverseas notifiesAgenciesToBlockDissemination : FactStatus) :
-    (art52OverseasProhibitedInfo.expected prohibitedInfoOriginatesOverseas notifiesAgenciesToBlockDissemination).violated = .undetermined ↔
-      prohibitedInfoOriginatesOverseas ≠ .negated ∧ notifiesAgenciesToBlockDissemination ≠ .established ∧
-        (prohibitedInfoOriginatesOverseas = .undetermined ∨ notifiesAgenciesToBlockDissemination = .undetermined) := by
-  cases prohibitedInfoOriginatesOverseas <;> cases notifiesAgenciesToBlockDissemination <;> decide
+theorem art52_overseas_violation_undetermined_iff (findsOverseasProhibitedInfo notifiesAgenciesToBlockDissemination : FactStatus) :
+    (art52OverseasProhibitedInfo.expected findsOverseasProhibitedInfo notifiesAgenciesToBlockDissemination).violated = .undetermined ↔
+      findsOverseasProhibitedInfo ≠ .negated ∧ notifiesAgenciesToBlockDissemination ≠ .established ∧
+        (findsOverseasProhibitedInfo = .undetermined ∨ notifiesAgenciesToBlockDissemination = .undetermined) := by
+  cases findsOverseasProhibitedInfo <;> cases notifiesAgenciesToBlockDissemination <;> decide
 
 theorem art52_overseas_boundaries :
     (art52OverseasProhibitedInfo.expected .established .negated).violated = .established ∧
+    (art52OverseasProhibitedInfo.expected .established .negated).dutyApplies = .established ∧
     (art52OverseasProhibitedInfo.expected .established .established).violated = .negated ∧
     (art52OverseasProhibitedInfo.expected .negated .negated).violated = .negated ∧
-    (art52OverseasProhibitedInfo.expected .established .negated).dutyApplies = .established := by
+    (art52OverseasProhibitedInfo.expected .negated .negated).dutyApplies = .negated ∧
+    (art52OverseasProhibitedInfo.expected .negated .established).violated = .negated := by
   decide
 
 theorem art52_overseas_unknown_boundaries :
     (art52OverseasProhibitedInfo.expected .established .undetermined).violated = .undetermined ∧
+    (art52OverseasProhibitedInfo.expected .established .undetermined).dutyApplies = .established ∧
     (art52OverseasProhibitedInfo.expected .undetermined .negated).violated = .undetermined ∧
+    (art52OverseasProhibitedInfo.expected .undetermined .negated).dutyApplies = .undetermined ∧
     (art52OverseasProhibitedInfo.expected .undetermined .established).violated = .negated ∧
     (art52OverseasProhibitedInfo.expected .undetermined .undetermined).dutyApplies = .undetermined := by
   decide
