@@ -99,7 +99,7 @@ theorem coreDataRegime_iff (t : DataTier) :
         "重要数据的处理者应当明确数据安全负责人和管理机构，落实数据安全保护责任。"
      methods := [.literal]
      conclusion := "明确数据安全负责人和管理机构、落实数据安全保护责任的主体限于重要数据的处理者；按第21条第1款、第3款，以所处理的数据已列入重要数据目录为识别依据。"
-     scopeNote := "仅确认主体范围，不确认是否已经实际明确负责人或设立管理机构。属于核心数据但所处理的数据未列入重要数据目录的，本款不当然适用；列入目录的则适用。"
+     scopeNote := "仅确认主体范围，不确认是否已经实际明确负责人或设立管理机构。主体范围以所处理的数据已列入重要数据目录为唯一识别依据：属于核心数据但所处理的数据未列入重要数据目录的，本款不当然适用；列入目录的则适用；未列入目录的一般数据（普通未入目录）同样不适用。"
      externalFacts := ["所处理的数据是否列入重要数据目录。"] },
    fun p => p.inImportantCatalog⟩
 
@@ -107,6 +107,24 @@ theorem core_without_important_catalog_not_scope (p : DataProfile)
     (_hcore : p.isCoreData = true) (hcatalog : p.inImportantCatalog = false) :
     importantDataScope.expected p = false := by
   simpa [importantDataScope] using hcatalog
+
+/-- 第27条第2款主体范围的全称刻画：对任意数据轮廓，入口输出等于所处理的数据是否已列入重要数据目录。 -/
+theorem importantDataScope_eq_catalog (p : DataProfile) :
+    importantDataScope.expected p = p.inImportantCatalog := by
+  rfl
+
+theorem importantDataScope_iff (p : DataProfile) :
+    importantDataScope.expected p = true ↔ p.inImportantCatalog = true := by
+  cases p with
+  | mk catalog core => cases catalog <;> cases core <;> decide
+
+/-- 第27条第2款主体范围四种布尔组合逐格复核：仅“已列入重要数据目录”为真；普通未入目录（未入目录且非核心）为假。 -/
+theorem importantDataScope_four_profiles :
+    importantDataScope.expected ⟨true, true⟩ = true ∧
+      importantDataScope.expected ⟨true, false⟩ = true ∧
+      importantDataScope.expected ⟨false, true⟩ = false ∧
+      importantDataScope.expected ⟨false, false⟩ = false := by
+  decide
 
 /-- 第29条第1款：风险监测、补救、处置、告知与报告义务不按数据类别设限。 -/
 @[legal_model] def riskMonitoringScope : LegalModel (DataProfile → Bool) :=
@@ -127,7 +145,7 @@ theorem riskMonitoring_appliesToAll (p : DataProfile) :
         "重要数据的处理者应当按照规定对其数据处理活动定期开展风险评估，并向有关主管部门报送风险评估报告。"
      methods := [.literal]
      conclusion := "定期开展风险评估并报送报告的义务主体限于重要数据的处理者，以所处理的数据已列入重要数据目录为识别依据。"
-     scopeNote := "仅确认主体范围与定期评估、报送两项要求；评估周期、报告格式及内容另依规定确认。属于核心数据但所处理的数据未列入重要数据目录的，本款不当然适用；列入目录的则适用。"
+     scopeNote := "仅确认主体范围与定期评估、报送两项要求；评估周期、报告格式及内容另依规定确认。主体范围与第27条第2款相同，以所处理的数据已列入重要数据目录为唯一识别依据：属于核心数据但所处理的数据未列入重要数据目录的，本款不当然适用；列入目录的则适用；未列入目录的一般数据（普通未入目录）同样不适用。"
      externalFacts := ["所处理的数据是否列入重要数据目录。"] },
    fun p => p.inImportantCatalog⟩
 
@@ -139,6 +157,14 @@ theorem importantCatalog_true_duties (p : DataProfile)
     (hcatalog : p.inImportantCatalog = true) :
     importantDataScope.expected p = true ∧ riskAssessmentScope.expected p = true := by
   simp [importantDataScope, riskAssessmentScope, hcatalog]
+
+/-- 第30条第1款主体范围四种布尔组合逐格复核：与第27条第2款相同，仅“已列入重要数据目录”为真；普通未入目录为假。 -/
+theorem riskAssessmentScope_four_profiles :
+    riskAssessmentScope.expected ⟨true, true⟩ = true ∧
+      riskAssessmentScope.expected ⟨true, false⟩ = true ∧
+      riskAssessmentScope.expected ⟨false, true⟩ = false ∧
+      riskAssessmentScope.expected ⟨false, false⟩ = false := by
+  decide
 
 /-- 第31条：重要数据出境的路径按是否为关键信息基础设施运营者分流。 -/
 @[legal_model, legal_non_action] inductive ExportRoute where
