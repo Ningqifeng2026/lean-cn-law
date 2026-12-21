@@ -24,7 +24,7 @@ open CnLaw CnLaw.Organization
        "金融机构不得为身份不明的客户提供服务或者与其进行交易，不得为客户开立匿名账户或者假名账户，不得为冒用他人身份的客户开立账户。"⟩
      methods := [.literal]
      conclusion := "为身份不明的客户提供服务或者与其进行交易（`providesService`）且客户身份不明（`identityUnknown`）均确认时违反成立；任一明确否定时违反否定；无明确否定而仍有未核实项时未定。"
-     scopeNote := "只核第28条第2款第一句的禁止性规定。客户身份是否已按本法规定识别、是否属于采取合理措施仍不能确认身份的情形，以及金融机构是否实际提供服务或者与其交易，均作为外部事实提供。第1款建立客户尽职调查制度的义务、匿名账户与假名账户开户禁止及冒用他人身份开户禁止，见相邻模型。"
+     scopeNote := "只核第28条第2款第一句的禁止性规定。客户身份是否已按本法规定识别、是否属于采取合理措施仍不能确认身份的情形，以及金融机构是否实际提供服务或者与其交易，均作为外部事实提供。第1款建立客户尽职调查制度的义务不在本模型范围（本专题未设建制模型）；匿名账户与假名账户开户禁止及冒用他人身份开户禁止，见相邻开户模型。"
      externalFacts := [
        "金融机构为身份不明的客户提供服务或者与其进行交易的事实",
        "客户身份是否明确（是否按照本法规定识别，是否属于采取合理措施仍不能确认身份）"
@@ -394,7 +394,7 @@ theorem art35_suspicious_unknown_boundaries :
 @[legal_model] structure Art35ConfidentialityOutcome where
   /-- 提交可疑交易报告情况的保密义务成立。 -/
   dutyApplies : FactStatus
-  /-- 披露提交可疑交易报告的情况。 -/
+  /-- 已披露提交可疑交易报告的情况（在报告已提交的前提下违反成立）。 -/
   violated : FactStatus
 
 @[legal_model] def art35Confidentiality :
@@ -410,7 +410,7 @@ theorem art35_suspicious_unknown_boundaries :
      ] },
    fun reportSubmitted disclosed =>
      { dutyApplies := reportSubmitted
-       violated := reportSubmitted.and disclosed.not }⟩
+       violated := reportSubmitted.and disclosed }⟩
 
 theorem art35_confidential_duty_iff (reportSubmitted disclosed : FactStatus) :
     (art35Confidentiality.expected reportSubmitted disclosed).dutyApplies = .established ↔
@@ -429,31 +429,31 @@ theorem art35_confidential_duty_undetermined_iff (reportSubmitted disclosed : Fa
 
 theorem art35_confidential_violation_iff (reportSubmitted disclosed : FactStatus) :
     (art35Confidentiality.expected reportSubmitted disclosed).violated = .established ↔
-      reportSubmitted = .established ∧ disclosed = .negated := by
+      reportSubmitted = .established ∧ disclosed = .established := by
   cases reportSubmitted <;> cases disclosed <;> decide
 
 theorem art35_confidential_violation_negated_iff (reportSubmitted disclosed : FactStatus) :
     (art35Confidentiality.expected reportSubmitted disclosed).violated = .negated ↔
-      reportSubmitted = .negated ∨ disclosed = .established := by
+      reportSubmitted = .negated ∨ disclosed = .negated := by
   cases reportSubmitted <;> cases disclosed <;> decide
 
 theorem art35_confidential_violation_undetermined_iff (reportSubmitted disclosed : FactStatus) :
     (art35Confidentiality.expected reportSubmitted disclosed).violated = .undetermined ↔
-      reportSubmitted ≠ .negated ∧ disclosed ≠ .established ∧
+      reportSubmitted ≠ .negated ∧ disclosed ≠ .negated ∧
         (reportSubmitted = .undetermined ∨ disclosed = .undetermined) := by
   cases reportSubmitted <;> cases disclosed <;> decide
 
 theorem art35_confidential_boundaries :
-    (art35Confidentiality.expected .established .negated).violated = .established ∧
-    (art35Confidentiality.expected .established .established).violated = .negated ∧
-    (art35Confidentiality.expected .negated .negated).violated = .negated ∧
-    (art35Confidentiality.expected .established .negated).dutyApplies = .established := by
+    (art35Confidentiality.expected .established .established).violated = .established ∧
+    (art35Confidentiality.expected .established .negated).violated = .negated ∧
+    (art35Confidentiality.expected .negated .established).violated = .negated ∧
+    (art35Confidentiality.expected .established .established).dutyApplies = .established := by
   decide
 
 theorem art35_confidential_unknown_boundaries :
     (art35Confidentiality.expected .established .undetermined).violated = .undetermined ∧
-    (art35Confidentiality.expected .undetermined .negated).violated = .undetermined ∧
-    (art35Confidentiality.expected .undetermined .established).violated = .negated ∧
+    (art35Confidentiality.expected .undetermined .established).violated = .undetermined ∧
+    (art35Confidentiality.expected .undetermined .negated).violated = .negated ∧
     (art35Confidentiality.expected .undetermined .undetermined).dutyApplies = .undetermined := by
   decide
 
@@ -704,11 +704,11 @@ theorem art39_complaint_unknown_boundaries :
   ⟨{ source := ⟨⟨.registered "cn_05_039", "2025-01-01", 40, "3"⟩,
        "反洗钱特别预防措施包括立即停止向名单所列对象及其代理人、受其指使的组织和人员、其直接或者间接控制的组织提供金融等服务或者资金、资产，立即限制相关资金、资产转移等。"⟩
      methods := [.literal]
-     conclusion := "对象属于第40条第1款名单所列对象及其代理人、受其指使的组织和人员、其直接或者间接控制的组织（`listedObject`）确认，且向其提供金融等服务或者资金、资产（`providesServiceOrAssets`）与未立即限制相关资金、资产转移（`failsToRestrictTransfer`）任一确认时，违反第40条反洗钱特别预防措施要求成立；对象不在名单范围，或者两项行为均明确否定时违反否定；对象在名单范围而行为均未核实时未定。"
-     scopeNote := "只核第40条对名单所列对象采取反洗钱特别预防措施的义务与违反。对象是否属于名单所列对象及其代理人、受其指使的组织和人员、其直接或者间接控制的组织由外部事实提供；名单的认定、异议复核与行政复议、被限制资金资产的申请使用以及善意第三人保护不在本模型展开。金融机构对该名单的核查与报告义务见第41条模型。"
+     conclusion := "对象属于第40条第1款名单所列对象及其代理人、受其指使的组织和人员、其直接或者间接控制的组织（`listedObject`）确认，且向其提供金融等服务或者资金、资产（`providesServiceOrAssets`，指应当立即停止后仍继续提供）与未立即限制相关资金、资产转移（`failsToRestrictTransfer`）任一确认时，违反第40条反洗钱特别预防措施要求成立；对象不在名单范围，或者两项行为均明确否定时违反否定；对象在名单范围而行为均未核实时未定。"
+     scopeNote := "只核第40条对名单所列对象采取反洗钱特别预防措施的义务与违反。对象是否属于名单所列对象及其代理人、受其指使的组织和人员、其直接或者间接控制的组织由外部事实提供；名单的认定、异议复核与行政复议、被限制资金资产的申请使用以及善意第三人保护不在本模型展开。`providesServiceOrAssets` 的“提供”专指依照第40条要求应当立即停止后仍继续提供；列名前已完成、列名后立即停办的服务或者资金、资产不计入该项事实。金融机构对该名单的核查与报告义务见第41条模型。"
      externalFacts := [
        "对象属于第40条第1款名单所列对象及其代理人、受其指使的组织和人员、其直接或者间接控制的组织的事实",
-       "向名单所列对象等提供金融等服务或者资金、资产的事实",
+       "在应当立即停止提供后仍继续向名单所列对象等提供金融等服务或者资金、资产的事实（列名前已完成、列名后立即停办的不计入）",
        "未立即限制相关资金、资产转移的事实"
      ] },
    fun listedObject providesServiceOrAssets failsToRestrictTransfer =>
