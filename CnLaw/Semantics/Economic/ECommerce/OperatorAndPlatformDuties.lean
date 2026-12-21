@@ -258,71 +258,124 @@ theorem art17_false_publicity_unknown_boundaries :
     art17FalsePublicity.expected .undetermined .undetermined .undetermined = .undetermined := by
   decide
 
-/-- 第24条第2款：收到用户信息查询、更正、删除或者注销申请后核实身份并及时处理的义务与违反。 -/
+/-- 第24条第2款：收到用户信息查询、更正、删除申请后核实身份并及时处理的义务与违反，以及用户注销后立即删除用户信息（法律、行政法规规定或者双方约定保存的除外）的义务与违反。 -/
 @[legal_model] structure Art24UserInfoOutcome where
-  /-- 收到用户信息查询、更正、删除或者注销申请后核实身份并及时处理的义务成立。 -/
-  dutyApplies : FactStatus
-  /-- 收到申请而未在核实身份后及时提供查询、更正、删除服务或者在用户注销时未立即删除用户信息。 -/
-  violated : FactStatus
+  /-- 收到用户信息查询、更正、删除的申请后核实身份并及时处理的义务成立。 -/
+  requestDutyApplies : FactStatus
+  /-- 收到查询、更正、删除的申请而未在核实身份后及时提供相应服务。 -/
+  requestViolated : FactStatus
+  /-- 用户注销后立即删除该用户信息的义务成立。 -/
+  cancellationDutyApplies : FactStatus
+  /-- 用户注销后未立即删除该用户信息，且不属于法律、行政法规规定或者双方约定保存的情形。 -/
+  cancellationViolated : FactStatus
 
 @[legal_model] def art24UserInfo :
-    LegalModel (FactStatus → FactStatus → Art24UserInfoOutcome) :=
+    LegalModel (FactStatus → FactStatus → FactStatus → FactStatus → Art24UserInfoOutcome) :=
   ⟨{ source := ⟨⟨.registered "cn_05_052", "2019-01-01", 24, "2"⟩,
        "电子商务经营者收到用户信息查询或者更正、删除的申请的，应当在核实身份后及时提供查询或者更正、删除用户信息。用户注销的，电子商务经营者应当立即删除该用户的信息；依照法律、行政法规的规定或者双方约定保存的，依照其规定。"⟩
      methods := [.literal]
-     conclusion := "电子商务经营者收到用户信息查询、更正、删除或者注销的申请（`userRequestReceived`）时，在核实身份后及时提供查询、更正、删除用户信息或者在注销时立即删除该用户信息的义务（`dutyApplies`）成立；义务成立而未核实身份后及时处理（`requestHandledAfterIdentityVerification` 明确否定）时违反（`violated`）成立；义务成立而是否处理未定时未定。"
-     scopeNote := "只核第24条第2款收到申请后的身份核实与及时处理义务。是否收到申请、是否核实身份并及时处理以及法律、行政法规规定或者双方约定保存的例外，均作为外部事实提供；第24条第1款明示查询、更正、删除、注销的方式程序且不得设置不合理条件的义务不在本模型展开；法律责任条款不在本模型展开。"
+     conclusion := "两种触发事实分开输入。收到用户信息查询、更正、删除的申请（`queryCorrectionDeletionRequestReceived`，不含仅提交的注销申请）时，在核实身份后及时提供查询、更正、删除用户信息的义务（`requestDutyApplies`）成立，义务成立而未在核实身份后及时处理（`handledAfterIdentityVerification` 明确否定）时该项违反（`requestViolated`）成立；用户注销（`userAccountCancelled`，指注销已经完成，仅提交注销申请不属于注销）时，立即删除该用户信息的义务（`cancellationDutyApplies`）成立，义务成立而未立即删除且不属于法律、行政法规规定或者双方约定保存的情形（`deletedImmediatelyOrRetainedException` 明确否定）时该项违反（`cancellationViolated`）成立。两项义务与违反分别随各自的触发事实分派，未触发的一项为否定；无明确否定而仍有未核实项时未定。"
+     scopeNote := "只核第24条第2款的两种触发事实：收到查询、更正、删除申请后的身份核实与及时处理（`queryCorrectionDeletionRequestReceived`），以及用户注销后的立即删除（`userAccountCancelled`）。仅提交注销申请、注销仍在确认中且账户仍可用的，不属于 `queryCorrectionDeletionRequestReceived`，也不属于 `userAccountCancelled`（两者均填明确否定，本款两项义务均不触发）；注销完成才填 `userAccountCancelled` 确认。是否核实身份并及时处理（`handledAfterIdentityVerification`）以及是否立即删除或者依法、依约保存（`deletedImmediatelyOrRetainedException`，已立即删除或者属于保存例外均可填确认）作为外部事实提供。第24条第1款明示查询、更正、删除、注销的方式程序且不得设置不合理条件的义务不在本模型展开；法律责任条款不在本模型展开。"
      externalFacts := [
-       "电子商务经营者收到用户信息查询、更正、删除或者注销的申请",
-       "核实身份后及时提供查询、更正、删除用户信息，或者在用户注销时立即删除该用户的信息（法律、行政法规规定或者双方约定保存的除外）"
+       "电子商务经营者收到用户信息查询、更正、删除的申请（不包括仅提交注销申请）",
+       "电子商务经营者在核实身份后及时提供查询、更正、删除用户信息",
+       "用户注销（注销完成，而非仅提交注销申请）",
+       "电子商务经营者在用户注销后立即删除该用户的信息，或者属于依照法律、行政法规的规定或者双方约定保存的情形"
      ] },
-   fun userRequestReceived requestHandledAfterIdentityVerification =>
-     { dutyApplies := userRequestReceived
-       violated := userRequestReceived.and requestHandledAfterIdentityVerification.not }⟩
+   fun queryCorrectionDeletionRequestReceived handledAfterIdentityVerification userAccountCancelled deletedImmediatelyOrRetainedException =>
+     { requestDutyApplies := queryCorrectionDeletionRequestReceived
+       requestViolated := queryCorrectionDeletionRequestReceived.and handledAfterIdentityVerification.not
+       cancellationDutyApplies := userAccountCancelled
+       cancellationViolated := userAccountCancelled.and deletedImmediatelyOrRetainedException.not }⟩
 
-theorem art24_duty_iff (userRequestReceived requestHandledAfterIdentityVerification : FactStatus) :
-    (art24UserInfo.expected userRequestReceived requestHandledAfterIdentityVerification).dutyApplies = .established ↔
-      userRequestReceived = .established := by
-  cases userRequestReceived <;> cases requestHandledAfterIdentityVerification <;> decide
+theorem art24_request_duty_iff (queryCorrectionDeletionRequestReceived handledAfterIdentityVerification userAccountCancelled deletedImmediatelyOrRetainedException : FactStatus) :
+    (art24UserInfo.expected queryCorrectionDeletionRequestReceived handledAfterIdentityVerification userAccountCancelled deletedImmediatelyOrRetainedException).requestDutyApplies = .established ↔
+      queryCorrectionDeletionRequestReceived = .established := by
+  cases queryCorrectionDeletionRequestReceived <;> cases handledAfterIdentityVerification <;> cases userAccountCancelled <;> cases deletedImmediatelyOrRetainedException <;> decide
 
-theorem art24_duty_negated_iff (userRequestReceived requestHandledAfterIdentityVerification : FactStatus) :
-    (art24UserInfo.expected userRequestReceived requestHandledAfterIdentityVerification).dutyApplies = .negated ↔
-      userRequestReceived = .negated := by
-  cases userRequestReceived <;> cases requestHandledAfterIdentityVerification <;> decide
+theorem art24_request_duty_negated_iff (queryCorrectionDeletionRequestReceived handledAfterIdentityVerification userAccountCancelled deletedImmediatelyOrRetainedException : FactStatus) :
+    (art24UserInfo.expected queryCorrectionDeletionRequestReceived handledAfterIdentityVerification userAccountCancelled deletedImmediatelyOrRetainedException).requestDutyApplies = .negated ↔
+      queryCorrectionDeletionRequestReceived = .negated := by
+  cases queryCorrectionDeletionRequestReceived <;> cases handledAfterIdentityVerification <;> cases userAccountCancelled <;> cases deletedImmediatelyOrRetainedException <;> decide
 
-theorem art24_duty_undetermined_iff (userRequestReceived requestHandledAfterIdentityVerification : FactStatus) :
-    (art24UserInfo.expected userRequestReceived requestHandledAfterIdentityVerification).dutyApplies = .undetermined ↔
-      userRequestReceived = .undetermined := by
-  cases userRequestReceived <;> cases requestHandledAfterIdentityVerification <;> decide
+theorem art24_request_duty_undetermined_iff (queryCorrectionDeletionRequestReceived handledAfterIdentityVerification userAccountCancelled deletedImmediatelyOrRetainedException : FactStatus) :
+    (art24UserInfo.expected queryCorrectionDeletionRequestReceived handledAfterIdentityVerification userAccountCancelled deletedImmediatelyOrRetainedException).requestDutyApplies = .undetermined ↔
+      queryCorrectionDeletionRequestReceived = .undetermined := by
+  cases queryCorrectionDeletionRequestReceived <;> cases handledAfterIdentityVerification <;> cases userAccountCancelled <;> cases deletedImmediatelyOrRetainedException <;> decide
 
-theorem art24_violation_iff (userRequestReceived requestHandledAfterIdentityVerification : FactStatus) :
-    (art24UserInfo.expected userRequestReceived requestHandledAfterIdentityVerification).violated = .established ↔
-      userRequestReceived = .established ∧ requestHandledAfterIdentityVerification = .negated := by
-  cases userRequestReceived <;> cases requestHandledAfterIdentityVerification <;> decide
+theorem art24_request_violation_iff (queryCorrectionDeletionRequestReceived handledAfterIdentityVerification userAccountCancelled deletedImmediatelyOrRetainedException : FactStatus) :
+    (art24UserInfo.expected queryCorrectionDeletionRequestReceived handledAfterIdentityVerification userAccountCancelled deletedImmediatelyOrRetainedException).requestViolated = .established ↔
+      queryCorrectionDeletionRequestReceived = .established ∧ handledAfterIdentityVerification = .negated := by
+  cases queryCorrectionDeletionRequestReceived <;> cases handledAfterIdentityVerification <;> cases userAccountCancelled <;> cases deletedImmediatelyOrRetainedException <;> decide
 
-theorem art24_violation_negated_iff (userRequestReceived requestHandledAfterIdentityVerification : FactStatus) :
-    (art24UserInfo.expected userRequestReceived requestHandledAfterIdentityVerification).violated = .negated ↔
-      userRequestReceived = .negated ∨ requestHandledAfterIdentityVerification = .established := by
-  cases userRequestReceived <;> cases requestHandledAfterIdentityVerification <;> decide
+theorem art24_request_violation_negated_iff (queryCorrectionDeletionRequestReceived handledAfterIdentityVerification userAccountCancelled deletedImmediatelyOrRetainedException : FactStatus) :
+    (art24UserInfo.expected queryCorrectionDeletionRequestReceived handledAfterIdentityVerification userAccountCancelled deletedImmediatelyOrRetainedException).requestViolated = .negated ↔
+      queryCorrectionDeletionRequestReceived = .negated ∨ handledAfterIdentityVerification = .established := by
+  cases queryCorrectionDeletionRequestReceived <;> cases handledAfterIdentityVerification <;> cases userAccountCancelled <;> cases deletedImmediatelyOrRetainedException <;> decide
 
-theorem art24_violation_undetermined_iff (userRequestReceived requestHandledAfterIdentityVerification : FactStatus) :
-    (art24UserInfo.expected userRequestReceived requestHandledAfterIdentityVerification).violated = .undetermined ↔
-      userRequestReceived ≠ .negated ∧ requestHandledAfterIdentityVerification ≠ .established ∧
-        (userRequestReceived = .undetermined ∨ requestHandledAfterIdentityVerification = .undetermined) := by
-  cases userRequestReceived <;> cases requestHandledAfterIdentityVerification <;> decide
+theorem art24_request_violation_undetermined_iff (queryCorrectionDeletionRequestReceived handledAfterIdentityVerification userAccountCancelled deletedImmediatelyOrRetainedException : FactStatus) :
+    (art24UserInfo.expected queryCorrectionDeletionRequestReceived handledAfterIdentityVerification userAccountCancelled deletedImmediatelyOrRetainedException).requestViolated = .undetermined ↔
+      queryCorrectionDeletionRequestReceived ≠ .negated ∧ handledAfterIdentityVerification ≠ .established ∧
+        (queryCorrectionDeletionRequestReceived = .undetermined ∨ handledAfterIdentityVerification = .undetermined) := by
+  cases queryCorrectionDeletionRequestReceived <;> cases handledAfterIdentityVerification <;> cases userAccountCancelled <;> cases deletedImmediatelyOrRetainedException <;> decide
 
-theorem art24_boundaries :
-    (art24UserInfo.expected .established .negated).violated = .established ∧
-    (art24UserInfo.expected .established .established).violated = .negated ∧
-    (art24UserInfo.expected .negated .negated).violated = .negated ∧
-    (art24UserInfo.expected .established .negated).dutyApplies = .established := by
+theorem art24_cancellation_duty_iff (queryCorrectionDeletionRequestReceived handledAfterIdentityVerification userAccountCancelled deletedImmediatelyOrRetainedException : FactStatus) :
+    (art24UserInfo.expected queryCorrectionDeletionRequestReceived handledAfterIdentityVerification userAccountCancelled deletedImmediatelyOrRetainedException).cancellationDutyApplies = .established ↔
+      userAccountCancelled = .established := by
+  cases queryCorrectionDeletionRequestReceived <;> cases handledAfterIdentityVerification <;> cases userAccountCancelled <;> cases deletedImmediatelyOrRetainedException <;> decide
+
+theorem art24_cancellation_duty_negated_iff (queryCorrectionDeletionRequestReceived handledAfterIdentityVerification userAccountCancelled deletedImmediatelyOrRetainedException : FactStatus) :
+    (art24UserInfo.expected queryCorrectionDeletionRequestReceived handledAfterIdentityVerification userAccountCancelled deletedImmediatelyOrRetainedException).cancellationDutyApplies = .negated ↔
+      userAccountCancelled = .negated := by
+  cases queryCorrectionDeletionRequestReceived <;> cases handledAfterIdentityVerification <;> cases userAccountCancelled <;> cases deletedImmediatelyOrRetainedException <;> decide
+
+theorem art24_cancellation_duty_undetermined_iff (queryCorrectionDeletionRequestReceived handledAfterIdentityVerification userAccountCancelled deletedImmediatelyOrRetainedException : FactStatus) :
+    (art24UserInfo.expected queryCorrectionDeletionRequestReceived handledAfterIdentityVerification userAccountCancelled deletedImmediatelyOrRetainedException).cancellationDutyApplies = .undetermined ↔
+      userAccountCancelled = .undetermined := by
+  cases queryCorrectionDeletionRequestReceived <;> cases handledAfterIdentityVerification <;> cases userAccountCancelled <;> cases deletedImmediatelyOrRetainedException <;> decide
+
+theorem art24_cancellation_violation_iff (queryCorrectionDeletionRequestReceived handledAfterIdentityVerification userAccountCancelled deletedImmediatelyOrRetainedException : FactStatus) :
+    (art24UserInfo.expected queryCorrectionDeletionRequestReceived handledAfterIdentityVerification userAccountCancelled deletedImmediatelyOrRetainedException).cancellationViolated = .established ↔
+      userAccountCancelled = .established ∧ deletedImmediatelyOrRetainedException = .negated := by
+  cases queryCorrectionDeletionRequestReceived <;> cases handledAfterIdentityVerification <;> cases userAccountCancelled <;> cases deletedImmediatelyOrRetainedException <;> decide
+
+theorem art24_cancellation_violation_negated_iff (queryCorrectionDeletionRequestReceived handledAfterIdentityVerification userAccountCancelled deletedImmediatelyOrRetainedException : FactStatus) :
+    (art24UserInfo.expected queryCorrectionDeletionRequestReceived handledAfterIdentityVerification userAccountCancelled deletedImmediatelyOrRetainedException).cancellationViolated = .negated ↔
+      userAccountCancelled = .negated ∨ deletedImmediatelyOrRetainedException = .established := by
+  cases queryCorrectionDeletionRequestReceived <;> cases handledAfterIdentityVerification <;> cases userAccountCancelled <;> cases deletedImmediatelyOrRetainedException <;> decide
+
+theorem art24_cancellation_violation_undetermined_iff (queryCorrectionDeletionRequestReceived handledAfterIdentityVerification userAccountCancelled deletedImmediatelyOrRetainedException : FactStatus) :
+    (art24UserInfo.expected queryCorrectionDeletionRequestReceived handledAfterIdentityVerification userAccountCancelled deletedImmediatelyOrRetainedException).cancellationViolated = .undetermined ↔
+      userAccountCancelled ≠ .negated ∧ deletedImmediatelyOrRetainedException ≠ .established ∧
+        (userAccountCancelled = .undetermined ∨ deletedImmediatelyOrRetainedException = .undetermined) := by
+  cases queryCorrectionDeletionRequestReceived <;> cases handledAfterIdentityVerification <;> cases userAccountCancelled <;> cases deletedImmediatelyOrRetainedException <;> decide
+
+theorem art24_request_boundaries :
+    (art24UserInfo.expected .established .negated .negated .negated).requestViolated = .established ∧
+    (art24UserInfo.expected .established .established .negated .negated).requestViolated = .negated ∧
+    (art24UserInfo.expected .negated .negated .negated .negated).requestDutyApplies = .negated ∧
+    (art24UserInfo.expected .negated .negated .negated .negated).cancellationDutyApplies = .negated := by
   decide
 
-theorem art24_unknown_boundaries :
-    (art24UserInfo.expected .established .undetermined).violated = .undetermined ∧
-    (art24UserInfo.expected .undetermined .negated).violated = .undetermined ∧
-    (art24UserInfo.expected .undetermined .established).violated = .negated ∧
-    (art24UserInfo.expected .undetermined .undetermined).dutyApplies = .undetermined := by
+theorem art24_request_unknown_boundaries :
+    (art24UserInfo.expected .established .undetermined .negated .negated).requestViolated = .undetermined ∧
+    (art24UserInfo.expected .undetermined .negated .negated .negated).requestViolated = .undetermined ∧
+    (art24UserInfo.expected .negated .undetermined .negated .negated).requestDutyApplies = .negated ∧
+    (art24UserInfo.expected .undetermined .undetermined .negated .negated).requestViolated = .undetermined := by
+  decide
+
+theorem art24_cancellation_boundaries :
+    (art24UserInfo.expected .negated .negated .established .negated).cancellationViolated = .established ∧
+    (art24UserInfo.expected .negated .negated .established .established).cancellationViolated = .negated ∧
+    (art24UserInfo.expected .negated .negated .negated .negated).cancellationViolated = .negated ∧
+    (art24UserInfo.expected .negated .negated .established .negated).cancellationDutyApplies = .established := by
+  decide
+
+theorem art24_cancellation_unknown_boundaries :
+    (art24UserInfo.expected .negated .negated .established .undetermined).cancellationViolated = .undetermined ∧
+    (art24UserInfo.expected .negated .negated .undetermined .negated).cancellationViolated = .undetermined ∧
+    (art24UserInfo.expected .negated .negated .undetermined .established).cancellationDutyApplies = .undetermined ∧
+    (art24UserInfo.expected .negated .negated .undetermined .undetermined).cancellationViolated = .undetermined := by
   decide
 
 /-- 第27条第1款：电子商务平台经营者对申请进入平台的经营者身份信息进行核验、登记、建立档案并定期更新的义务与违反。 -/
@@ -404,8 +457,8 @@ theorem art27_unknown_boundaries :
   ⟨{ source := ⟨⟨.registered "cn_05_052", "2019-01-01", 28, "1"⟩,
        "电子商务平台经营者应当按照规定向市场监督管理部门报送平台内经营者的身份信息，提示未办理市场主体登记的经营者依法办理登记，并配合市场监督管理部门，针对电子商务的特点，为应当办理市场主体登记的经营者办理登记提供便利。"⟩
      methods := [.literal]
-     conclusion := "电子商务平台经营者（`platformOperator`）负有按规定向市场监督管理部门报送平台内经营者身份信息、提示未办理市场主体登记的经营者依法办理登记，并配合市场监督管理部门为应当办理登记的经营者办理登记提供便利的义务（`dutyApplies`）；义务成立而未履行上述报送、提示与配合义务（`marketRegulatorReportingCompleted` 明确否定）时违反（`violated`）成立；义务成立而是否履行未定时未定。"
-     scopeNote := "只核第28条第1款向市场监督管理部门报送身份信息、提示办理登记并配合提供便利的义务。报送是否符合规定、是否提示以及是否配合提供便利作为外部事实提供；第28条第2款向税务部门报送信息并提示办理税务登记的义务见 `art28TaxReporting`；法律责任条款不在本模型展开。"
+     conclusion := "电子商务平台经营者（`platformOperator`）负有按规定向市场监督管理部门报送平台内经营者身份信息、提示未办理市场主体登记的经营者依法办理登记，并配合市场监督管理部门为应当办理登记的经营者办理登记提供便利的义务（`dutyApplies`）；义务成立而未履行上述报送、提示与配合义务（`marketRegulatorReportingCompleted` 明确否定）时违反（`violated`）成立；义务成立而是否履行未定时未定。提示对象限于未办理市场主体登记的经营者，已依法无需办理市场主体登记者不属于提示对象，也不要求为其办理登记提供便利；报送对象为全部平台内经营者。"
+     scopeNote := "只核第28条第1款向市场监督管理部门报送身份信息、提示办理登记并配合提供便利的义务。报送是否符合规定、是否提示以及是否配合提供便利作为外部事实提供。不同提示对象要分开：报送针对全部平台内经营者；提示办理市场主体登记与配合办理登记便利针对未办理市场主体登记、依法应当办理登记的经营者，依照第10条规定依法不需要办理市场主体登记的经营者不是本项提示对象，不得当作应办市场登记者要求提示。第28条第2款向税务部门报送信息并提示办理税务登记的义务见 `art28TaxReporting`（其提示对象恰为第10条规定不需要办理市场主体登记者）；法律责任条款不在本模型展开。"
      externalFacts := [
        "主体为电子商务平台经营者",
        "按规定向市场监督管理部门报送平台内经营者身份信息、提示办理市场主体登记并为办理登记提供便利"
@@ -471,8 +524,8 @@ theorem art28_unknown_boundaries :
   ⟨{ source := ⟨⟨.registered "cn_05_052", "2019-01-01", 28, "2"⟩,
        "电子商务平台经营者应当依照税收征收管理法律、行政法规的规定，向税务部门报送平台内经营者的身份信息和与纳税有关的信息，并应当提示依照本法第十条规定不需要办理市场主体登记的电子商务经营者依照本法第十一条第二款的规定办理税务登记。"⟩
      methods := [.literal]
-     conclusion := "电子商务平台经营者（`platformOperator`）负有依照税收征收管理法律、行政法规规定向税务部门报送平台内经营者身份信息和与纳税有关的信息，并提示依照本法第十条规定不需要办理市场主体登记的电子商务经营者办理税务登记的义务（`dutyApplies`）；义务成立而未履行上述报送与提示义务（`taxReportingCompleted` 明确否定）时违反（`violated`）成立；义务成立而是否履行未定时未定。"
-     scopeNote := "只核第28条第2款向税务部门报送身份信息和纳税有关信息并提示办理税务登记的义务。报送是否符合规定、是否提示办理税务登记作为外部事实提供；第28条第1款市场监管部门报送义务见 `art28MarketReporting`；税收征收管理的其他义务与法律责任不在本模型展开。"
+     conclusion := "电子商务平台经营者（`platformOperator`）负有依照税收征收管理法律、行政法规规定向税务部门报送平台内经营者身份信息和与纳税有关的信息，并提示依照本法第十条规定不需要办理市场主体登记的电子商务经营者办理税务登记的义务（`dutyApplies`）；义务成立而未履行上述报送与提示义务（`taxReportingCompleted` 明确否定）时违反（`violated`）成立；义务成立而是否履行未定时未定。报送对象为全部平台内经营者；提示对象限于依照第10条规定不需要办理市场主体登记的电子商务经营者（依第11条第2款办理税务登记）。"
+     scopeNote := "只核第28条第2款向税务部门报送身份信息和纳税有关信息并提示办理税务登记的义务。报送是否符合规定、是否提示办理税务登记作为外部事实提供。不同提示对象要分开：税收信息报送针对全部平台内经营者；提示办理税务登记的对象是依照第10条规定不需要办理市场主体登记的电子商务经营者，依法应当办理市场主体登记的经营者不属于本项提示对象，已办理税务登记的亦无需重复提示；第28条第1款市场监管部门报送义务见 `art28MarketReporting`（其提示对象为未办理市场主体登记、应办市场登记者）；税收征收管理的其他义务与法律责任不在本模型展开。"
      externalFacts := [
        "主体为电子商务平台经营者",
        "依照税收征收管理法律、行政法规规定向税务部门报送平台内经营者身份信息和纳税有关信息，并提示依法办理税务登记"
