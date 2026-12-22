@@ -17,7 +17,7 @@ import CnLaw.Kernel.LegalModel.Attributes
 
 open CnLaw CnLaw.Organization
 
-namespace CnLaw.Semantics.Economic.UnfairCompetition.ConfusionAndPrizes
+namespace CnLaw.Semantics.CivilCommercial.IntellectualProperty.ConfusionAndPrizes
 
 /-- 第11条第（四）项抽奖式有奖销售最高奖金额上限的数值摘录，单位万元。 -/
 @[legal_auxiliary "第11条第（四）项抽奖式有奖销售最高奖金额上限的数值摘录（单位：万元）"]
@@ -225,4 +225,4 @@ theorem art11_max_prize_cap_literal :
       art11PrizeSales.expected .negated .negated .negated .established = .established := by
   decide
 
-end CnLaw.Semantics.Economic.UnfairCompetition.ConfusionAndPrizes
+end CnLaw.Semantics.CivilCommercial.IntellectualProperty.ConfusionAndPrizes

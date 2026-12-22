@@ -4,7 +4,7 @@
 
 [《中华人民共和国反不正当竞争法》](https://flk.npc.gov.cn/)（2025-10-15 施行，`cn_05_016`；官方来源：国家法律法规数据库，核对日期 2026-12-18）。固定镜像 `lexifina/china-law@8cfb75cf/法律/反不正当竞争法` 所载条文与本专题引文一致。本专题只取第7条（第1款至第3款）与第11条，所引原文均为该镜像中的条文本句；行政责任（第23条、第27条）不在本专题范围。
 
-模块 `CnLaw.Semantics.Economic.UnfairCompetition.ConfusionAndPrizes`，命名空间 `CnLaw.Semantics.Economic.UnfairCompetition.ConfusionAndPrizes`，覆盖记录见 [unfair-competition-confusion-prizes.json](../../../data/semantic_coverage/unfair-competition-confusion-prizes.json)。
+模块 `CnLaw.Semantics.CivilCommercial.IntellectualProperty.ConfusionAndPrizes`，命名空间 `CnLaw.Semantics.CivilCommercial.IntellectualProperty.ConfusionAndPrizes`，覆盖记录见 [unfair-competition-confusion-prizes.json](../../../data/semantic_coverage/unfair-competition-confusion-prizes.json)。
 
 | 条款 | 前提、结论与边界 | 定理 |
 | --- | --- | --- |

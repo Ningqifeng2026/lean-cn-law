@@ -4,7 +4,7 @@
 
 [Anti-Unfair Competition Law of the People's Republic of China](https://flk.npc.gov.cn/) (effective 2025-10-15, `cn_05_016`; official source: National Database of Laws and Regulations, checked 2026-12-18). The articles carried by the pinned mirror `lexifina/china-law@8cfb75cf/法律/反不正当竞争法` agree with the quotations of this topic. The topic covers only Article 7 (paragraphs 1 to 3) and Article 11; all quotations are the article text of that mirror. Administrative liability (Articles 23 and 27) is outside the scope of this topic.
 
-Module `CnLaw.Semantics.Economic.UnfairCompetition.ConfusionAndPrizes`, namespace `CnLaw.Semantics.Economic.UnfairCompetition.ConfusionAndPrizes`; coverage records: [unfair-competition-confusion-prizes.json](../../../../data/semantic_coverage/unfair-competition-confusion-prizes.json).
+Module `CnLaw.Semantics.CivilCommercial.IntellectualProperty.ConfusionAndPrizes`, namespace `CnLaw.Semantics.CivilCommercial.IntellectualProperty.ConfusionAndPrizes`; coverage records: [unfair-competition-confusion-prizes.json](../../../../data/semantic_coverage/unfair-competition-confusion-prizes.json).
 
 | Provision | Test, conclusion and boundaries | Theorems |
 | --- | --- | --- |
