@@ -1,0 +1,91 @@
+## 文物收藏单位以外的公民、组织和文物收藏单位在捐赠、受赠、禁止出境文物交易中负有哪些义务，文物销售单位、文物拍卖企业、文物行政部门工作人员、文物收藏单位及其工作人员和其他单位、个人在文物经营中不得有哪些行为？
+
+本专题覆盖《中华人民共和国文物保护法》（2024 年 11 月 8 日修订通过，2025 年 3 月 1 日起施行；全国库 `cn_04_004`）第 68 条至第 75 条。该章规定禁止买卖的文物范围，国有文物、国有不可移动文物中的壁画雕塑建筑构件、非国有馆藏珍贵文物、被盗文物及来源不符合规定的文物、外国政府或者国际组织通报公告的流失文物；国家鼓励文物收藏单位以外的公民、组织捐赠、出借收藏的文物，文物收藏单位应当尊重并按捐赠人意愿妥善收藏、保管和展示，禁止出境的文物不得转让、出租、抵押、质押给境外组织或者个人；文物销售单位应当取得省级文物行政部门颁发的文物销售许可证，不得从事文物拍卖经营活动或者设立文物拍卖企业；拍卖企业经营文物拍卖应当取得文物拍卖许可证，不得从事文物销售经营活动或者设立文物销售单位；文物行政部门工作人员、文物收藏单位及其工作人员不得举办或者参与举办文物销售单位或者文物拍卖企业，禁止设立外商投资的文物销售单位或者文物拍卖企业，除文物销售单位、文物拍卖企业外其他单位或者个人不得从事文物商业经营活动；文物销售单位不得销售、文物拍卖企业不得拍卖第 68 条规定的文物，拍卖前应当经省级文物行政部门审核并报国务院文物行政部门备案，销售、拍卖应当如实表述文物信息不得虚假宣传；省级文物行政部门应当建立文物购销、拍卖信息与信用管理系统，销售、拍卖应当按规定记录并于三十日内报省级文物行政部门备案，委托人或买受人要求身份保密的文物行政部门应当保密；文物行政部门审核拟拍卖文物时可以指定国有文物收藏单位优先购买珍贵文物。
+
+模块 `CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade`，命名空间 `CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade`。
+
+买卖第 68 条规定的国有文物、国有不可移动文物中的壁画雕塑建筑构件、非国有馆藏珍贵文物、被盗或者来源不符合规定的文物、外国政府或者国际组织通报公告的流失文物；文物收藏单位受赠文物后未尊重并按捐赠人意愿妥善收藏、保管和展示；将国家禁止出境的文物转让、出租、抵押、质押给境外组织或者个人；未取得文物销售许可证从事文物销售；文物销售单位从事文物拍卖经营活动或者设立文物拍卖企业；未取得文物拍卖许可证经营文物拍卖；文物拍卖企业从事文物销售经营活动或者设立文物销售单位；文物行政部门工作人员举办或者参与举办文物销售单位或者文物拍卖企业；文物收藏单位及其工作人员举办或者参与举办文物销售单位或者文物拍卖企业；设立外商投资的文物销售单位或者文物拍卖企业；文物销售单位、文物拍卖企业以外的单位或者个人从事文物商业经营活动；文物销售单位销售或者文物拍卖企业拍卖第 68 条规定的文物；文物拍卖企业拍卖前未经省级文物行政部门审核或者未报国务院文物行政部门备案；销售文物或者拍卖文物不如实表述相关信息、进行虚假宣传；省级文物行政部门未建立文物购销、拍卖信息与信用管理系统；销售、拍卖文物未按规定记录或者未在三十日内备案；委托人、买受人要求身份保密时文物行政部门未予保密。
+
+| 条款 | 事实与结论 | 定理 |
+|---|---|---|
+| 第 68 条第 1 款 · 禁止买卖第 68 条所列文物 | 文物属于第 68 条所列五类范围（`relicFallsWithinArticle68Categories`）且实施买卖（`tradedSuchRelic`）的，禁止成立；不属于所列文物或者未买卖的，禁止否定；混合待核的，未定。 | `art68_prohibited_sale_iff`, `art68_prohibited_sale_negated_iff`, `art68_prohibited_sale_undetermined_iff`, `art68_prohibited_sale_boundaries`, `art68_prohibited_sale_unknown_boundaries` |
+| 第 69 条第 2 款 · 受赠文物按捐赠人意愿妥善收藏、保管和展示的义务 | 文物收藏单位受赠文物（`donatedRelicsReceivedByCollectionUnit`）时，尊重并按照捐赠人意愿妥善收藏、保管和展示（`properlyCollectedPreservedAndDisplayedPerDonorWishes`）的义务成立；义务成立而未妥善处理的，违反成立；义务成立而处理情况未定的，违反未定；未受赠的，义务与违反均否定。 | `art69_donee_respect_duty_iff`, `art69_donee_respect_duty_negated_iff`, `art69_donee_respect_duty_undetermined_iff`, `art69_donee_respect_violation_iff`, `art69_donee_respect_violation_negated_iff`, `art69_donee_respect_violation_undetermined_iff` |
+| 第 69 条第 3 款 · 禁止出境文物不得转让、出租、抵押、质押给境外组织或者个人 | 文物属于国家禁止出境（`relicProhibitedFromExport`）且被转让、出租、抵押、质押给境外组织或者个人（`transferredLeasedMortgagedOrPledgedToOverseasEntity`）的，禁止成立；文物不属于禁止出境或者未向境外实施上述行为的，禁止否定；混合待核的，未定。 | `art69_export_prohibited_transaction_iff`, `art69_export_prohibited_transaction_negated_iff`, `art69_export_prohibited_transaction_undetermined_iff`, `art69_export_prohibited_transaction_boundaries`, `art69_export_prohibited_transaction_unknown_boundaries` |
+| 第 70 条第 1 款 · 文物销售单位取得文物销售许可证的义务 | 作为文物销售单位（`actingAsCulturalRelicSalesUnit`）时，取得省级文物行政部门颁发的文物销售许可证（`obtainedProvincialCulturalRelicSalesLicense`）的义务成立；义务成立而未取得的，违反成立；义务成立而取得情况未定的，违反未定；不是文物销售单位的，义务与违反均否定。 | `art70_sales_license_duty_iff`, `art70_sales_license_duty_negated_iff`, `art70_sales_license_duty_undetermined_iff`, `art70_sales_license_violation_iff`, `art70_sales_license_violation_negated_iff`, `art70_sales_license_violation_undetermined_iff` |
+| 第 70 条第 2 款 · 文物销售单位不得从事文物拍卖经营活动或者设立文物拍卖企业 | 属于文物销售单位（`isCulturalRelicSalesUnit`）且从事文物拍卖经营活动或者设立文物拍卖企业（`engagedInRelicAuctionOrEstablishedAuctionEnterprise`）的，禁止成立；不是文物销售单位或者未从事拍卖经营、未设立拍卖企业的，禁止否定；混合待核的，未定。 | `art70_sales_unit_auction_iff`, `art70_sales_unit_auction_negated_iff`, `art70_sales_unit_auction_undetermined_iff`, `art70_sales_unit_auction_boundaries`, `art70_sales_unit_auction_unknown_boundaries` |
+| 第 71 条第 1 款 · 拍卖企业经营文物拍卖取得文物拍卖许可证的义务 | 依法设立的拍卖企业经营文物拍卖（`lawfullyEstablishedAuctionEnterpriseOperatingRelicAuction`）时，取得省级文物行政部门颁发的文物拍卖许可证（`obtainedProvincialCulturalRelicAuctionLicense`）的义务成立；义务成立而未取得的，违反成立；义务成立而取得情况未定的，违反未定；未经营文物拍卖的，义务与违反均否定。 | `art71_auction_license_duty_iff`, `art71_auction_license_duty_negated_iff`, `art71_auction_license_duty_undetermined_iff`, `art71_auction_license_violation_iff`, `art71_auction_license_violation_negated_iff`, `art71_auction_license_violation_undetermined_iff` |
+| 第 71 条第 2 款 · 文物拍卖企业不得从事文物销售经营活动或者设立文物销售单位 | 属于文物拍卖企业（`isCulturalRelicAuctionEnterprise`）且从事文物销售经营活动或者设立文物销售单位（`engagedInRelicSalesOrEstablishedSalesUnit`）的，禁止成立；不是文物拍卖企业或者未从事销售经营、未设立销售单位的，禁止否定；混合待核的，未定。 | `art71_auction_enterprise_sales_iff`, `art71_auction_enterprise_sales_negated_iff`, `art71_auction_enterprise_sales_undetermined_iff`, `art71_auction_enterprise_sales_boundaries`, `art71_auction_enterprise_sales_unknown_boundaries` |
+| 第 72 条第 1 款 · 文物行政部门工作人员不得举办或者参与举办文物销售单位或文物拍卖企业 | 文物行政部门工作人员（`isCulturalRelicAdministrationStaff`）举办或者参与举办文物销售单位或者文物拍卖企业（`establishedOrParticipatedInRelicSalesUnitOrAuctionEnterprise`）的，禁止成立；不是工作人员或者未举办参与举办的，禁止否定；混合待核的，未定。 | `art72_admin_staff_participation_iff`, `art72_admin_staff_participation_negated_iff`, `art72_admin_staff_participation_undetermined_iff`, `art72_admin_staff_participation_boundaries`, `art72_admin_staff_participation_unknown_boundaries` |
+| 第 72 条第 2 款 · 文物收藏单位及其工作人员不得举办或者参与举办文物销售单位或文物拍卖企业 | 文物收藏单位或者其工作人员（`isRelicCollectionUnitOrStaff`）举办或者参与举办文物销售单位或者文物拍卖企业（`establishedOrParticipatedInRelicSalesUnitOrAuctionEnterprise`）的，禁止成立；不属于该主体或者未举办参与举办的，禁止否定；混合待核的，未定。 | `art72_collection_participation_iff`, `art72_collection_participation_negated_iff`, `art72_collection_participation_undetermined_iff`, `art72_collection_participation_boundaries`, `art72_collection_participation_unknown_boundaries` |
+| 第 72 条第 3 款 · 禁止设立外商投资的文物销售单位或者文物拍卖企业 | 设立文物销售单位或者文物拍卖企业（`relicSalesUnitOrAuctionEnterpriseEstablished`）且属于外商投资（`foreignInvested`）的，禁止成立；未设立相关企业或者不属于外商投资的，禁止否定；混合待核的，未定。 | `art72_foreign_investment_iff`, `art72_foreign_investment_negated_iff`, `art72_foreign_investment_undetermined_iff`, `art72_foreign_investment_boundaries`, `art72_foreign_investment_unknown_boundaries` |
+| 第 72 条第 4 款 · 文物销售单位、文物拍卖企业以外的单位或者个人不得从事文物商业经营活动 | 属于文物销售单位、文物拍卖企业以外的单位或者个人（`notRelicSalesUnitOrAuctionEnterprise`）且从事文物商业经营活动（`engagedInRelicCommercialOperation`）的，禁止成立；属于销售单位或者拍卖企业，或者未从事商业经营的，禁止否定；混合待核的，未定。 | `art72_others_commercial_iff`, `art72_others_commercial_negated_iff`, `art72_others_commercial_undetermined_iff`, `art72_others_commercial_boundaries`, `art72_others_commercial_unknown_boundaries` |
+| 第 73 条第 1 款 · 销售单位不得销售、拍卖企业不得拍卖第 68 条规定的文物 | 文物由销售单位销售或者拍卖企业拍卖（`soldBySalesUnitOrAuctionedByAuctionEnterprise`）且属于第 68 条规定的文物（`relicFallsWithinArticle68Categories`）的，禁止成立；未销售拍卖或者不属于第 68 条文物的，禁止否定；混合待核的，未定。 | `art73_prohibited_relic_sale_auction_iff`, `art73_prohibited_relic_sale_auction_negated_iff`, `art73_prohibited_relic_sale_auction_undetermined_iff`, `art73_prohibited_relic_sale_auction_boundaries`, `art73_prohibited_relic_sale_auction_unknown_boundaries` |
+| 第 73 条第 2 款 · 拍卖前经省级文物行政部门审核并报国务院文物行政部门备案的义务 | 文物拍卖企业拟拍卖文物（`relicAuctionEnterprisePlansAuction`）时，拍卖前经省级文物行政部门审核并报国务院文物行政部门备案（`reviewedByProvincialDeptAndFiledWithStateCouncilDeptBeforeAuction`）的义务成立；义务成立而未审核备案的，违反成立；义务成立而审核备案情况未定的，违反未定；不拍卖文物的，义务与违反均否定。 | `art73_auction_review_duty_iff`, `art73_auction_review_duty_negated_iff`, `art73_auction_review_duty_undetermined_iff`, `art73_auction_review_violation_iff`, `art73_auction_review_violation_negated_iff`, `art73_auction_review_violation_undetermined_iff` |
+| 第 73 条第 3 款 · 销售、拍卖文物应当如实表述信息，不得虚假宣传 | 文物销售单位销售或者文物拍卖企业拍卖文物（`relicSoldBySalesUnitOrAuctionedByAuctionEnterprise`）且存在虚假宣传或者不如实表述相关信息（`falsePromotionOrUntruthfulDescription`）的，禁止成立；未销售拍卖或者表述真实的，禁止否定；混合待核的，未定。 | `art73_false_promotion_iff`, `art73_false_promotion_negated_iff`, `art73_false_promotion_undetermined_iff`, `art73_false_promotion_boundaries`, `art73_false_promotion_unknown_boundaries` |
+| 第 74 条第 1 款前半段 · 建立文物购销、拍卖信息与信用管理系统的义务 | 省级人民政府文物行政部门（`isProvincialCulturalRelicDepartment`）时，建立文物购销、拍卖信息与信用管理系统并推动诚信建设（`establishedRelicInfoAndCreditManagementSystem`）的义务成立；义务成立而未建立的，违反成立；义务成立而建立情况未定的，违反未定；不是省级文物行政部门的，义务与违反均否定。 | `art74_info_credit_system_duty_iff`, `art74_info_credit_system_duty_negated_iff`, `art74_info_credit_system_duty_undetermined_iff`, `art74_info_credit_system_violation_iff`, `art74_info_credit_system_violation_negated_iff`, `art74_info_credit_system_violation_undetermined_iff` |
+| 第 74 条第 1 款后半段 · 对购买、销售、拍卖文物作出记录并在三十日内报省级文物行政部门备案的义务 | 文物销售单位购买、销售文物或者文物拍卖企业拍卖文物（`relicPurchasedSoldOrAuctionedByLicensedEntity`）时，按规定作出记录并在销售、拍卖后三十日内报省级文物行政部门备案（`recordedAndFiledWithinThirtyDays`）的义务成立；义务成立而未记录或者未在三十日内备案的，违反成立；义务成立而记录备案情况未定的，违反未定；不发生上述购买、销售、拍卖的，义务与违反均否定。 | `art74_record_filing_duty_iff`, `art74_record_filing_duty_negated_iff`, `art74_record_filing_duty_undetermined_iff`, `art74_record_filing_violation_iff`, `art74_record_filing_violation_negated_iff`, `art74_record_filing_violation_undetermined_iff` |
+| 第 74 条第 2 款 · 委托人、买受人要求身份保密时文物行政部门予以保密的义务 | 拍卖文物时委托人、买受人要求对其身份保密（`consignorOrBuyerRequestedIdentityConfidentiality`）的，文物行政部门为其保密（`keptIdentityConfidential`）的义务成立；义务成立而未保密的，违反成立；义务成立而保密情况未定的，违反未定；未要求保密或者法律、行政法规另有规定的，义务与违反均否定。 | `art74_confidentiality_duty_iff`, `art74_confidentiality_duty_negated_iff`, `art74_confidentiality_duty_undetermined_iff`, `art74_confidentiality_violation_iff`, `art74_confidentiality_violation_negated_iff`, `art74_confidentiality_violation_undetermined_iff` |
+
+仅覆盖第 68 条至第 75 条禁止买卖文物、捐赠受赠、禁止出境文物交易限制、销售许可、拍卖许可、禁止混合经营、禁止举办参与、禁止外商投资、禁止其他主体商业经营、禁止销售拍卖第 68 条文物、拍卖审核备案、如实表述、信息信用系统、记录备案、身份保密等义务和禁止；第 68 条各项具体范围与但书由外部事实判断；第 69 条第 1 款鼓励捐赠、出借为倡导性规定，未单设模型；第 75 条文物行政部门指定国有文物收藏单位优先购买属裁量性规定，未单设模型；第 74 条第 2 款法律、行政法规另有规定的除外并入保密义务事实判断；所有事实均由外部提供。
+
+三态说明：对于义务结构模型，义务触发事实明确否定时义务不成立且违反直接否定；义务触发事实成立而履行要件待核时违反待核；履行要件明确否定时违反成立；履行要件明确成立时违反否定。对于禁止模型，两要件均成立时禁止成立，任一要件否定时禁止否定，其余为待核。
+
+### 示例
+
+- E1：`relicFallsWithinArticle68Categories = .established`，`tradedSuchRelic = .established` ⇒ 第 68 条第 1 款禁止买卖第 68 条所列文物禁止成立。
+- E2：`donatedRelicsReceivedByCollectionUnit = .established`，`properlyCollectedPreservedAndDisplayedPerDonorWishes = .negated` ⇒ 第 69 条第 2 款受赠文物按捐赠人意愿妥善收藏、保管和展示的义务义务成立、违反成立。
+- E3：`relicProhibitedFromExport = .established`，`transferredLeasedMortgagedOrPledgedToOverseasEntity = .established` ⇒ 第 69 条第 3 款禁止出境文物不得转让、出租、抵押、质押给境外组织或者个人禁止成立。
+- E4：`actingAsCulturalRelicSalesUnit = .established`，`obtainedProvincialCulturalRelicSalesLicense = .negated` ⇒ 第 70 条第 1 款文物销售单位取得文物销售许可证的义务义务成立、违反成立。
+- E5：`isCulturalRelicSalesUnit = .established`，`engagedInRelicAuctionOrEstablishedAuctionEnterprise = .established` ⇒ 第 70 条第 2 款文物销售单位不得从事文物拍卖经营活动或者设立文物拍卖企业禁止成立。
+- E6：`lawfullyEstablishedAuctionEnterpriseOperatingRelicAuction = .established`，`obtainedProvincialCulturalRelicAuctionLicense = .negated` ⇒ 第 71 条第 1 款拍卖企业经营文物拍卖取得文物拍卖许可证的义务义务成立、违反成立。
+- E7：`isCulturalRelicAuctionEnterprise = .established`，`engagedInRelicSalesOrEstablishedSalesUnit = .established` ⇒ 第 71 条第 2 款文物拍卖企业不得从事文物销售经营活动或者设立文物销售单位禁止成立。
+- E8：`isCulturalRelicAdministrationStaff = .established`，`establishedOrParticipatedInRelicSalesUnitOrAuctionEnterprise = .established` ⇒ 第 72 条第 1 款文物行政部门工作人员不得举办或者参与举办文物销售单位或文物拍卖企业禁止成立。
+- E9：`isRelicCollectionUnitOrStaff = .established`，`establishedOrParticipatedInRelicSalesUnitOrAuctionEnterprise = .established` ⇒ 第 72 条第 2 款文物收藏单位及其工作人员不得举办或者参与举办文物销售单位或文物拍卖企业禁止成立。
+- E10：`relicSalesUnitOrAuctionEnterpriseEstablished = .established`，`foreignInvested = .established` ⇒ 第 72 条第 3 款禁止设立外商投资的文物销售单位或者文物拍卖企业禁止成立。
+- E11：`notRelicSalesUnitOrAuctionEnterprise = .established`，`engagedInRelicCommercialOperation = .established` ⇒ 第 72 条第 4 款文物销售单位、文物拍卖企业以外的单位或者个人不得从事文物商业经营活动禁止成立。
+- E12：`soldBySalesUnitOrAuctionedByAuctionEnterprise = .established`，`relicFallsWithinArticle68Categories = .established` ⇒ 第 73 条第 1 款销售单位不得销售、拍卖企业不得拍卖第 68 条规定的文物禁止成立。
+- E13：`relicAuctionEnterprisePlansAuction = .established`，`reviewedByProvincialDeptAndFiledWithStateCouncilDeptBeforeAuction = .negated` ⇒ 第 73 条第 2 款拍卖前经省级文物行政部门审核并报国务院文物行政部门备案的义务义务成立、违反成立。
+- E14：`relicSoldBySalesUnitOrAuctionedByAuctionEnterprise = .established`，`falsePromotionOrUntruthfulDescription = .established` ⇒ 第 73 条第 3 款销售、拍卖文物应当如实表述信息，不得虚假宣传禁止成立。
+- E15：`isProvincialCulturalRelicDepartment = .established`，`establishedRelicInfoAndCreditManagementSystem = .negated` ⇒ 第 74 条第 1 款前半段建立文物购销、拍卖信息与信用管理系统的义务义务成立、违反成立。
+- E16：`relicPurchasedSoldOrAuctionedByLicensedEntity = .established`，`recordedAndFiledWithinThirtyDays = .negated` ⇒ 第 74 条第 1 款后半段对购买、销售、拍卖文物作出记录并在三十日内报省级文物行政部门备案的义务义务成立、违反成立。
+- E17：`consignorOrBuyerRequestedIdentityConfidentiality = .established`，`keptIdentityConfidential = .negated` ⇒ 第 74 条第 2 款委托人、买受人要求身份保密时文物行政部门予以保密的义务义务成立、违反成立。
+
+### 反例
+
+- S1：`relicFallsWithinArticle68Categories = .established`，`tradedSuchRelic = .negated` ⇒ 第 68 条第 1 款禁止买卖第 68 条所列文物禁止否定。
+- S2：`donatedRelicsReceivedByCollectionUnit = .established`，`properlyCollectedPreservedAndDisplayedPerDonorWishes = .established` ⇒ 第 69 条第 2 款受赠文物按捐赠人意愿妥善收藏、保管和展示的义务义务成立、违反否定（已履行）。
+- S3：`relicProhibitedFromExport = .established`，`transferredLeasedMortgagedOrPledgedToOverseasEntity = .negated` ⇒ 第 69 条第 3 款禁止出境文物不得转让、出租、抵押、质押给境外组织或者个人禁止否定。
+- S4：`actingAsCulturalRelicSalesUnit = .established`，`obtainedProvincialCulturalRelicSalesLicense = .established` ⇒ 第 70 条第 1 款文物销售单位取得文物销售许可证的义务义务成立、违反否定（已履行）。
+- S5：`isCulturalRelicSalesUnit = .established`，`engagedInRelicAuctionOrEstablishedAuctionEnterprise = .negated` ⇒ 第 70 条第 2 款文物销售单位不得从事文物拍卖经营活动或者设立文物拍卖企业禁止否定。
+- S6：`lawfullyEstablishedAuctionEnterpriseOperatingRelicAuction = .established`，`obtainedProvincialCulturalRelicAuctionLicense = .established` ⇒ 第 71 条第 1 款拍卖企业经营文物拍卖取得文物拍卖许可证的义务义务成立、违反否定（已履行）。
+- S7：`isCulturalRelicAuctionEnterprise = .established`，`engagedInRelicSalesOrEstablishedSalesUnit = .negated` ⇒ 第 71 条第 2 款文物拍卖企业不得从事文物销售经营活动或者设立文物销售单位禁止否定。
+- S8：`isCulturalRelicAdministrationStaff = .established`，`establishedOrParticipatedInRelicSalesUnitOrAuctionEnterprise = .negated` ⇒ 第 72 条第 1 款文物行政部门工作人员不得举办或者参与举办文物销售单位或文物拍卖企业禁止否定。
+- S9：`isRelicCollectionUnitOrStaff = .established`，`establishedOrParticipatedInRelicSalesUnitOrAuctionEnterprise = .negated` ⇒ 第 72 条第 2 款文物收藏单位及其工作人员不得举办或者参与举办文物销售单位或文物拍卖企业禁止否定。
+- S10：`relicSalesUnitOrAuctionEnterpriseEstablished = .established`，`foreignInvested = .negated` ⇒ 第 72 条第 3 款禁止设立外商投资的文物销售单位或者文物拍卖企业禁止否定。
+- S11：`notRelicSalesUnitOrAuctionEnterprise = .established`，`engagedInRelicCommercialOperation = .negated` ⇒ 第 72 条第 4 款文物销售单位、文物拍卖企业以外的单位或者个人不得从事文物商业经营活动禁止否定。
+- S12：`soldBySalesUnitOrAuctionedByAuctionEnterprise = .established`，`relicFallsWithinArticle68Categories = .negated` ⇒ 第 73 条第 1 款销售单位不得销售、拍卖企业不得拍卖第 68 条规定的文物禁止否定。
+- S13：`relicAuctionEnterprisePlansAuction = .established`，`reviewedByProvincialDeptAndFiledWithStateCouncilDeptBeforeAuction = .established` ⇒ 第 73 条第 2 款拍卖前经省级文物行政部门审核并报国务院文物行政部门备案的义务义务成立、违反否定（已履行）。
+- S14：`relicSoldBySalesUnitOrAuctionedByAuctionEnterprise = .established`，`falsePromotionOrUntruthfulDescription = .negated` ⇒ 第 73 条第 3 款销售、拍卖文物应当如实表述信息，不得虚假宣传禁止否定。
+- S15：`isProvincialCulturalRelicDepartment = .established`，`establishedRelicInfoAndCreditManagementSystem = .established` ⇒ 第 74 条第 1 款前半段建立文物购销、拍卖信息与信用管理系统的义务义务成立、违反否定（已履行）。
+- S16：`relicPurchasedSoldOrAuctionedByLicensedEntity = .established`，`recordedAndFiledWithinThirtyDays = .established` ⇒ 第 74 条第 1 款后半段对购买、销售、拍卖文物作出记录并在三十日内报省级文物行政部门备案的义务义务成立、违反否定（已履行）。
+- S17：`consignorOrBuyerRequestedIdentityConfidentiality = .established`，`keptIdentityConfidential = .established` ⇒ 第 74 条第 2 款委托人、买受人要求身份保密时文物行政部门予以保密的义务义务成立、违反否定（已履行）。
+
+### 未定示例
+
+- C1：`relicFallsWithinArticle68Categories = .established`，`tradedSuchRelic = .undetermined` ⇒ 第 68 条第 1 款禁止买卖第 68 条所列文物未定。
+- C2：`donatedRelicsReceivedByCollectionUnit = .established`，`properlyCollectedPreservedAndDisplayedPerDonorWishes = .undetermined` ⇒ 第 69 条第 2 款受赠文物按捐赠人意愿妥善收藏、保管和展示的义务义务成立、违反未定。
+- C3：`relicProhibitedFromExport = .established`，`transferredLeasedMortgagedOrPledgedToOverseasEntity = .undetermined` ⇒ 第 69 条第 3 款禁止出境文物不得转让、出租、抵押、质押给境外组织或者个人未定。
+- C4：`actingAsCulturalRelicSalesUnit = .established`，`obtainedProvincialCulturalRelicSalesLicense = .undetermined` ⇒ 第 70 条第 1 款文物销售单位取得文物销售许可证的义务义务成立、违反未定。
+- C5：`isCulturalRelicSalesUnit = .established`，`engagedInRelicAuctionOrEstablishedAuctionEnterprise = .undetermined` ⇒ 第 70 条第 2 款文物销售单位不得从事文物拍卖经营活动或者设立文物拍卖企业未定。
+- C6：`lawfullyEstablishedAuctionEnterpriseOperatingRelicAuction = .established`，`obtainedProvincialCulturalRelicAuctionLicense = .undetermined` ⇒ 第 71 条第 1 款拍卖企业经营文物拍卖取得文物拍卖许可证的义务义务成立、违反未定。
+- C7：`isCulturalRelicAuctionEnterprise = .established`，`engagedInRelicSalesOrEstablishedSalesUnit = .undetermined` ⇒ 第 71 条第 2 款文物拍卖企业不得从事文物销售经营活动或者设立文物销售单位未定。
+- C8：`isCulturalRelicAdministrationStaff = .established`，`establishedOrParticipatedInRelicSalesUnitOrAuctionEnterprise = .undetermined` ⇒ 第 72 条第 1 款文物行政部门工作人员不得举办或者参与举办文物销售单位或文物拍卖企业未定。
+- C9：`isRelicCollectionUnitOrStaff = .established`，`establishedOrParticipatedInRelicSalesUnitOrAuctionEnterprise = .undetermined` ⇒ 第 72 条第 2 款文物收藏单位及其工作人员不得举办或者参与举办文物销售单位或文物拍卖企业未定。
+- C10：`relicSalesUnitOrAuctionEnterpriseEstablished = .established`，`foreignInvested = .undetermined` ⇒ 第 72 条第 3 款禁止设立外商投资的文物销售单位或者文物拍卖企业未定。
+- C11：`notRelicSalesUnitOrAuctionEnterprise = .established`，`engagedInRelicCommercialOperation = .undetermined` ⇒ 第 72 条第 4 款文物销售单位、文物拍卖企业以外的单位或者个人不得从事文物商业经营活动未定。
+- C12：`soldBySalesUnitOrAuctionedByAuctionEnterprise = .established`，`relicFallsWithinArticle68Categories = .undetermined` ⇒ 第 73 条第 1 款销售单位不得销售、拍卖企业不得拍卖第 68 条规定的文物未定。
+- C13：`relicAuctionEnterprisePlansAuction = .established`，`reviewedByProvincialDeptAndFiledWithStateCouncilDeptBeforeAuction = .undetermined` ⇒ 第 73 条第 2 款拍卖前经省级文物行政部门审核并报国务院文物行政部门备案的义务义务成立、违反未定。
+- C14：`relicSoldBySalesUnitOrAuctionedByAuctionEnterprise = .established`，`falsePromotionOrUntruthfulDescription = .undetermined` ⇒ 第 73 条第 3 款销售、拍卖文物应当如实表述信息，不得虚假宣传未定。
+- C15：`isProvincialCulturalRelicDepartment = .established`，`establishedRelicInfoAndCreditManagementSystem = .undetermined` ⇒ 第 74 条第 1 款前半段建立文物购销、拍卖信息与信用管理系统的义务义务成立、违反未定。
+- C16：`relicPurchasedSoldOrAuctionedByLicensedEntity = .established`，`recordedAndFiledWithinThirtyDays = .undetermined` ⇒ 第 74 条第 1 款后半段对购买、销售、拍卖文物作出记录并在三十日内报省级文物行政部门备案的义务义务成立、违反未定。
+- C17：`consignorOrBuyerRequestedIdentityConfidentiality = .established`，`keptIdentityConfidential = .undetermined` ⇒ 第 74 条第 2 款委托人、买受人要求身份保密时文物行政部门予以保密的义务义务成立、违反未定。
