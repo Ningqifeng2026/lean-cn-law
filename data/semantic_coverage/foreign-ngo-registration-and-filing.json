@@ -1,0 +1,518 @@
+[
+  {
+    "law_id": "cn_06_025",
+    "article": "14",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art14_change_registration_spec_none"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "14",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art14_change_registration_spec_some"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "14",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art14_change_registration_spec_some_true"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "14",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art14_change_registration_spec_some_false"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "14",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art14_change_registration_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "14",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art14_change_registration_negated_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "14",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art14_change_registration_undetermined_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "14",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art14_change_registration_boundaries"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "14",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art14_change_registration_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "17",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art17_temporary_filing_spec_none"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "17",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art17_temporary_filing_spec_some"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "17",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art17_temporary_filing_spec_some_true"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "17",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art17_temporary_filing_spec_some_false"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "17",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art17_temporary_filing_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "17",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art17_temporary_filing_negated_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "17",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art17_temporary_filing_undetermined_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "17",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art17_temporary_filing_boundaries"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "17",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art17_temporary_filing_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "17",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art17_extension_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "17",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art17_extension_negated_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "17",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art17_extension_undetermined_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "17",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art17_extension_boundaries"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "17",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art17_extension_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "19",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art19_plan_filing_spec_none"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "19",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art19_plan_filing_spec_some"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "19",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art19_plan_filing_spec_some_true"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "19",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art19_plan_filing_spec_some_false"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "19",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art19_plan_filing_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "19",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art19_plan_filing_negated_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "19",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art19_plan_filing_undetermined_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "19",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art19_plan_filing_boundaries"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "19",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art19_plan_filing_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "21",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art21_funds_fundraising_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "21",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art21_funds_fundraising_negated_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "21",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art21_funds_fundraising_undetermined_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "21",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art21_funds_fundraising_boundaries"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "21",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art21_funds_fundraising_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "23",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art23_fund_use_scope_duty_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "23",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art23_fund_use_scope_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "23",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art23_fund_use_scope_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "23",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art23_fund_use_scope_violation_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "23",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art23_fund_use_scope_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "23",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art23_fund_use_scope_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art24_accounting_system_duty_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art24_accounting_system_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art24_accounting_system_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art24_accounting_system_violation_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art24_accounting_system_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art24_accounting_system_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art24_audit_duty_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art24_audit_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art24_audit_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art24_audit_violation_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art24_audit_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art24_audit_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art25_foreign_exchange_duty_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art25_foreign_exchange_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art25_foreign_exchange_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art25_foreign_exchange_violation_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art25_foreign_exchange_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art25_foreign_exchange_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "28",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art28_no_membership_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "28",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art28_no_membership_negated_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "28",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art28_no_membership_undetermined_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "28",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art28_no_membership_boundaries"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "28",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art28_no_membership_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art30_use_filed_name_duty_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art30_use_filed_name_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art30_use_filed_name_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art30_use_filed_name_violation_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art30_use_filed_name_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art30_use_filed_name_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art30_activity_report_spec_none"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art30_activity_report_spec_some"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art30_activity_report_spec_some_true"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art30_activity_report_spec_some_false"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art30_activity_report_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art30_activity_report_negated_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art30_activity_report_undetermined_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art30_activity_report_boundaries"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art30_activity_report_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "32",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art32_unlawful_representation_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "32",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art32_unlawful_representation_negated_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "32",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art32_unlawful_representation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "32",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art32_unlawful_representation_boundaries"
+  },
+  {
+    "law_id": "cn_06_025",
+    "article": "32",
+    "module": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling",
+    "theorem": "CnLaw.Semantics.Administrative.ForeignNgo.RegistrationAndFiling.art32_unlawful_representation_unknown_boundaries"
+  }
+]
