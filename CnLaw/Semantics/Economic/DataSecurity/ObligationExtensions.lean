@@ -161,6 +161,7 @@ theorem art35_access_procedure_duty_violation_undetermined_iff (a b c d e f : Fa
 配合义务成立后，相对人未予以配合的，违反成立。 -/
 
 /-- 第 35 条后段配合义务的三值状态。 -/
+@[legal_auxiliary "第35条配合义务三值状态辅助函数：按有权机关、法定目的、严格批准、依法进行四要件映射事实状态"]
 def art35CooperationStatus (authority purpose approval lawful : FactStatus) : FactStatus :=
   if authority = .established ∧ purpose = .established ∧ approval = .established ∧ lawful = .established then
     .established
