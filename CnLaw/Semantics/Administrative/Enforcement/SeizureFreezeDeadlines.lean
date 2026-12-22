@@ -17,66 +17,187 @@ open CnLaw CnLaw.Organization
 
 /-- 第25条第1款：查封、扣押期限不超过三十日；情况复杂经负责人批准可以延长且延长期限不超过三十日；法律、行政法规另有规定的除外。 -/
 @[legal_model] def art25SeizureTimeLimit :
-    LegalModel (Option Nat → FactStatus → FactStatus → FactStatus) :=
+    LegalModel (Option Nat → Option Nat → FactStatus → FactStatus) :=
   ⟨{ source := .inEdition ⟨"cn_04_057", "2012-01-01"⟩ 25 "1"
         "查封、扣押的期限不得超过三十日；情况复杂的，经行政机关负责人批准，可以延长，但是延长期限不得超过三十日。法律、行政法规另有规定的除外。"
      methods := [.literal]
-     conclusion := "查封、扣押的期限（`seizureDays`，自实施查封、扣押之日起至解除之日的日数，已扣除第25条第3款不计入的检测、检验、检疫或者技术鉴定期间）超过三十日，且合法延长与法律、行政法规另有规定两项均明确否定时，违反第25条第1款期限禁止成立；期限不超过三十日，或者合法延长、法律、行政法规另有规定任一项明确确认时，违反否定；期限超过三十日而合法延长与法律、行政法规另有规定均未核实且均非明确否定时未定；`seizureDays` 为 none（期限未核实）时未定。"
-     scopeNote := "只核第25条第1款查封、扣押期限不得超过三十日、情况复杂经行政机关负责人批准可以延长且延长期限不得超过三十日、法律、行政法规另有规定的除外。第25条第2款延长决定的书面告知与说明理由义务另设模型；第25条第3款检测、检验、检疫或者技术鉴定期间不计入期限的规则已在 `seizureDays` 口径中体现，该款关于检测、检验、检疫或者技术鉴定期间应当明确并书面告知当事人以及费用由行政机关承担的义务不在本专题模型范围。`lawfulExtension` 为复合外部事实：情况复杂、经行政机关负责人批准、延长期限不超过三十日三项同时满足填确认，任一项明确不满足填否定，无否定项而仍有未核实项填未定。法律责任条款不在本模型展开。"
+     conclusion := "查封、扣押的计期日数（`seizureDays`，已扣除第25条第3款不计入的检测、检验、检疫或者技术鉴定期间）不超过三十日时，违反第25条第1款期限禁止否定；超过三十日时，按已批准的实际延长日数（`approvedExtensionDays`，最多按三十日计）核算届满点：超过三十日加实际延长日数的，违反成立，未超过的违反否定；延长日数未核定（none）时，三十日以上至六十日（法定最晚届满点）之间未定，超过六十日的，在法律、行政法规另有规定明确否定时违反成立，另有规定未核实时未定；法律、行政法规另有规定确认时，违反否定（依照其规定）；`seizureDays` 为 none 时未定。"
+     scopeNote := "只核第25条第1款查封、扣押期限不得超过三十日、情况复杂经行政机关负责人批准可以延长且延长期限不得超过三十日、法律、行政法规另有规定的除外。第25条第2款延长决定的书面告知与说明理由义务另设模型；第25条第3款检测、检验、检疫或者技术鉴定期间不计入期限的规则已在 `seizureDays` 口径中体现，该款关于检测、检验、检疫或者技术鉴定期间应当明确并书面告知当事人以及费用由行政机关承担的义务不在本专题模型范围。`approvedExtensionDays` 为已经行政机关负责人批准的实际延长日数（未获批准填 some 0；批准情况或者延长日数未核定的填 none）；依本条延长期限不得超过三十日，模型按实际延长日数与三十日的较小值核算届满点，超过三十日的延长不产生合法延期效果；`seizureDays` 与延长日数采用同一计期口径。`legalOtherProvision` 为法律、行政法规另有规定；确认时排除本条期限适用，未核定而计期超过三十日的保持未定，计期不超过三十日的直接否定违反。法律责任条款不在本模型展开。"
      externalFacts := [
        "自实施查封、扣押之日起至解除查封、扣押之日的计期日数，已扣除第25条第3款不计入的检测、检验、检疫或者技术鉴定期间（`seizureDays`；未核定的填 none）",
-       "情况复杂、经行政机关负责人批准延长且延长期限不超过三十日三者的复合事实（`lawfulExtension`）",
+       "经行政机关负责人批准的实际延长日数（`approvedExtensionDays`；未获批准填 some 0，未核定的填 none）",
        "是否属于法律、行政法规对查封、扣押期限另有规定的情形（`legalOtherProvision`）"
      ] },
-   fun seizureDays lawfulExtension legalOtherProvision =>
+   fun seizureDays approvedExtensionDays legalOtherProvision =>
      match seizureDays with
      | none => .undetermined
-     | some n => if 30 < n then (lawfulExtension.or legalOtherProvision).not else .negated⟩
+     | some n =>
+       match legalOtherProvision with
+       | .established => .negated
+       | .negated =>
+         match approvedExtensionDays with
+         | some k => FactStatus.ofBool (30 + Nat.min k 30 < n)
+         | none =>
+           if n ≤ 30 then .negated
+           else if 60 < n then .established
+           else .undetermined
+       | .undetermined =>
+         match approvedExtensionDays with
+         | some k => if 30 + Nat.min k 30 < n then .undetermined else .negated
+         | none => if n ≤ 30 then .negated else .undetermined⟩
 
 -- `seizureDays`：自实施查封、扣押之日起至解除查封、扣押之日的计期日数（已扣除不计入的检测、检验、检疫或者技术鉴定期间）
--- `lawfulExtension`：情况复杂、经行政机关负责人批准延长且延长期限不超过三十日
+-- `approvedExtensionDays`：经行政机关负责人批准的实际延长日数（未获批准填 some 0，未核定的填 none）
 -- `legalOtherProvision`：法律、行政法规另有规定
 
-theorem art25_seizure_spec_none (e o : FactStatus) :
+theorem art25_seizure_spec_none (e : Option Nat) (o : FactStatus) :
     art25SeizureTimeLimit.expected none e o = .undetermined := by
   rfl
 
-theorem art25_seizure_spec_some (n : Nat) (e o : FactStatus) :
-    art25SeizureTimeLimit.expected (some n) e o =
-      if 30 < n then (e.or o).not else .negated := by
+theorem art25_seizure_spec_some_other_est (n : Nat) (e : Option Nat) :
+    art25SeizureTimeLimit.expected (some n) e .established = .negated := by
+  cases e <;> rfl
+
+theorem art25_seizure_spec_some_other_neg_ext (n k : Nat) :
+    art25SeizureTimeLimit.expected (some n) (some k) .negated =
+      FactStatus.ofBool (30 + Nat.min k 30 < n) := by
   rfl
 
-theorem art25_seizure_iff (n : Nat) (e o : FactStatus) :
+theorem art25_seizure_spec_some_other_neg_none (n : Nat) :
+    art25SeizureTimeLimit.expected (some n) none .negated =
+      if n ≤ 30 then .negated else if 60 < n then .established else .undetermined := by
+  rfl
+
+theorem art25_seizure_spec_some_other_und_ext (n k : Nat) :
+    art25SeizureTimeLimit.expected (some n) (some k) .undetermined =
+      if 30 + Nat.min k 30 < n then .undetermined else .negated := by
+  rfl
+
+theorem art25_seizure_spec_some_other_und_none (n : Nat) :
+    art25SeizureTimeLimit.expected (some n) none .undetermined =
+      if n ≤ 30 then .negated else .undetermined := by
+  rfl
+
+theorem art25_seizure_iff (n : Nat) (e : Option Nat) (o : FactStatus) :
     art25SeizureTimeLimit.expected (some n) e o = .established ↔
-      30 < n ∧ e = .negated ∧ o = .negated := by
-  rw [art25_seizure_spec_some]
-  by_cases h : 30 < n <;> simp [h, FactStatus.not_eq_established_iff, FactStatus.or_eq_negated_iff]
+      o = .negated ∧
+        (match e with
+         | some k => 30 + Nat.min k 30 < n
+         | none => 60 < n) := by
+  cases e with
+  | none =>
+      cases o with
+      | established => simp [art25_seizure_spec_some_other_est]
+      | negated =>
+          rw [art25_seizure_spec_some_other_neg_none]
+          by_cases h1 : n ≤ 30
+          · have h2 : ¬ 60 < n := by omega
+            simp [h1, h2]
+          · by_cases h2 : 60 < n <;> simp [h1, h2]
+      | undetermined =>
+          rw [art25_seizure_spec_some_other_und_none]
+          by_cases h1 : n ≤ 30 <;> simp [h1]
+  | some k =>
+      cases o with
+      | established => simp [art25_seizure_spec_some_other_est]
+      | negated =>
+          rw [art25_seizure_spec_some_other_neg_ext, FactStatus.ofBool_eq_established_iff]
+          simp
+      | undetermined =>
+          rw [art25_seizure_spec_some_other_und_ext]
+          by_cases hp : 30 + Nat.min k 30 < n <;> simp [hp]
 
-theorem art25_seizure_negated_iff (n : Nat) (e o : FactStatus) :
+theorem art25_seizure_negated_iff (n : Nat) (e : Option Nat) (o : FactStatus) :
     art25SeizureTimeLimit.expected (some n) e o = .negated ↔
-      ¬ 30 < n ∨ e = .established ∨ o = .established := by
-  rw [art25_seizure_spec_some]
-  by_cases h : 30 < n <;> simp [h, FactStatus.not_eq_negated_iff, FactStatus.or_eq_established_iff]
+      o = .established ∨
+        (match e with
+         | some k => n ≤ 30 + Nat.min k 30
+         | none => n ≤ 30) := by
+  cases e with
+  | none =>
+      cases o with
+      | established => simp [art25_seizure_spec_some_other_est]
+      | negated =>
+          rw [art25_seizure_spec_some_other_neg_none]
+          by_cases h1 : n ≤ 30
+          · simp [h1]
+          · by_cases h2 : 60 < n <;> simp [h1, h2]
+      | undetermined =>
+          rw [art25_seizure_spec_some_other_und_none]
+          by_cases h1 : n ≤ 30 <;> simp [h1]
+  | some k =>
+      cases o with
+      | established => simp [art25_seizure_spec_some_other_est]
+      | negated =>
+          rw [art25_seizure_spec_some_other_neg_ext, FactStatus.ofBool_eq_negated_iff]
+          simp [Nat.not_lt]
+      | undetermined =>
+          rw [art25_seizure_spec_some_other_und_ext]
+          by_cases hp : 30 + Nat.min k 30 < n <;> simp [hp] <;> omega
 
-theorem art25_seizure_undetermined_iff (n : Nat) (e o : FactStatus) :
+theorem art25_seizure_undetermined_iff (n : Nat) (e : Option Nat) (o : FactStatus) :
     art25SeizureTimeLimit.expected (some n) e o = .undetermined ↔
-      30 < n ∧ ((e = .undetermined ∧ o ≠ .established) ∨ (e ≠ .established ∧ o = .undetermined)) := by
-  rw [art25_seizure_spec_some]
-  by_cases h : 30 < n <;> simp [h, FactStatus.not_eq_undetermined_iff, FactStatus.or_eq_undetermined_iff]
+      o ≠ .established ∧
+        (match e with
+         | some k => 30 + Nat.min k 30 < n ∧ o = .undetermined
+         | none => 30 < n ∧ (o = .undetermined ∨ (o = .negated ∧ n ≤ 60))) := by
+  cases e with
+  | none =>
+      cases o with
+      | established => simp [art25_seizure_spec_some_other_est]
+      | negated =>
+          rw [art25_seizure_spec_some_other_neg_none]
+          by_cases h1 : n ≤ 30
+          · simp [h1] <;> omega
+          · by_cases h2 : 60 < n <;> simp [h1, h2] <;> omega
+      | undetermined =>
+          rw [art25_seizure_spec_some_other_und_none]
+          by_cases h1 : n ≤ 30 <;> simp [h1] <;> omega
+  | some k =>
+      cases o with
+      | established => simp [art25_seizure_spec_some_other_est]
+      | negated =>
+          rw [art25_seizure_spec_some_other_neg_ext]
+          simp [FactStatus.ofBool_ne_undetermined]
+      | undetermined =>
+          rw [art25_seizure_spec_some_other_und_ext]
+          by_cases hp : 30 + Nat.min k 30 < n <;> simp [hp]
 
 theorem art25_seizure_boundaries :
-    art25SeizureTimeLimit.expected (some 30) .negated .negated = .negated ∧
-      art25SeizureTimeLimit.expected (some 31) .negated .negated = .established ∧
-      art25SeizureTimeLimit.expected (some 31) .established .negated = .negated ∧
-      art25SeizureTimeLimit.expected (some 31) .negated .established = .negated := by
+    art25SeizureTimeLimit.expected (some 30) none .negated = .negated ∧
+      art25SeizureTimeLimit.expected (some 31) none .negated = .undetermined ∧
+      art25SeizureTimeLimit.expected (some 60) none .negated = .undetermined ∧
+      art25SeizureTimeLimit.expected (some 61) none .negated = .established ∧
+      art25SeizureTimeLimit.expected (some 60) (some 30) .negated = .negated ∧
+      art25SeizureTimeLimit.expected (some 61) (some 30) .negated = .established ∧
+      art25SeizureTimeLimit.expected (some 45) (some 15) .negated = .negated ∧
+      art25SeizureTimeLimit.expected (some 46) (some 15) .negated = .established ∧
+      art25SeizureTimeLimit.expected (some 31) (some 0) .negated = .established ∧
+      art25SeizureTimeLimit.expected (some 61) none .established = .negated := by
   decide
 
 theorem art25_seizure_unknown_boundaries :
-    art25SeizureTimeLimit.expected (some 31) .undetermined .negated = .undetermined ∧
-      art25SeizureTimeLimit.expected (some 31) .negated .undetermined = .undetermined ∧
-      art25SeizureTimeLimit.expected (some 31) .undetermined .established = .negated ∧
-      art25SeizureTimeLimit.expected none .established .negated = .undetermined := by
+    art25SeizureTimeLimit.expected (some 31) (some 15) .undetermined = .negated ∧
+      art25SeizureTimeLimit.expected (some 46) (some 15) .undetermined = .undetermined ∧
+      art25SeizureTimeLimit.expected (some 61) (some 30) .undetermined = .undetermined ∧
+      art25SeizureTimeLimit.expected (some 61) none .undetermined = .undetermined ∧
+      art25SeizureTimeLimit.expected (some 40) none .undetermined = .undetermined ∧
+      art25SeizureTimeLimit.expected none (some 15) .negated = .undetermined ∧
+      art25SeizureTimeLimit.expected (some 46) (some 15) .negated = .established := by
   decide
+
+theorem art25_seizure_beyond_max (n : Nat) (h : 60 < n) (e : Option Nat) :
+    art25SeizureTimeLimit.expected (some n) e .negated = .established := by
+  cases e with
+  | none =>
+      rw [art25_seizure_spec_some_other_neg_none]
+      have h1 : ¬ n ≤ 30 := by omega
+      simp [h1, h]
+  | some k =>
+      rw [art25_seizure_spec_some_other_neg_ext, FactStatus.ofBool_eq_established_iff]
+      have hmin : Nat.min k 30 ≤ 30 := by
+        by_cases hk : k ≤ 30 <;> simp [Nat.min_def, hk]
+      simp [show 30 + Nat.min k 30 < n by omega]
 
 /-- 第25条第2款：延长查封、扣押的决定应当及时书面告知当事人，并说明理由。 -/
 @[legal_model] structure Art25ExtensionNoticeOutcome where
@@ -188,66 +309,187 @@ theorem art29_freeze_unknown_boundaries :
 
 /-- 第32条第1款：自冻结存款、汇款之日起三十日内作出处理决定或者解除冻结决定；情况复杂经负责人批准可以延长且延长期限不超过三十日；法律另有规定的除外。 -/
 @[legal_model] def art32FreezeTimeLimit :
-    LegalModel (Option Nat → FactStatus → FactStatus → FactStatus) :=
+    LegalModel (Option Nat → Option Nat → FactStatus → FactStatus) :=
   ⟨{ source := .inEdition ⟨"cn_04_057", "2012-01-01"⟩ 32 "1"
         "自冻结存款、汇款之日起三十日内，行政机关应当作出处理决定或者作出解除冻结决定；情况复杂的，经行政机关负责人批准，可以延长，但是延长期限不得超过三十日。法律另有规定的除外。"
      methods := [.literal]
-     conclusion := "自冻结存款、汇款之日起至作出处理决定或者解除冻结决定之日的日数（`freezeDays`）超过三十日，且合法延长与法律另有规定两项均明确否定时，违反第32条第1款期限禁止成立；日数不超过三十日，或者合法延长、法律另有规定任一项明确确认时，违反否定；日数超过三十日而合法延长与法律另有规定均未核实且均非明确否定时未定；`freezeDays` 为 none（日数未核实）时未定。"
-     scopeNote := "只核第32条第1款自冻结存款、汇款之日起三十日内行政机关应当作出处理决定或者解除冻结决定、情况复杂经行政机关负责人批准可以延长且延长期限不得超过三十日、法律另有规定的除外。`freezeDays` 为自冻结之日起至作出处理决定或者解除冻结决定之日的日数，未核定的填 none。`lawfulExtension` 为复合外部事实：情况复杂、经行政机关负责人批准、延长期限不超过三十日三项同时满足填确认，任一项明确不满足填否定，无否定项而仍有未核实项填未定。`otherLawProvision` 限于法律另有规定（不含行政法规）。第32条第2款延长冻结决定的及时书面告知及说明理由义务另设模型；第29条第2款冻结数额相当与禁止重复冻结另设模型，第29条第1款冻结主体权限不在本模型展开。"
+     conclusion := "自冻结存款、汇款之日起至作出处理决定或者解除冻结决定之日的日数（`freezeDays`）不超过三十日时，违反第32条第1款期限禁止否定；超过三十日时，按已批准的实际延长日数（`approvedExtensionDays`，最多按三十日计）核算届满点：超过三十日加实际延长日数的，违反成立，未超过的违反否定；延长日数未核定（none）时，三十日以上至六十日（法定最晚届满点）之间未定，超过六十日的，在法律另有规定明确否定时违反成立，法律另有规定未核实时未定；法律另有规定确认时，违反否定（依照其规定）；`freezeDays` 为 none 时未定。"
+     scopeNote := "只核第32条第1款自冻结存款、汇款之日起三十日内行政机关应当作出处理决定或者解除冻结决定、情况复杂经行政机关负责人批准可以延长且延长期限不得超过三十日、法律另有规定的除外。`freezeDays` 为自冻结之日起至作出处理决定或者解除冻结决定之日的日数，未核定的填 none。`approvedExtensionDays` 为已经行政机关负责人批准的实际延长日数（未获批准填 some 0；批准情况或者延长日数未核定的填 none）；依本条延长期限不得超过三十日，模型按实际延长日数与三十日的较小值核算届满点，超过三十日的延长不产生合法延期效果；`freezeDays` 与延长日数采用同一计期口径。`otherLawProvision` 限于法律另有规定（不含行政法规）；确认时排除本条期限适用，未核定而计期超过三十日的保持未定，计期不超过三十日的直接否定违反。第32条第2款延长冻结决定的及时书面告知及说明理由义务另设模型；第29条第2款冻结数额相当与禁止重复冻结另设模型，第29条第1款冻结主体权限不在本模型展开。"
      externalFacts := [
        "自冻结存款、汇款之日起至作出处理决定或者解除冻结决定之日的日数（`freezeDays`；未核定的填 none）",
-       "情况复杂、经行政机关负责人批准延长且延长期限不超过三十日三者的复合事实（`lawfulExtension`）",
+       "经行政机关负责人批准的实际延长日数（`approvedExtensionDays`；未获批准填 some 0，未核定的填 none）",
        "是否存在法律对冻结期限另有规定的情形（`otherLawProvision`）"
      ] },
-   fun freezeDays lawfulExtension otherLawProvision =>
+   fun freezeDays approvedExtensionDays otherLawProvision =>
      match freezeDays with
      | none => .undetermined
-     | some n => if 30 < n then (lawfulExtension.or otherLawProvision).not else .negated⟩
+     | some n =>
+       match otherLawProvision with
+       | .established => .negated
+       | .negated =>
+         match approvedExtensionDays with
+         | some k => FactStatus.ofBool (30 + Nat.min k 30 < n)
+         | none =>
+           if n ≤ 30 then .negated
+           else if 60 < n then .established
+           else .undetermined
+       | .undetermined =>
+         match approvedExtensionDays with
+         | some k => if 30 + Nat.min k 30 < n then .undetermined else .negated
+         | none => if n ≤ 30 then .negated else .undetermined⟩
 
 -- `freezeDays`：自冻结存款、汇款之日起至作出处理决定或者解除冻结决定之日的日数
--- `lawfulExtension`：情况复杂、经行政机关负责人批准延长且延长期限不超过三十日
+-- `approvedExtensionDays`：经行政机关负责人批准的实际延长日数（未获批准填 some 0，未核定的填 none）
 -- `otherLawProvision`：法律另有规定
 
-theorem art32_freeze_spec_none (e o : FactStatus) :
+theorem art32_freeze_spec_none (e : Option Nat) (o : FactStatus) :
     art32FreezeTimeLimit.expected none e o = .undetermined := by
   rfl
 
-theorem art32_freeze_spec_some (n : Nat) (e o : FactStatus) :
-    art32FreezeTimeLimit.expected (some n) e o =
-      if 30 < n then (e.or o).not else .negated := by
+theorem art32_freeze_spec_some_other_est (n : Nat) (e : Option Nat) :
+    art32FreezeTimeLimit.expected (some n) e .established = .negated := by
+  cases e <;> rfl
+
+theorem art32_freeze_spec_some_other_neg_ext (n k : Nat) :
+    art32FreezeTimeLimit.expected (some n) (some k) .negated =
+      FactStatus.ofBool (30 + Nat.min k 30 < n) := by
   rfl
 
-theorem art32_freeze_iff (n : Nat) (e o : FactStatus) :
+theorem art32_freeze_spec_some_other_neg_none (n : Nat) :
+    art32FreezeTimeLimit.expected (some n) none .negated =
+      if n ≤ 30 then .negated else if 60 < n then .established else .undetermined := by
+  rfl
+
+theorem art32_freeze_spec_some_other_und_ext (n k : Nat) :
+    art32FreezeTimeLimit.expected (some n) (some k) .undetermined =
+      if 30 + Nat.min k 30 < n then .undetermined else .negated := by
+  rfl
+
+theorem art32_freeze_spec_some_other_und_none (n : Nat) :
+    art32FreezeTimeLimit.expected (some n) none .undetermined =
+      if n ≤ 30 then .negated else .undetermined := by
+  rfl
+
+theorem art32_freeze_iff (n : Nat) (e : Option Nat) (o : FactStatus) :
     art32FreezeTimeLimit.expected (some n) e o = .established ↔
-      30 < n ∧ e = .negated ∧ o = .negated := by
-  rw [art32_freeze_spec_some]
-  by_cases h : 30 < n <;> simp [h, FactStatus.not_eq_established_iff, FactStatus.or_eq_negated_iff]
+      o = .negated ∧
+        (match e with
+         | some k => 30 + Nat.min k 30 < n
+         | none => 60 < n) := by
+  cases e with
+  | none =>
+      cases o with
+      | established => simp [art32_freeze_spec_some_other_est]
+      | negated =>
+          rw [art32_freeze_spec_some_other_neg_none]
+          by_cases h1 : n ≤ 30
+          · have h2 : ¬ 60 < n := by omega
+            simp [h1, h2]
+          · by_cases h2 : 60 < n <;> simp [h1, h2]
+      | undetermined =>
+          rw [art32_freeze_spec_some_other_und_none]
+          by_cases h1 : n ≤ 30 <;> simp [h1]
+  | some k =>
+      cases o with
+      | established => simp [art32_freeze_spec_some_other_est]
+      | negated =>
+          rw [art32_freeze_spec_some_other_neg_ext, FactStatus.ofBool_eq_established_iff]
+          simp
+      | undetermined =>
+          rw [art32_freeze_spec_some_other_und_ext]
+          by_cases hp : 30 + Nat.min k 30 < n <;> simp [hp]
 
-theorem art32_freeze_negated_iff (n : Nat) (e o : FactStatus) :
+theorem art32_freeze_negated_iff (n : Nat) (e : Option Nat) (o : FactStatus) :
     art32FreezeTimeLimit.expected (some n) e o = .negated ↔
-      ¬ 30 < n ∨ e = .established ∨ o = .established := by
-  rw [art32_freeze_spec_some]
-  by_cases h : 30 < n <;> simp [h, FactStatus.not_eq_negated_iff, FactStatus.or_eq_established_iff]
+      o = .established ∨
+        (match e with
+         | some k => n ≤ 30 + Nat.min k 30
+         | none => n ≤ 30) := by
+  cases e with
+  | none =>
+      cases o with
+      | established => simp [art32_freeze_spec_some_other_est]
+      | negated =>
+          rw [art32_freeze_spec_some_other_neg_none]
+          by_cases h1 : n ≤ 30
+          · simp [h1]
+          · by_cases h2 : 60 < n <;> simp [h1, h2]
+      | undetermined =>
+          rw [art32_freeze_spec_some_other_und_none]
+          by_cases h1 : n ≤ 30 <;> simp [h1]
+  | some k =>
+      cases o with
+      | established => simp [art32_freeze_spec_some_other_est]
+      | negated =>
+          rw [art32_freeze_spec_some_other_neg_ext, FactStatus.ofBool_eq_negated_iff]
+          simp [Nat.not_lt]
+      | undetermined =>
+          rw [art32_freeze_spec_some_other_und_ext]
+          by_cases hp : 30 + Nat.min k 30 < n <;> simp [hp] <;> omega
 
-theorem art32_freeze_undetermined_iff (n : Nat) (e o : FactStatus) :
+theorem art32_freeze_undetermined_iff (n : Nat) (e : Option Nat) (o : FactStatus) :
     art32FreezeTimeLimit.expected (some n) e o = .undetermined ↔
-      30 < n ∧ ((e = .undetermined ∧ o ≠ .established) ∨ (e ≠ .established ∧ o = .undetermined)) := by
-  rw [art32_freeze_spec_some]
-  by_cases h : 30 < n <;> simp [h, FactStatus.not_eq_undetermined_iff, FactStatus.or_eq_undetermined_iff]
+      o ≠ .established ∧
+        (match e with
+         | some k => 30 + Nat.min k 30 < n ∧ o = .undetermined
+         | none => 30 < n ∧ (o = .undetermined ∨ (o = .negated ∧ n ≤ 60))) := by
+  cases e with
+  | none =>
+      cases o with
+      | established => simp [art32_freeze_spec_some_other_est]
+      | negated =>
+          rw [art32_freeze_spec_some_other_neg_none]
+          by_cases h1 : n ≤ 30
+          · simp [h1] <;> omega
+          · by_cases h2 : 60 < n <;> simp [h1, h2] <;> omega
+      | undetermined =>
+          rw [art32_freeze_spec_some_other_und_none]
+          by_cases h1 : n ≤ 30 <;> simp [h1] <;> omega
+  | some k =>
+      cases o with
+      | established => simp [art32_freeze_spec_some_other_est]
+      | negated =>
+          rw [art32_freeze_spec_some_other_neg_ext]
+          simp [FactStatus.ofBool_ne_undetermined]
+      | undetermined =>
+          rw [art32_freeze_spec_some_other_und_ext]
+          by_cases hp : 30 + Nat.min k 30 < n <;> simp [hp]
 
 theorem art32_freeze_boundaries :
-    art32FreezeTimeLimit.expected (some 30) .negated .negated = .negated ∧
-      art32FreezeTimeLimit.expected (some 31) .negated .negated = .established ∧
-      art32FreezeTimeLimit.expected (some 31) .established .negated = .negated ∧
-      art32FreezeTimeLimit.expected (some 31) .negated .established = .negated := by
+    art32FreezeTimeLimit.expected (some 30) none .negated = .negated ∧
+      art32FreezeTimeLimit.expected (some 31) none .negated = .undetermined ∧
+      art32FreezeTimeLimit.expected (some 60) none .negated = .undetermined ∧
+      art32FreezeTimeLimit.expected (some 61) none .negated = .established ∧
+      art32FreezeTimeLimit.expected (some 60) (some 30) .negated = .negated ∧
+      art32FreezeTimeLimit.expected (some 61) (some 30) .negated = .established ∧
+      art32FreezeTimeLimit.expected (some 45) (some 15) .negated = .negated ∧
+      art32FreezeTimeLimit.expected (some 46) (some 15) .negated = .established ∧
+      art32FreezeTimeLimit.expected (some 31) (some 0) .negated = .established ∧
+      art32FreezeTimeLimit.expected (some 61) none .established = .negated := by
   decide
 
 theorem art32_freeze_unknown_boundaries :
-    art32FreezeTimeLimit.expected (some 31) .undetermined .negated = .undetermined ∧
-      art32FreezeTimeLimit.expected (some 31) .negated .undetermined = .undetermined ∧
-      art32FreezeTimeLimit.expected (some 31) .undetermined .established = .negated ∧
-      art32FreezeTimeLimit.expected none .established .negated = .undetermined := by
+    art32FreezeTimeLimit.expected (some 31) (some 15) .undetermined = .negated ∧
+      art32FreezeTimeLimit.expected (some 46) (some 15) .undetermined = .undetermined ∧
+      art32FreezeTimeLimit.expected (some 61) (some 30) .undetermined = .undetermined ∧
+      art32FreezeTimeLimit.expected (some 61) none .undetermined = .undetermined ∧
+      art32FreezeTimeLimit.expected (some 40) none .undetermined = .undetermined ∧
+      art32FreezeTimeLimit.expected none (some 15) .negated = .undetermined ∧
+      art32FreezeTimeLimit.expected (some 46) (some 15) .negated = .established := by
   decide
+
+theorem art32_freeze_beyond_max (n : Nat) (h : 60 < n) (e : Option Nat) :
+    art32FreezeTimeLimit.expected (some n) e .negated = .established := by
+  cases e with
+  | none =>
+      rw [art32_freeze_spec_some_other_neg_none]
+      have h1 : ¬ n ≤ 30 := by omega
+      simp [h1, h]
+  | some k =>
+      rw [art32_freeze_spec_some_other_neg_ext, FactStatus.ofBool_eq_established_iff]
+      have hmin : Nat.min k 30 ≤ 30 := by
+        by_cases hk : k ≤ 30 <;> simp [Nat.min_def, hk]
+      simp [show 30 + Nat.min k 30 < n by omega]
 
 /-- 第32条第2款：延长冻结的决定应当及时书面告知当事人，并说明理由。 -/
 @[legal_model] structure Art32ExtensionNoticeOutcome where
@@ -432,12 +674,12 @@ theorem art45_notice_violation_undetermined_iff (a b : FactStatus) :
   ⟨{ source := .inEdition ⟨"cn_04_057", "2012-01-01"⟩ 54 "1"
         "行政机关申请人民法院强制执行前，应当催告当事人履行义务。催告书送达十日后当事人仍未履行义务的，行政机关可以向所在地有管辖权的人民法院申请强制执行；执行对象是不动产的，向不动产所在地有管辖权的人民法院申请强制执行。"
      methods := [.literal]
-     conclusion := "行政机关向人民法院申请强制执行（`appliedToCourt`）时，申请前已催告并送达催告书（`demandServed`）、自催告书送达之日起已满十日（`daysAfterDemand` 不满足即未满十日）、且当事人仍未履行义务（`stillNotPerformed`）三项有任一明确否定时，违反第54条程序要件成立；三项均明确确认时，申请符合程序要件，违反否定；无明确否定而仍有未核实项时未定；未申请强制执行的，违反否定。"
-     scopeNote := "只核第54条申请人民法院强制执行前的催告程序与催告书送达十日要件。`daysAfterDemand` 为自催告书送达之日起至申请人民法院强制执行之日的日数（自然日，按送达之日起算至申请之日满十日）；未核定的填 none。`demandServed` 只记录申请前是否催告并送达催告书，`stillNotPerformed` 记录催告书送达十日后当事人是否仍未履行义务。第53条行政机关无行政强制执行权及期限届满之日起三个月内申请不在本模型范围；第53条至第59条的其他程序事项与有管辖权法院的选择不在本模型展开；执行协议、执行和解不在本模型展开。"
+     conclusion := "行政机关向人民法院申请强制执行（`appliedToCourt`）时，申请前已催告并送达催告书（`demandServed`）、自催告书送达之日起已满十个工作日（`daysAfterDemand` 未满十个工作日即属申请过早）、且当事人仍未履行义务（`stillNotPerformed`）三项有任一明确否定时，违反第54条程序要件成立；三项均明确确认时，申请符合程序要件，违反否定；无明确否定而仍有未核实项时未定；未申请强制执行的，违反否定。"
+     scopeNote := "只核第54条申请人民法院强制执行前的催告程序与催告书送达十日要件。`daysAfterDemand` 为自催告书送达之日起至申请人民法院强制执行之日的**工作日**日数（按第69条，本法中十日以内期限的规定是指工作日，不含法定节假日；不足十个工作日的，即使已跨十个以上自然日亦属申请过早；跨周末或者法定节假日的日历区间按工作日折算，例如跨两个周末的十个自然日仅计八个工作日）；未核定的填 none。`demandServed` 只记录申请前是否催告并送达催告书，`stillNotPerformed` 记录催告书送达十日后当事人是否仍未履行义务。第53条行政机关无行政强制执行权及期限届满之日起三个月内申请不在本模型范围；第53条至第59条的其他程序事项与有管辖权法院的选择不在本模型展开；执行协议、执行和解不在本模型展开。"
      externalFacts := [
        "行政机关是否向人民法院申请强制执行（`appliedToCourt`）",
        "行政机关申请前是否催告当事人履行义务并送达催告书（`demandServed`）",
-       "自催告书送达之日起至申请人民法院强制执行之日的日数（`daysAfterDemand`；未核定的填 none）",
+       "自催告书送达之日起至申请人民法院强制执行之日的**工作日**日数（`daysAfterDemand`；已按第69条扣除法定节假日；未核定的填 none）",
        "催告书送达十日后当事人是否仍未履行义务（`stillNotPerformed`）"
      ] },
    fun appliedToCourt demandServed daysAfterDemand stillNotPerformed =>
@@ -448,7 +690,7 @@ theorem art45_notice_violation_undetermined_iff (a b : FactStatus) :
 
 -- `appliedToCourt`：行政机关向人民法院申请强制执行
 -- `demandServed`：申请前催告当事人履行义务并送达催告书
--- `daysAfterDemand`：自催告书送达之日起至申请之日的日数
+-- `daysAfterDemand`：自催告书送达之日起至申请之日的**工作日**日数（第69条：十日以内期限指工作日，不含法定节假日）
 -- `stillNotPerformed`：催告书送达十日后当事人仍未履行义务
 
 theorem art54_spec_none (a b c : FactStatus) :
@@ -474,6 +716,15 @@ theorem art54_unknown_boundaries :
       art54CourtApplication.expected .established .undetermined (some 10) .established = .undetermined ∧
       art54CourtApplication.expected .established .undetermined (some 10) .undetermined = .undetermined ∧
       art54CourtApplication.expected .established .undetermined (some 1) .established = .established := by
+  decide
+
+theorem art54_workday_boundaries :
+    art54CourtApplication.expected .established .established (some 8) .undetermined = .established ∧
+      art54CourtApplication.expected .established .established (some 9) .established = .established ∧
+      art54CourtApplication.expected .established .established (some 10) .established = .negated ∧
+      art54CourtApplication.expected .established .established (some 10) .undetermined = .undetermined ∧
+      art54CourtApplication.expected .established .established (some 11) .established = .negated ∧
+      art54CourtApplication.expected .established .established (some 11) .negated = .established := by
   decide
 
 theorem art54_spec_some_lt (a b c : FactStatus) (n : Nat) (h : ¬ 10 ≤ n) :
