@@ -16,9 +16,9 @@
 | 29.1 | 风险监测、补救、处置、告知与报告义务不按数据类别设限，所有数据轮廓均适用。 | `riskMonitoring_appliesToAll` |
 | 30.1 | 定期风险评估并报送报告的义务，主体范围与第27条重要数据处理者的范围相同；所处理的数据列入目录时与第27条入口同时为真，未列入目录的核心数据不当然适用；四种布尔组合逐一复核：已入目录（无论是否核心）为真，未入目录（含普通未入目录）为假。 | `riskAssessment_scope_eq_importantDataScope`, `importantCatalog_true_duties`, `riskAssessmentScope_four_profiles` |
 | 31.1 | 重要数据出境按处理者类型分流：关键信息基础设施运营者适用《网络安全法》，其他数据处理者适用国家网信部门会同国务院有关部门制定的办法。 | `exportRoute_cii`, `exportRoute_nonCii` |
-| 45.1 | 前提是已确认不履行第27、29、30条之一的数据安全保护义务；明确否定拒不改正或造成大量数据泄露等严重后果时，适用基准档：对单位可并处 5万至50万元、对直接责任人员可处 1万至10万元；明确确认该等事实时，适用加重档：对单位处 50万至200万元、对直接责任人员处 5万至20万元；未确认（unknown）时不出档。 | `art45General_base_literal`, `art45General_aggravated_literal`, `art45General_undetermined` |
+| 45.1 | 前提是已确认不履行第27、29、30条之一的数据安全保护义务；明确否定拒不改正或造成大量数据泄露等严重后果时，适用基准档：对单位可并处 5万至50万元、对直接责任人员可处 1万至10万元；明确确认该等事实时，适用加重档：对单位处 50万至200万元、对直接责任人员处 5万至20万元；未确认（unknown）时不出档。 | `art45General_base`、`art45General_aggravated`、`art45General_base_literal`, `art45General_aggravated_literal`, `art45General_undetermined` |
 | 45.2 | 违反国家核心数据管理制度且危害国家主权、安全和发展利益，两要件同时确认时，对单位处 200万至1000万元；其余任一状态组合（含只确认其一、明确否定、未确认）均不出档；本款未规定对直接责任人员的罚款。 | `art45Core_literal`, `art45Core_both_required`, `art45Core_exact`, `art45Core_no_individual_fine` |
-| 46.1 | 已确认违反第31条向境外提供重要数据时，明确否定情节严重的，适用基准档：对单位可并处 10万至100万元、对直接责任人员可处 1万至10万元；明确确认情节严重的，适用加重档：对单位处 100万至1000万元、对直接责任人员处 10万至100万元；未确认（unknown）时不出档。 | `art46Export_base_literal`, `art46Export_serious_literal`, `art46Export_undetermined` |
+| 46.1 | 已确认违反第31条向境外提供重要数据时，明确否定情节严重的，适用基准档：对单位可并处 10万至100万元、对直接责任人员可处 1万至10万元；明确确认情节严重的，适用加重档：对单位处 100万至1000万元、对直接责任人员处 10万至100万元；未确认（unknown）时不出档。 | `art46Export_base`、`art46Export_serious`、`art46Export_base_literal`, `art46Export_serious_literal`, `art46Export_undetermined` |
 | 45、46 | 单位幅度阶梯端点相接：一般基准[5,50]与一般加重[50,200]在50相接，一般加重上限200等于核心档下限200，出境基准[10,100]与出境严重[100,1000]在100相接，核心档与出境严重档上限同为1000；第45条第1款的个人幅度[1,10]与加重[5,20]在5至10之间重叠。 | `sanction_org_ladder`, `sanction_person_ladder`, `sanction_modality_and_overlap` |
 | 45.1、46.1 | 第45条第1款明文列举的违法前提只有第27、29、30条，第46条对应第31条；第21条的分类分级、目录确定与重点保护义务本身不在第45条第1款列举之内。 | `article21_not_directly_triggered` |
 
