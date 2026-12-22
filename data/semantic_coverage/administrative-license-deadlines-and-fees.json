@@ -1,0 +1,410 @@
+[
+  {
+    "law_id": "cn_04_043",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art42_ordinary_spec_none"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art42_ordinary_spec_some"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art42_ordinary_iff"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art42_ordinary_negated_iff"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art42_ordinary_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art42_ordinary_boundaries"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art42_ordinary_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art42_ordinary_extension_reason_duty_iff"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art42_ordinary_extension_reason_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art42_ordinary_extension_reason_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art42_ordinary_extension_reason_violation_iff"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art42_ordinary_extension_reason_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art42_ordinary_extension_reason_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art42_joint_spec_none"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art42_joint_spec_some"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art42_joint_iff"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art42_joint_negated_iff"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art42_joint_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art42_joint_boundaries"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art42_joint_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art42_joint_extension_reason_duty_iff"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art42_joint_extension_reason_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art42_joint_extension_reason_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art42_joint_extension_reason_violation_iff"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art42_joint_extension_reason_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art42_joint_extension_reason_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "43",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art43_review_spec_none"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "43",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art43_review_spec_some"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "43",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art43_review_iff"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "43",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art43_review_negated_iff"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "43",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art43_review_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "43",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art43_review_boundaries"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "43",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art43_review_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "44",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art44_delivery_spec_none"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "44",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art44_delivery_spec_some"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "44",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art44_delivery_iff"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "44",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art44_delivery_negated_iff"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "44",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art44_delivery_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "44",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art44_delivery_boundaries"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "44",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art44_delivery_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "45",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art45_excluded_period_duty_iff"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "45",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art45_excluded_period_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "45",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art45_excluded_period_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "45",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art45_excluded_period_violation_iff"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "45",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art45_excluded_period_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "45",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art45_excluded_period_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "50",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art50_renewal_window_spec_none"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "50",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art50_renewal_window_spec_some"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "50",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art50_renewal_window_iff"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "50",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art50_renewal_window_negated_iff"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "50",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art50_renewal_window_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "50",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art50_renewal_window_boundaries"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "50",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art50_renewal_window_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "50",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art50_deemed_renewal_iff"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "50",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art50_deemed_renewal_negated_iff"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "50",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art50_deemed_renewal_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "50",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art50_deemed_renewal_boundaries"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "50",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art50_deemed_renewal_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "58",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art58_general_fee_iff"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "58",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art58_general_fee_negated_iff"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "58",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art58_general_fee_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "58",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art58_general_fee_boundaries"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "58",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art58_general_fee_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "58",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art58_format_text_iff"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "58",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art58_format_text_negated_iff"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "58",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art58_format_text_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "58",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art58_format_text_boundaries"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "58",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art58_format_text_unknown_boundaries"
+  }
+]
