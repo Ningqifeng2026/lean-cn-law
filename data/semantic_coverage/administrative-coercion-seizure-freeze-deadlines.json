@@ -1,0 +1,326 @@
+[
+  {
+    "law_id": "cn_04_057",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art25_seizure_spec_none"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art25_seizure_spec_some"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art25_seizure_iff"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art25_seizure_negated_iff"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art25_seizure_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art25_seizure_boundaries"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art25_seizure_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art25_extension_notice_duty_iff"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art25_extension_notice_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art25_extension_notice_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art25_extension_notice_violation_iff"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art25_extension_notice_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art25_extension_notice_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "29",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art29_freeze_iff"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "29",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art29_freeze_negated_iff"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "29",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art29_freeze_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "29",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art29_freeze_boundaries"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "29",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art29_freeze_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "32",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art32_freeze_spec_none"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "32",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art32_freeze_spec_some"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "32",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art32_freeze_iff"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "32",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art32_freeze_negated_iff"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "32",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art32_freeze_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "32",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art32_freeze_boundaries"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "32",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art32_freeze_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "32",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art32_extension_notice_duty_iff"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "32",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art32_extension_notice_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "32",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art32_extension_notice_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "32",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art32_extension_notice_violation_iff"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "32",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art32_extension_notice_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "32",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art32_extension_notice_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "45",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art45_surcharge_spec"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "45",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art45_surcharge_none_left"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "45",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art45_surcharge_none_right"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "45",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art45_surcharge_iff"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "45",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art45_surcharge_negated_iff"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "45",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art45_surcharge_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "45",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art45_surcharge_boundaries"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "45",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art45_surcharge_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "45",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art45_notice_duty_iff"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "45",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art45_notice_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "45",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art45_notice_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "45",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art45_notice_violation_iff"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "45",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art45_notice_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "45",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art45_notice_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "54",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art54_spec_none"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "54",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art54_spec_some"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "54",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art54_boundaries"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "54",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art54_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "54",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art54_spec_some_lt"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "54",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art54_spec_some_ge"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "54",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art54_iff"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "54",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art54_negated_iff"
+  },
+  {
+    "law_id": "cn_04_057",
+    "article": "54",
+    "module": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Enforcement.SeizureFreezeDeadlines.art54_undetermined_iff"
+  }
+]
