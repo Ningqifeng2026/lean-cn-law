@@ -1,0 +1,608 @@
+[
+  {
+    "law_id": "cn_04_015",
+    "article": "92",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art92_report_publish_duty_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "92",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art92_report_publish_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "92",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art92_report_publish_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "92",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art92_report_publish_violation_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "92",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art92_report_publish_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "92",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art92_report_publish_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "92",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art92_rectification_duty_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "92",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art92_rectification_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "92",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art92_rectification_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "92",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art92_rectification_violation_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "92",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art92_rectification_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "92",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art92_rectification_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "93",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art93_supervision_duty_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "93",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art93_supervision_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "93",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art93_supervision_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "93",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art93_supervision_violation_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "93",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art93_supervision_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "93",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art93_supervision_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "94",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art94_refusal_obstruction_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "94",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art94_refusal_obstruction_negated_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "94",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art94_refusal_obstruction_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "94",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art94_refusal_obstruction_boundaries"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "94",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art94_refusal_obstruction_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "95",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art95_temporary_control_duty_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "95",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art95_temporary_control_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "95",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art95_temporary_control_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "95",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art95_temporary_control_violation_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "95",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art95_temporary_control_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "95",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art95_temporary_control_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "95",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art95_destroy_contaminated_duty_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "95",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art95_destroy_contaminated_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "95",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art95_destroy_contaminated_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "95",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art95_destroy_contaminated_violation_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "95",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art95_destroy_contaminated_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "95",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art95_destroy_contaminated_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "95",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art95_release_control_duty_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "95",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art95_release_control_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "95",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art95_release_control_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "95",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art95_release_control_violation_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "95",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art95_release_control_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "95",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art95_release_control_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "96",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art96_enforcement_formalities_duty_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "96",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art96_enforcement_formalities_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "96",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art96_enforcement_formalities_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "96",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art96_enforcement_formalities_violation_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "96",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art96_enforcement_formalities_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "96",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art96_enforcement_formalities_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "96",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art96_signature_refusal_duty_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "96",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art96_signature_refusal_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "96",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art96_signature_refusal_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "96",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art96_signature_refusal_violation_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "96",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art96_signature_refusal_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "96",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art96_signature_refusal_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "97",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art97_internal_supervision_duty_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "97",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art97_internal_supervision_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "97",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art97_internal_supervision_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "97",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art97_internal_supervision_violation_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "97",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art97_internal_supervision_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "97",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art97_internal_supervision_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "97",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art97_superior_correction_duty_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "97",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art97_superior_correction_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "97",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art97_superior_correction_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "97",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art97_superior_correction_violation_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "97",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art97_superior_correction_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "97",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art97_superior_correction_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "98",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art98_report_handling_duty_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "98",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art98_report_handling_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "98",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art98_report_handling_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "98",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art98_report_handling_violation_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "98",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art98_report_handling_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "98",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art98_report_handling_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "98",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art98_reward_duty_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "98",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art98_reward_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "98",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art98_reward_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "98",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art98_reward_violation_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "98",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art98_reward_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "98",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art98_reward_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "98",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art98_confidentiality_duty_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "98",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art98_confidentiality_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "98",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art98_confidentiality_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "98",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art98_confidentiality_violation_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "98",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art98_confidentiality_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "98",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art98_confidentiality_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "99",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art99_criminal_case_transfer_duty_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "99",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art99_criminal_case_transfer_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "99",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art99_criminal_case_transfer_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "99",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art99_criminal_case_transfer_violation_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "99",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art99_criminal_case_transfer_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "99",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art99_criminal_case_transfer_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "99",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art99_reverse_transfer_duty_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "99",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art99_reverse_transfer_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "99",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art99_reverse_transfer_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "99",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art99_reverse_transfer_violation_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "99",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art99_reverse_transfer_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "99",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art99_reverse_transfer_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "99",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art99_assistance_duty_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "99",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art99_assistance_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "99",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art99_assistance_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "99",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art99_assistance_violation_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "99",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art99_assistance_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_04_015",
+    "article": "99",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision.art99_assistance_violation_undetermined_iff"
+  }
+]
