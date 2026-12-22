@@ -2,667 +2,667 @@
   {
     "law_id": "cn_07_006",
     "article": "44",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art44_conversion_approval_duty_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art44_conversion_approval_duty_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "44",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art44_conversion_approval_duty_negated_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art44_conversion_approval_duty_negated_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "44",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art44_conversion_approval_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art44_conversion_approval_duty_undetermined_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "44",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art44_conversion_approval_violation_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art44_conversion_approval_violation_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "44",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art44_conversion_approval_violation_negated_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art44_conversion_approval_violation_negated_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "44",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art44_conversion_approval_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art44_conversion_approval_violation_undetermined_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "44",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art44_permanent_farmland_duty_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art44_permanent_farmland_duty_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "44",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art44_permanent_farmland_duty_negated_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art44_permanent_farmland_duty_negated_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "44",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art44_permanent_farmland_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art44_permanent_farmland_duty_undetermined_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "44",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art44_permanent_farmland_violation_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art44_permanent_farmland_violation_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "44",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art44_permanent_farmland_violation_negated_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art44_permanent_farmland_violation_negated_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "44",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art44_permanent_farmland_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art44_permanent_farmland_violation_undetermined_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "44",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art44_in_plan_batch_duty_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art44_in_plan_batch_duty_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "44",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art44_in_plan_batch_duty_negated_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art44_in_plan_batch_duty_negated_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "44",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art44_in_plan_batch_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art44_in_plan_batch_duty_undetermined_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "44",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art44_in_plan_batch_violation_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art44_in_plan_batch_violation_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "44",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art44_in_plan_batch_violation_negated_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art44_in_plan_batch_violation_negated_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "44",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art44_in_plan_batch_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art44_in_plan_batch_violation_undetermined_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "44",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art44_outside_plan_duty_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art44_outside_plan_duty_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "44",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art44_outside_plan_duty_negated_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art44_outside_plan_duty_negated_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "44",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art44_outside_plan_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art44_outside_plan_duty_undetermined_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "44",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art44_outside_plan_violation_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art44_outside_plan_violation_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "44",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art44_outside_plan_violation_negated_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art44_outside_plan_violation_negated_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "44",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art44_outside_plan_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art44_outside_plan_violation_undetermined_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "45",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art45_public_interest_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art45_public_interest_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "45",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art45_public_interest_negated_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art45_public_interest_negated_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "45",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art45_public_interest_undetermined_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art45_public_interest_undetermined_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "45",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art45_public_interest_boundaries"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art45_public_interest_boundaries"
   },
   {
     "law_id": "cn_07_006",
     "article": "45",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art45_public_interest_unknown_boundaries"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art45_public_interest_unknown_boundaries"
   },
   {
     "law_id": "cn_07_006",
     "article": "46",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art46_state_council_duty_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art46_state_council_duty_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "46",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art46_state_council_duty_negated_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art46_state_council_duty_negated_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "46",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art46_state_council_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art46_state_council_duty_undetermined_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "46",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art46_state_council_violation_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art46_state_council_violation_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "46",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art46_state_council_violation_negated_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art46_state_council_violation_negated_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "46",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art46_state_council_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art46_state_council_violation_undetermined_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "46",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art46_provincial_duty_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art46_provincial_duty_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "46",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art46_provincial_duty_negated_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art46_provincial_duty_negated_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "46",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art46_provincial_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art46_provincial_duty_undetermined_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "46",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art46_provincial_violation_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art46_provincial_violation_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "46",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art46_provincial_violation_negated_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art46_provincial_violation_negated_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "46",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art46_provincial_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art46_provincial_violation_undetermined_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "46",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art46_conversion_first_duty_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art46_conversion_first_duty_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "46",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art46_conversion_first_duty_negated_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art46_conversion_first_duty_negated_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "46",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art46_conversion_first_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art46_conversion_first_duty_undetermined_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "46",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art46_conversion_first_violation_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art46_conversion_first_violation_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "46",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art46_conversion_first_violation_negated_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art46_conversion_first_violation_negated_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "46",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art46_conversion_first_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art46_conversion_first_violation_undetermined_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "47",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art47_announcement_implementation_duty_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art47_announcement_implementation_duty_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "47",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art47_announcement_implementation_duty_negated_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art47_announcement_implementation_duty_negated_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "47",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art47_announcement_implementation_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art47_announcement_implementation_duty_undetermined_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "47",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art47_announcement_implementation_violation_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art47_announcement_implementation_violation_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "47",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art47_announcement_implementation_violation_negated_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art47_announcement_implementation_violation_negated_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "47",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art47_announcement_implementation_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art47_announcement_implementation_violation_undetermined_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "47",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art47_survey_announcement_duty_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art47_survey_announcement_duty_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "47",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art47_survey_announcement_duty_negated_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art47_survey_announcement_duty_negated_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "47",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art47_survey_announcement_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art47_survey_announcement_duty_undetermined_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "47",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art47_survey_announcement_violation_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art47_survey_announcement_violation_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "47",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art47_survey_announcement_violation_negated_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art47_survey_announcement_violation_negated_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "47",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art47_survey_announcement_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art47_survey_announcement_violation_undetermined_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "47",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art47_hearing_duty_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art47_hearing_duty_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "47",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art47_hearing_duty_negated_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art47_hearing_duty_negated_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "47",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art47_hearing_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art47_hearing_duty_undetermined_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "47",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art47_hearing_violation_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art47_hearing_violation_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "47",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art47_hearing_violation_negated_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art47_hearing_violation_negated_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "47",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art47_hearing_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art47_hearing_violation_undetermined_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "47",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art47_funds_agreement_duty_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art47_funds_agreement_duty_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "47",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art47_funds_agreement_duty_negated_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art47_funds_agreement_duty_negated_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "47",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art47_funds_agreement_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art47_funds_agreement_duty_undetermined_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "47",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art47_funds_agreement_violation_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art47_funds_agreement_violation_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "47",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art47_funds_agreement_violation_negated_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art47_funds_agreement_violation_negated_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "47",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art47_funds_agreement_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art47_funds_agreement_violation_undetermined_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "47",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art47_application_before_work_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art47_application_before_work_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "47",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art47_application_before_work_negated_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art47_application_before_work_negated_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "47",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art47_application_before_work_undetermined_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art47_application_before_work_undetermined_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "47",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art47_application_before_work_boundaries"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art47_application_before_work_boundaries"
   },
   {
     "law_id": "cn_07_006",
     "article": "47",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art47_application_before_work_unknown_boundaries"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art47_application_before_work_unknown_boundaries"
   },
   {
     "law_id": "cn_07_006",
     "article": "48",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art48_timely_compensation_duty_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art48_timely_compensation_duty_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "48",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art48_timely_compensation_duty_negated_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art48_timely_compensation_duty_negated_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "48",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art48_timely_compensation_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art48_timely_compensation_duty_undetermined_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "48",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art48_timely_compensation_violation_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art48_timely_compensation_violation_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "48",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art48_timely_compensation_violation_negated_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art48_timely_compensation_violation_negated_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "48",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art48_timely_compensation_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art48_timely_compensation_violation_undetermined_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "48",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art48_rural_housing_duty_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art48_rural_housing_duty_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "48",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art48_rural_housing_duty_negated_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art48_rural_housing_duty_negated_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "48",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art48_rural_housing_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art48_rural_housing_duty_undetermined_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "48",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art48_rural_housing_violation_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art48_rural_housing_violation_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "48",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art48_rural_housing_violation_negated_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art48_rural_housing_violation_negated_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "48",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art48_rural_housing_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art48_rural_housing_violation_undetermined_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "48",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art48_social_security_duty_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art48_social_security_duty_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "48",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art48_social_security_duty_negated_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art48_social_security_duty_negated_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "48",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art48_social_security_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art48_social_security_duty_undetermined_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "48",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art48_social_security_violation_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art48_social_security_violation_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "48",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art48_social_security_violation_negated_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art48_social_security_violation_negated_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "48",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art48_social_security_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art48_social_security_violation_undetermined_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "49",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art49_funds_publication_duty_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art49_funds_publication_duty_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "49",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art49_funds_publication_duty_negated_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art49_funds_publication_duty_negated_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "49",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art49_funds_publication_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art49_funds_publication_duty_undetermined_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "49",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art49_funds_publication_violation_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art49_funds_publication_violation_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "49",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art49_funds_publication_violation_negated_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art49_funds_publication_violation_negated_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "49",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art49_funds_publication_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art49_funds_publication_violation_undetermined_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "49",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art49_embezzlement_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art49_embezzlement_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "49",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art49_embezzlement_negated_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art49_embezzlement_negated_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "49",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art49_embezzlement_undetermined_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art49_embezzlement_undetermined_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "49",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art49_embezzlement_boundaries"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art49_embezzlement_boundaries"
   },
   {
     "law_id": "cn_07_006",
     "article": "49",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art49_embezzlement_unknown_boundaries"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art49_embezzlement_unknown_boundaries"
   },
   {
     "law_id": "cn_07_006",
     "article": "50",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art50_support_development_duty_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art50_support_development_duty_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "50",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art50_support_development_duty_negated_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art50_support_development_duty_negated_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "50",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art50_support_development_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art50_support_development_duty_undetermined_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "50",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art50_support_development_violation_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art50_support_development_violation_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "50",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art50_support_development_violation_negated_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art50_support_development_violation_negated_iff"
   },
   {
     "law_id": "cn_07_006",
     "article": "50",
-    "module": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation",
-    "theorem": "CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation.art50_support_development_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation",
+    "theorem": "CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation.art50_support_development_violation_undetermined_iff"
   }
 ]

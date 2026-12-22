@@ -15,7 +15,7 @@ import CnLaw.Kernel.Organization
 第 50 条地方各级人民政府应当支持被征地的农村集体经济组织和农民从事开发经营，兴办企业。
 -/
 
-namespace CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation
+namespace CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation
 open CnLaw CnLaw.Organization
 
 
@@ -986,4 +986,4 @@ theorem art50_support_development_violation_undetermined_iff (a b : FactStatus) 
         (a ≠ .negated ∧ b = .undetermined) := by
   cases a <;> cases b <;> decide
 
-end CnLaw.Semantics.Administrative.Land.ExpropriationProcedureAndCompensation
+end CnLaw.Semantics.Ecology.LandManagement.ExpropriationProcedureAndCompensation
