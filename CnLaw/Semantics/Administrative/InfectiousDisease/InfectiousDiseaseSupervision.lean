@@ -16,7 +16,7 @@ import CnLaw.Kernel.Organization
 第 99 条卫生健康、疾病预防控制等部门发现涉嫌传染病防治相关犯罪的，应当按照有关规定及时将案件移送公安机关。对依法不需要追究刑事责任或者免予刑事处罚，但依法应当追究行政责任的，公安机关、人民检察院、人民法院应当及时将案件移送卫生健康、疾病预防控制等部门。公安机关、人民检察院、人民法院商请卫生健康、疾病预防控制等部门提供检验检测结论、认定意见以及对涉案物品进行无害化处置等协助的，有关部门应当及时予以协助。
 -/
 
-namespace CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision
+namespace CnLaw.Semantics.Administrative.InfectiousDisease.InfectiousDiseaseSupervision
 open CnLaw CnLaw.Organization
 
 
@@ -898,4 +898,4 @@ theorem art99_assistance_violation_undetermined_iff (a b : FactStatus) :
         (a ≠ .negated ∧ b = .undetermined) := by
   cases a <;> cases b <;> decide
 
-end CnLaw.Semantics.Administrative.PublicHealth.InfectiousDiseaseSupervision
+end CnLaw.Semantics.Administrative.InfectiousDisease.InfectiousDiseaseSupervision
