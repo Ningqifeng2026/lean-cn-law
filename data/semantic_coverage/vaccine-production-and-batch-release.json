@@ -1,0 +1,530 @@
+[
+  {
+    "law_id": "cn_04_069",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art24_approved_process_duty_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art24_approved_process_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art24_approved_process_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art24_approved_process_violation_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art24_approved_process_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art24_approved_process_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art24_holder_review_duty_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art24_holder_review_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art24_holder_review_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art24_holder_review_violation_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art24_holder_review_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "24",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art24_holder_review_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art25_quality_system_duty_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art25_quality_system_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art25_quality_system_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art25_quality_system_violation_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art25_quality_system_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "25",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art25_quality_system_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art26_without_batch_release_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art26_without_batch_release_negated_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art26_without_batch_release_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art26_without_batch_release_boundaries"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art26_without_batch_release_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art26_denied_vaccine_sale_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art26_denied_vaccine_sale_negated_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art26_denied_vaccine_sale_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art26_denied_vaccine_sale_boundaries"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art26_denied_vaccine_sale_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art26_destruction_duty_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art26_destruction_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art26_destruction_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art26_destruction_violation_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art26_destruction_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art26_destruction_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art26_publish_results_duty_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art26_publish_results_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art26_publish_results_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art26_publish_results_violation_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art26_publish_results_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "26",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art26_publish_results_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "27",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art27_application_materials_duty_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "27",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art27_application_materials_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "27",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art27_application_materials_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "27",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art27_application_materials_violation_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "27",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art27_application_materials_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "27",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art27_application_materials_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "29",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art29_batch_review_duty_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "29",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art29_batch_review_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "29",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art29_batch_review_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "29",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art29_batch_review_violation_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "29",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art29_batch_review_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "29",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art29_batch_review_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "29",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art29_verification_duty_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "29",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art29_verification_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "29",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art29_verification_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "29",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art29_verification_violation_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "29",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art29_verification_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "29",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art29_verification_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art30_major_risk_report_duty_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art30_major_risk_report_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art30_major_risk_report_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art30_major_risk_report_violation_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art30_major_risk_report_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art30_major_risk_report_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art30_inspection_suspension_duty_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art30_inspection_suspension_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art30_inspection_suspension_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art30_inspection_suspension_violation_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art30_inspection_suspension_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art30_inspection_suspension_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art30_rectification_duty_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art30_rectification_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art30_rectification_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art30_rectification_violation_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art30_rectification_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art30_rectification_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "31",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art31_deviation_record_duty_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "31",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art31_deviation_record_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "31",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art31_deviation_record_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "31",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art31_deviation_record_violation_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "31",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art31_deviation_record_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "31",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art31_deviation_record_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "31",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art31_quality_impact_duty_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "31",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art31_quality_impact_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "31",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art31_quality_impact_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "31",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art31_quality_impact_violation_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "31",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art31_quality_impact_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_04_069",
+    "article": "31",
+    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease",
+    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionAndBatchRelease.art31_quality_impact_violation_undetermined_iff"
+  }
+]
