@@ -2,457 +2,457 @@
   {
     "law_id": "cn_05_016",
     "article": "7",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art07_confusion_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art07_confusion_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "7",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art07_confusion_negated_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art07_confusion_negated_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "7",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art07_confusion_undetermined_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art07_confusion_undetermined_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "7",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art07_confusion_boundaries"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art07_confusion_boundaries"
   },
   {
     "law_id": "cn_05_016",
     "article": "7",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art07_confusion_unknown_boundaries"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art07_confusion_unknown_boundaries"
   },
   {
     "law_id": "cn_05_016",
     "article": "7",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art07_aiding_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art07_aiding_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "7",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art07_aiding_negated_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art07_aiding_negated_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "7",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art07_aiding_undetermined_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art07_aiding_undetermined_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "7",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art07_aiding_boundaries"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art07_aiding_boundaries"
   },
   {
     "law_id": "cn_05_016",
     "article": "7",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art07_aiding_unknown_boundaries"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art07_aiding_unknown_boundaries"
   },
   {
     "law_id": "cn_05_016",
     "article": "8",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art08_bribery_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art08_bribery_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "8",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art08_bribery_negated_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art08_bribery_negated_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "8",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art08_bribery_undetermined_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art08_bribery_undetermined_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "8",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art08_bribery_boundaries"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art08_bribery_boundaries"
   },
   {
     "law_id": "cn_05_016",
     "article": "8",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art08_bribery_unknown_boundaries"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art08_bribery_unknown_boundaries"
   },
   {
     "law_id": "cn_05_016",
     "article": "8",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art08_discount_duty_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art08_discount_duty_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "8",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art08_discount_duty_negated_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art08_discount_duty_negated_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "8",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art08_discount_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art08_discount_duty_undetermined_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "8",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art08_discount_violation_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art08_discount_violation_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "8",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art08_discount_violation_negated_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art08_discount_violation_negated_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "8",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art08_discount_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art08_discount_violation_undetermined_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "9",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art09_false_publicity_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art09_false_publicity_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "9",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art09_false_publicity_negated_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art09_false_publicity_negated_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "9",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art09_false_publicity_undetermined_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art09_false_publicity_undetermined_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "9",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art09_false_publicity_boundaries"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art09_false_publicity_boundaries"
   },
   {
     "law_id": "cn_05_016",
     "article": "9",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art09_false_publicity_unknown_boundaries"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art09_false_publicity_unknown_boundaries"
   },
   {
     "law_id": "cn_05_016",
     "article": "9",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art09_aiding_publicity_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art09_aiding_publicity_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "9",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art09_aiding_publicity_negated_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art09_aiding_publicity_negated_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "9",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art09_aiding_publicity_undetermined_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art09_aiding_publicity_undetermined_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "9",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art09_aiding_publicity_boundaries"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art09_aiding_publicity_boundaries"
   },
   {
     "law_id": "cn_05_016",
     "article": "9",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art09_aiding_publicity_unknown_boundaries"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art09_aiding_publicity_unknown_boundaries"
   },
   {
     "law_id": "cn_05_016",
     "article": "10",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art10_trade_secret_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art10_trade_secret_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "10",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art10_trade_secret_negated_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art10_trade_secret_negated_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "10",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art10_trade_secret_undetermined_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art10_trade_secret_undetermined_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "10",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art10_trade_secret_boundaries"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art10_trade_secret_boundaries"
   },
   {
     "law_id": "cn_05_016",
     "article": "10",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art10_trade_secret_unknown_boundaries"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art10_trade_secret_unknown_boundaries"
   },
   {
     "law_id": "cn_05_016",
     "article": "11",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art11_prize_violation_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art11_prize_violation_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "11",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art11_prize_violation_negated_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art11_prize_violation_negated_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "11",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art11_prize_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art11_prize_violation_undetermined_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "11",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art11_prize_violation_boundaries"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art11_prize_violation_boundaries"
   },
   {
     "law_id": "cn_05_016",
     "article": "11",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art11_prize_violation_unknown_boundaries"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art11_prize_violation_unknown_boundaries"
   },
   {
     "law_id": "cn_05_016",
     "article": "11",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art11_prize_cap_spec_none"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art11_prize_cap_spec_none"
   },
   {
     "law_id": "cn_05_016",
     "article": "11",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art11_prize_cap_spec_some"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art11_prize_cap_spec_some"
   },
   {
     "law_id": "cn_05_016",
     "article": "11",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art11_prize_cap_spec_some_true"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art11_prize_cap_spec_some_true"
   },
   {
     "law_id": "cn_05_016",
     "article": "11",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art11_prize_cap_spec_some_false"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art11_prize_cap_spec_some_false"
   },
   {
     "law_id": "cn_05_016",
     "article": "11",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art11_prize_cap_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art11_prize_cap_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "11",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art11_prize_cap_negated_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art11_prize_cap_negated_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "11",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art11_prize_cap_undetermined_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art11_prize_cap_undetermined_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "11",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art11_prize_cap_boundaries"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art11_prize_cap_boundaries"
   },
   {
     "law_id": "cn_05_016",
     "article": "11",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art11_prize_cap_unknown_boundaries"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art11_prize_cap_unknown_boundaries"
   },
   {
     "law_id": "cn_05_016",
     "article": "12",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art12_defamation_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art12_defamation_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "12",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art12_defamation_negated_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art12_defamation_negated_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "12",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art12_defamation_undetermined_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art12_defamation_undetermined_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "12",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art12_defamation_boundaries"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art12_defamation_boundaries"
   },
   {
     "law_id": "cn_05_016",
     "article": "12",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art12_defamation_unknown_boundaries"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art12_defamation_unknown_boundaries"
   },
   {
     "law_id": "cn_05_016",
     "article": "13",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art13_obstruction_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art13_obstruction_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "13",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art13_obstruction_negated_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art13_obstruction_negated_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "13",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art13_obstruction_undetermined_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art13_obstruction_undetermined_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "13",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art13_obstruction_boundaries"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art13_obstruction_boundaries"
   },
   {
     "law_id": "cn_05_016",
     "article": "13",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art13_obstruction_unknown_boundaries"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art13_obstruction_unknown_boundaries"
   },
   {
     "law_id": "cn_05_016",
     "article": "13",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art13_data_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art13_data_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "13",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art13_data_negated_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art13_data_negated_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "13",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art13_data_undetermined_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art13_data_undetermined_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "13",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art13_data_boundaries"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art13_data_boundaries"
   },
   {
     "law_id": "cn_05_016",
     "article": "13",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art13_data_unknown_boundaries"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art13_data_unknown_boundaries"
   },
   {
     "law_id": "cn_05_016",
     "article": "14",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art14_platform_below_cost_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art14_platform_below_cost_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "14",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art14_platform_below_cost_negated_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art14_platform_below_cost_negated_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "14",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art14_platform_below_cost_undetermined_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art14_platform_below_cost_undetermined_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "14",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art14_platform_below_cost_boundaries"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art14_platform_below_cost_boundaries"
   },
   {
     "law_id": "cn_05_016",
     "article": "14",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art14_platform_below_cost_unknown_boundaries"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art14_platform_below_cost_unknown_boundaries"
   },
   {
     "law_id": "cn_05_016",
     "article": "16",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art16_approval_duty_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art16_approval_duty_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "16",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art16_approval_duty_negated_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art16_approval_duty_negated_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "16",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art16_approval_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art16_approval_duty_undetermined_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "16",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art16_approval_violation_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art16_approval_violation_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "16",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art16_approval_violation_negated_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art16_approval_violation_negated_iff"
   },
   {
     "law_id": "cn_05_016",
     "article": "16",
-    "module": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct",
-    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct.art16_approval_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct",
+    "theorem": "CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct.art16_approval_violation_undetermined_iff"
   }
 ]

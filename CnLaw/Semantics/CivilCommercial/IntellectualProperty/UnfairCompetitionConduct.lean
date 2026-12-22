@@ -17,7 +17,7 @@ import CnLaw.Kernel.Organization
 第 16 条监督检查部门采取调查措施应当向主要负责人书面报告并经批准。
 -/
 
-namespace CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct
+namespace CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct
 open CnLaw CnLaw.Organization
 
 /-- 第7条第1款：经营者不得实施混淆行为，引人误认为是他人商品或者与他人存在特定联系。 -/
@@ -721,4 +721,4 @@ theorem art16_approval_violation_undetermined_iff (a b c : FactStatus) :
         (a ≠ .negated ∧ ((b = .undetermined ∧ c ≠ .negated) ∨ (b ≠ .negated ∧ c = .undetermined))) := by
   cases a <;> cases b <;> cases c <;> decide
 
-end CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct
+end CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct

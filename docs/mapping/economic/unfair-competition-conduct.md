@@ -2,7 +2,7 @@
 
 [《中华人民共和国反不正当竞争法》](https://flk.npc.gov.cn/)（cn_05_016）于 2025-06-27 修订，2025-10-15 起施行。本专题审查第7条混淆行为与帮助他人实施混淆行为，第8条商业贿赂与折扣、佣金如实入账义务，第9条虚假或者引人误解的商业宣传与帮助他人虚假宣传，第10条侵犯商业秘密，第11条违法有奖销售与抽奖式有奖销售最高奖金额超过五万元，第12条商业诋毁，第13条网络不正当竞争中的妨碍破坏行为与不正当获取使用他人数据，第14条平台经营者强制或者变相强制平台内经营者低于成本销售，以及第16条监督检查部门采取调查措施应当向主要负责人书面报告并经批准。
 
-模块 `CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct`，命名空间 `CnLaw.Semantics.Economic.MarketRegulation.UnfairCompetitionConduct`。
+模块 `CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct`，命名空间 `CnLaw.Semantics.CivilCommercial.IntellectualProperty.UnfairCompetitionConduct`。
 
 某经营者擅自使用他人有一定影响的商品包装并足以引人误认；某经营者帮助他人实施混淆行为；某经营者贿赂交易相对方工作人员以谋取交易机会；某经营者支付折扣但未如实入账；某经营者对其商品销售状况作虚假宣传并通过组织虚假交易帮助他人进行虚假宣传；某经营者以电子侵入手段获取权利人商业秘密后披露使用；某经营者抽奖式有奖销售最高奖金额为六万元；某平台经营者强制平台内商家低于成本销售并扰乱市场竞争秩序；某监督检查部门采取调查措施前仅口头请示而未书面报告主要负责人并未获批准。各项禁止与义务的构成要件需要逐条核对。
 
