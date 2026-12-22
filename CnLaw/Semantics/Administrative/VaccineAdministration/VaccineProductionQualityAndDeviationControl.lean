@@ -11,7 +11,7 @@ import CnLaw.Kernel.Organization
 第 31 条对生产工艺偏差、质量差异、生产过程中的故障和事故以及采取的措施，疫苗上市许可持有人应当如实记录，并在相应批产品申请批签发的文件中载明；可能影响疫苗质量的，疫苗上市许可持有人应当立即采取措施，并向省、自治区、直辖市人民政府药品监督管理部门报告。
 -/
 
-namespace CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl
+namespace CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl
 open CnLaw CnLaw.Organization
 
 
@@ -275,4 +275,4 @@ theorem art31_quality_impact_violation_undetermined_iff (a b : FactStatus) :
         (a ≠ .negated ∧ b = .undetermined) := by
   cases a <;> cases b <;> decide
 
-end CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl
+end CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl

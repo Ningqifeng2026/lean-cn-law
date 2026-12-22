@@ -2,7 +2,7 @@
 
 本专题覆盖《中华人民共和国疫苗管理法》（2019 年 6 月 29 日通过，2019 年 12 月 1 日起施行；全国库 `cn_04_069`）第 24 条、第 25 条和第 31 条。该部分规定疫苗应当按照经核准的生产工艺和质量控制标准进行生产和检验，生产全过程应当符合药品生产质量管理规范；疫苗上市许可持有人应当按照规定对疫苗生产全过程和疫苗质量进行审核、检验；应当建立完整的生产质量管理体系，持续加强偏差管理，采用信息化手段如实记录生产、检验过程中形成的所有数据，确保生产全过程持续符合法定要求；对生产工艺偏差、质量差异、生产过程中的故障和事故以及采取的措施，应当如实记录并在相应批产品申请批签发的文件中载明，可能影响疫苗质量的，应当立即采取措施并向省、自治区、直辖市人民政府药品监督管理部门报告。
 
-模块 `CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl`，命名空间 `CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl`。
+模块 `CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl`，命名空间 `CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl`。
 
 疫苗未按照经核准的生产工艺和质量控制标准生产、检验或者生产全过程不符合药品生产质量管理规范；疫苗上市许可持有人未按规定对生产全过程和疫苗质量进行审核、检验；未建立完整的生产质量管理体系、未持续加强偏差管理或者未采用信息化手段如实记录生产、检验数据；对生产工艺偏差、质量差异、故障和事故以及采取的措施未如实记录或者在批签发申请文件中未载明；可能影响疫苗质量时未立即采取措施或者未向省级药品监督管理部门报告。
 

@@ -2,181 +2,181 @@
   {
     "law_id": "cn_04_069",
     "article": "24",
-    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl",
-    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl.art24_approved_process_duty_iff"
+    "module": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl",
+    "theorem": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl.art24_approved_process_duty_iff"
   },
   {
     "law_id": "cn_04_069",
     "article": "24",
-    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl",
-    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl.art24_approved_process_duty_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl",
+    "theorem": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl.art24_approved_process_duty_negated_iff"
   },
   {
     "law_id": "cn_04_069",
     "article": "24",
-    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl",
-    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl.art24_approved_process_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl",
+    "theorem": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl.art24_approved_process_duty_undetermined_iff"
   },
   {
     "law_id": "cn_04_069",
     "article": "24",
-    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl",
-    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl.art24_approved_process_violation_iff"
+    "module": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl",
+    "theorem": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl.art24_approved_process_violation_iff"
   },
   {
     "law_id": "cn_04_069",
     "article": "24",
-    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl",
-    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl.art24_approved_process_violation_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl",
+    "theorem": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl.art24_approved_process_violation_negated_iff"
   },
   {
     "law_id": "cn_04_069",
     "article": "24",
-    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl",
-    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl.art24_approved_process_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl",
+    "theorem": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl.art24_approved_process_violation_undetermined_iff"
   },
   {
     "law_id": "cn_04_069",
     "article": "24",
-    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl",
-    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl.art24_holder_review_duty_iff"
+    "module": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl",
+    "theorem": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl.art24_holder_review_duty_iff"
   },
   {
     "law_id": "cn_04_069",
     "article": "24",
-    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl",
-    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl.art24_holder_review_duty_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl",
+    "theorem": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl.art24_holder_review_duty_negated_iff"
   },
   {
     "law_id": "cn_04_069",
     "article": "24",
-    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl",
-    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl.art24_holder_review_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl",
+    "theorem": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl.art24_holder_review_duty_undetermined_iff"
   },
   {
     "law_id": "cn_04_069",
     "article": "24",
-    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl",
-    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl.art24_holder_review_violation_iff"
+    "module": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl",
+    "theorem": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl.art24_holder_review_violation_iff"
   },
   {
     "law_id": "cn_04_069",
     "article": "24",
-    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl",
-    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl.art24_holder_review_violation_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl",
+    "theorem": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl.art24_holder_review_violation_negated_iff"
   },
   {
     "law_id": "cn_04_069",
     "article": "24",
-    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl",
-    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl.art24_holder_review_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl",
+    "theorem": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl.art24_holder_review_violation_undetermined_iff"
   },
   {
     "law_id": "cn_04_069",
     "article": "25",
-    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl",
-    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl.art25_quality_system_duty_iff"
+    "module": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl",
+    "theorem": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl.art25_quality_system_duty_iff"
   },
   {
     "law_id": "cn_04_069",
     "article": "25",
-    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl",
-    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl.art25_quality_system_duty_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl",
+    "theorem": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl.art25_quality_system_duty_negated_iff"
   },
   {
     "law_id": "cn_04_069",
     "article": "25",
-    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl",
-    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl.art25_quality_system_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl",
+    "theorem": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl.art25_quality_system_duty_undetermined_iff"
   },
   {
     "law_id": "cn_04_069",
     "article": "25",
-    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl",
-    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl.art25_quality_system_violation_iff"
+    "module": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl",
+    "theorem": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl.art25_quality_system_violation_iff"
   },
   {
     "law_id": "cn_04_069",
     "article": "25",
-    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl",
-    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl.art25_quality_system_violation_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl",
+    "theorem": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl.art25_quality_system_violation_negated_iff"
   },
   {
     "law_id": "cn_04_069",
     "article": "25",
-    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl",
-    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl.art25_quality_system_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl",
+    "theorem": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl.art25_quality_system_violation_undetermined_iff"
   },
   {
     "law_id": "cn_04_069",
     "article": "31",
-    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl",
-    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl.art31_deviation_record_duty_iff"
+    "module": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl",
+    "theorem": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl.art31_deviation_record_duty_iff"
   },
   {
     "law_id": "cn_04_069",
     "article": "31",
-    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl",
-    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl.art31_deviation_record_duty_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl",
+    "theorem": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl.art31_deviation_record_duty_negated_iff"
   },
   {
     "law_id": "cn_04_069",
     "article": "31",
-    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl",
-    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl.art31_deviation_record_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl",
+    "theorem": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl.art31_deviation_record_duty_undetermined_iff"
   },
   {
     "law_id": "cn_04_069",
     "article": "31",
-    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl",
-    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl.art31_deviation_record_violation_iff"
+    "module": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl",
+    "theorem": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl.art31_deviation_record_violation_iff"
   },
   {
     "law_id": "cn_04_069",
     "article": "31",
-    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl",
-    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl.art31_deviation_record_violation_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl",
+    "theorem": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl.art31_deviation_record_violation_negated_iff"
   },
   {
     "law_id": "cn_04_069",
     "article": "31",
-    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl",
-    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl.art31_deviation_record_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl",
+    "theorem": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl.art31_deviation_record_violation_undetermined_iff"
   },
   {
     "law_id": "cn_04_069",
     "article": "31",
-    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl",
-    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl.art31_quality_impact_duty_iff"
+    "module": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl",
+    "theorem": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl.art31_quality_impact_duty_iff"
   },
   {
     "law_id": "cn_04_069",
     "article": "31",
-    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl",
-    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl.art31_quality_impact_duty_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl",
+    "theorem": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl.art31_quality_impact_duty_negated_iff"
   },
   {
     "law_id": "cn_04_069",
     "article": "31",
-    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl",
-    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl.art31_quality_impact_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl",
+    "theorem": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl.art31_quality_impact_duty_undetermined_iff"
   },
   {
     "law_id": "cn_04_069",
     "article": "31",
-    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl",
-    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl.art31_quality_impact_violation_iff"
+    "module": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl",
+    "theorem": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl.art31_quality_impact_violation_iff"
   },
   {
     "law_id": "cn_04_069",
     "article": "31",
-    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl",
-    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl.art31_quality_impact_violation_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl",
+    "theorem": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl.art31_quality_impact_violation_negated_iff"
   },
   {
     "law_id": "cn_04_069",
     "article": "31",
-    "module": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl",
-    "theorem": "CnLaw.Semantics.Administrative.PublicHealth.VaccineProductionQualityAndDeviationControl.art31_quality_impact_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl",
+    "theorem": "CnLaw.Semantics.Administrative.VaccineAdministration.VaccineProductionQualityAndDeviationControl.art31_quality_impact_violation_undetermined_iff"
   }
 ]
