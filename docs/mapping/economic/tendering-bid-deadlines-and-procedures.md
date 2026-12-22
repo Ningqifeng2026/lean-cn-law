@@ -2,7 +2,7 @@
 
 [《中华人民共和国招标投标法》](https://www.gov.cn/banshi/2005-08/31/content_68753.htm)（cn_03_015）于 1999-08-30 通过，2017-12-27 修正，2017-12-28 起施行。本专题审查招标文件澄清或者修改的十五日期限与书面通知要件、依法必须进行招标项目的最短投标期限、逾期投标文件的拒收与投标人少于三个时的重新招标、投标截止前补充修改撤回的要件、禁止投标人相互串通、与招标人串通和行贿谋取中标、禁止低于成本报价和弄虚作假、开标时间与地点要件、中标通知书发出后三十日内订立书面合同、十五日内提交招标投标情况书面报告，以及禁止转让中标项目和违法分包。
 
-模块 `CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures`，命名空间 `CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures`。
+模块 `CnLaw.Semantics.Economic.MarketDuties.BidDeadlinesAndProcedures`，命名空间 `CnLaw.Semantics.Economic.MarketDuties.BidDeadlinesAndProcedures`。
 
 某招标人在投标截止前十日才发出招标文件澄清；某依法必须招标项目的投标期仅十五日；某招标人接受了截止后送达的投标文件；某项目投标人仅两家而招标人未重新招标；某投标人与招标人串通并以行贿手段谋取中标；某中标人将项目肢解后分包给不具备资格的单位并再次分包；某中标通知书发出三十五日后仍未订立书面合同；某招标人确定中标人二十日后仍未提交书面报告。各条期限、程序与禁止要件需分别核验。
 

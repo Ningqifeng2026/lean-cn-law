@@ -18,7 +18,7 @@ import CnLaw.Kernel.Organization
 第 48 条不得转让中标项目、不得将中标项目肢解后分别转让，分包非主体、非关键性工作须符合法定条件且不得再次分包。
 -/
 
-namespace CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures
+namespace CnLaw.Semantics.Economic.MarketDuties.BidDeadlinesAndProcedures
 open CnLaw CnLaw.Organization
 
 /-- 第23条：对已发出的招标文件进行必要的澄清或者修改的，应当在投标截止时间至少十五日前，以书面形式通知所有招标文件收受人。 -/
@@ -918,4 +918,4 @@ theorem art48_subcontract_unknown_boundaries :
       art48UnlawfulSubcontract.expected .negated .negated .negated .established = .negated := by
   decide
 
-end CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures
+end CnLaw.Semantics.Economic.MarketDuties.BidDeadlinesAndProcedures
