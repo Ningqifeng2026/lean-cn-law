@@ -2,15 +2,13 @@ import CnLaw.Kernel.LegalModel.Attributes
 import CnLaw.Kernel.Organization
 
 /-!
-# 《中华人民共和国海上交通安全法》：碍航情形报告、船舶报告区报告、特殊拖带航行计划报告、国际航行许可与国内航行报告期限、水上水下活动提前报告、载运危险货物许可期限、海上遇险报告与海上交通事故报告
+# 《中华人民共和国海上交通安全法》：碍航情形报告、船舶报告区报告、特殊拖带航行计划报告、水上水下活动提前报告、载运危险货物许可期限、海上遇险报告与海上交通事故报告
 
 2021 年 4 月 29 日修订，2021 年 9 月 1 日施行。全国库行政法 `cn_04_005`。
 
 第 27 条发现助航标志位移损坏灭失、碍航物或者其他妨碍海上交通安全异常情况应当立即向海事管理机构报告；
 第 44 条第 2 款船舶进出船舶报告区应当向海事管理机构报告船位和动态信息；
 第 45 条船舶载运或者拖带超长、超高、超宽、半潜的船舶、海上设施或者其他物体航行应当开航前向海事管理机构报告航行计划；
-第 46 条第 1 款海事管理机构应当自受理国际航行船舶进出口岸申请之日起五个工作日内作出许可或者不予许可的决定；
-第 46 条第 3 款国内航行船舶进出港口、港外装卸站应当向海事管理机构报告航次计划、适航状态、船员配备和客货载运等情况；
 第 49 条可能影响海上交通安全的水上水下活动应当提前十个工作日将活动涉及的海域范围报告海事管理机构；
 第 64 条海事管理机构应当自收到载运危险货物进出港口申请之时起二十四小时内作出许可或者不予许可的决定；
 第 72 条船舶、海上设施、航空器及人员在海上遇险的应当立即报告海上搜救中心，不得瞒报、谎报海上险情；
@@ -185,160 +183,6 @@ theorem art45_voyage_plan_violation_negated_iff (a b : FactStatus) :
 
 theorem art45_voyage_plan_violation_undetermined_iff (a b : FactStatus) :
     (art45VoyagePlanReportDuty.expected a b).violated = .undetermined ↔
-      (a = .undetermined ∧ b ≠ .established) ∨ (a ≠ .negated ∧ b = .undetermined) := by
-  cases a <;> cases b <;> decide
-
-/-- 第46条第1款：国际航行船舶进出口岸，应当依法向海事管理机构申请许可；海事管理机构应当自受理申请之日起五个工作日内作出许可或者不予许可的决定。 -/
-@[legal_model] def art46InternationalPortPermitDeadline :
-    LegalModel (FactStatus → Option Nat → FactStatus) :=
-  ⟨{ source := .inEdition ⟨"cn_04_005", "2021-09-01"⟩ 46 "1"
-        "国际航行船舶进出口岸，应当依法向海事管理机构申请许可并接受海事管理机构及其他口岸查验机构的监督检查。海事管理机构应当自受理申请之日起五个工作日内作出许可或者不予许可的决定。"
-     methods := [.literal]
-     conclusion := "海事管理机构受理国际航行船舶进出口岸许可申请（`applicationAccepted`）后，自受理申请之日起的工作日数（`workdaysToDecision`）超过五个工作日仍未作出决定（即超过五个工作日）的，违反第46条第1款五个工作日内作出许可或者不予许可决定的期限义务成立；五个工作日以内作出决定的不成立；工作日数未核定（none）且已受理申请的，未定；未受理申请的，不成立。"
-     scopeNote := "只核第46条第1款海事管理机构自受理国际航行船舶进出口岸许可申请之日起五个工作日内作出许可或者不予许可决定的期限义务。国际航行船舶依法申请许可并接受监督检查、外国籍船舶临时进入非对外开放水域依照国务院规定取得许可，以及第46条第3款国内航行船舶进出港口报告另设模型或者不在本模型展开。`workdaysToDecision` 为自受理申请之日起至作出决定之日止的工作日数；未核定的填 none。"
-     externalFacts := [
-       "海事管理机构是否受理国际航行船舶进出口岸许可申请（`applicationAccepted`）",
-       "自受理申请之日起至作出决定之日止的工作日数（`workdaysToDecision`；未核定的填 none）"
-     ] },
-   fun applicationAccepted workdaysToDecision =>
-     applicationAccepted.and (match workdaysToDecision with
-       | none => .undetermined
-       | some n => FactStatus.ofBool (5 < n))⟩
-
--- `applicationAccepted`：海事管理机构受理国际航行船舶进出口岸许可申请
--- `workdaysToDecision`：自受理申请之日起至作出决定之日止的工作日数
-
-theorem art46_international_permit_spec_none (a : FactStatus) :
-    art46InternationalPortPermitDeadline.expected a none = a.and .undetermined := by
-  cases a <;> rfl
-
-theorem art46_international_permit_spec_some (a : FactStatus) (n : Nat) :
-    art46InternationalPortPermitDeadline.expected a (some n) = a.and (FactStatus.ofBool (5 < n)) := by
-  cases a <;> rfl
-
-theorem art46_international_permit_spec_some_true (a : FactStatus) (n : Nat) (h : 5 < n) :
-    art46InternationalPortPermitDeadline.expected a (some n) = a := by
-  rw [art46_international_permit_spec_some]
-  have hb : FactStatus.ofBool (5 < n) = .established := by simp [FactStatus.ofBool, h]
-  rw [hb]
-  cases a <;> rfl
-
-theorem art46_international_permit_spec_some_false (a : FactStatus) (n : Nat) (h : ¬ 5 < n) :
-    art46InternationalPortPermitDeadline.expected a (some n) = .negated := by
-  rw [art46_international_permit_spec_some]
-  have hb : FactStatus.ofBool (5 < n) = .negated := by simp [FactStatus.ofBool, h]
-  rw [hb]
-  cases a <;> rfl
-
-theorem art46_international_permit_iff (a : FactStatus) (d : Option Nat) :
-    art46InternationalPortPermitDeadline.expected a d = .established ↔
-      match d with
-      | none => False
-      | some n => 5 < n ∧ a = .established := by
-  cases d with
-  | none => cases a <;> decide
-  | some n =>
-      by_cases h : 5 < n
-      · rw [art46_international_permit_spec_some_true _ _ h]
-        simp [h]
-      · rw [art46_international_permit_spec_some_false _ _ h]
-        simp [h]
-
-theorem art46_international_permit_negated_iff (a : FactStatus) (d : Option Nat) :
-    art46InternationalPortPermitDeadline.expected a d = .negated ↔
-      match d with
-      | none => a = .negated
-      | some n => ¬ 5 < n ∨ a = .negated := by
-  cases d with
-  | none => cases a <;> decide
-  | some n =>
-      by_cases h : 5 < n
-      · rw [art46_international_permit_spec_some_true _ _ h]
-        simp [h]
-      · rw [art46_international_permit_spec_some_false _ _ h]
-        simp [h]
-
-theorem art46_international_permit_undetermined_iff (a : FactStatus) (d : Option Nat) :
-    art46InternationalPortPermitDeadline.expected a d = .undetermined ↔
-      match d with
-      | none => a ≠ .negated
-      | some n => 5 < n ∧ a = .undetermined := by
-  cases d with
-  | none => cases a <;> decide
-  | some n =>
-      by_cases h : 5 < n
-      · rw [art46_international_permit_spec_some_true _ _ h]
-        simp [h]
-      · rw [art46_international_permit_spec_some_false _ _ h]
-        simp [h]
-
-theorem art46_international_permit_boundaries :
-    art46InternationalPortPermitDeadline.expected .established (some 6) = .established ∧
-      art46InternationalPortPermitDeadline.expected .undetermined (some 6) = .undetermined ∧
-      art46InternationalPortPermitDeadline.expected .negated (some 6) = .negated ∧
-      art46InternationalPortPermitDeadline.expected .established (some 5) = .negated := by
-  decide
-
-theorem art46_international_permit_unknown_boundaries :
-    art46InternationalPortPermitDeadline.expected .established none = .undetermined ∧
-      art46InternationalPortPermitDeadline.expected .undetermined none = .undetermined ∧
-      art46InternationalPortPermitDeadline.expected .negated none = .negated ∧
-      art46InternationalPortPermitDeadline.expected .established (some 5) = .negated := by
-  decide
-
-/-- 第46条第3款：国内航行船舶进出港口、港外装卸站，应当向海事管理机构报告船舶的航次计划、适航状态、船员配备和客货载运等情况。 -/
-@[legal_model] structure Art46DomesticReportOutcome where
-  /-- 国内航行船舶进出港口、港外装卸站时，向海事管理机构报告相关情况的义务成立 -/
-  dutyApplies : FactStatus
-  /-- 未向海事管理机构报告航次计划、适航状态、船员配备和客货载运等情况 -/
-  violated : FactStatus
-
-@[legal_model] def art46DomesticVoyageReportDuty :
-    LegalModel (FactStatus → FactStatus → Art46DomesticReportOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_04_005", "2021-09-01"⟩ 46 "3"
-        "国内航行船舶进出港口、港外装卸站，应当向海事管理机构报告船舶的航次计划、适航状态、船员配备和客货载运等情况。"
-     methods := [.literal]
-     conclusion := "国内航行船舶进出港口、港外装卸站（`domesticVoyageEnteredOrExitedPort`）时，向海事管理机构报告船舶航次计划、适航状态、船员配备和客货载运等情况（`reportedRequiredParticulars`）的义务（`dutyApplies`）成立；义务成立而未报告的，违反（`violated`）成立；义务成立而报告情况未定的，未定；未进出港口、港外装卸站的，本模型不设该义务。"
-     scopeNote := "只核第46条第3款国内航行船舶进出港口、港外装卸站应当向海事管理机构报告船舶航次计划、适航状态、船员配备和客货载运等情况的义务。第46条第1款国际航行船舶进出口岸许可及海事管理机构五个工作日内决定期限、第46条第2款外国籍船舶临时进入非对外开放水域取得许可另设模型或者不在本模型展开。报告方式与报告平台依照有关规定，不在本模型展开；是否进出港口或者港外装卸站、是否报告作为外部事实提供。"
-     externalFacts := [
-       "国内航行船舶是否进出港口、港外装卸站（`domesticVoyageEnteredOrExitedPort`）",
-       "是否向海事管理机构报告航次计划、适航状态、船员配备和客货载运等情况（`reportedRequiredParticulars`）"
-     ] },
-   fun domesticVoyageEnteredOrExitedPort reportedRequiredParticulars =>
-     let duty := domesticVoyageEnteredOrExitedPort
-     { dutyApplies := duty
-       violated := duty.and reportedRequiredParticulars.not }⟩
-
--- `domesticVoyageEnteredOrExitedPort`：国内航行船舶进出港口、港外装卸站
--- `reportedRequiredParticulars`：向海事管理机构报告航次计划、适航状态、船员配备和客货载运等情况
-
-theorem art46_domestic_report_duty_iff (a b : FactStatus) :
-    (art46DomesticVoyageReportDuty.expected a b).dutyApplies = .established ↔
-      a = .established := by
-  cases a <;> cases b <;> decide
-
-theorem art46_domestic_report_duty_negated_iff (a b : FactStatus) :
-    (art46DomesticVoyageReportDuty.expected a b).dutyApplies = .negated ↔
-      a = .negated := by
-  cases a <;> cases b <;> decide
-
-theorem art46_domestic_report_duty_undetermined_iff (a b : FactStatus) :
-    (art46DomesticVoyageReportDuty.expected a b).dutyApplies = .undetermined ↔
-      a = .undetermined := by
-  cases a <;> cases b <;> decide
-
-theorem art46_domestic_report_violation_iff (a b : FactStatus) :
-    (art46DomesticVoyageReportDuty.expected a b).violated = .established ↔
-      a = .established ∧ b = .negated := by
-  cases a <;> cases b <;> decide
-
-theorem art46_domestic_report_violation_negated_iff (a b : FactStatus) :
-    (art46DomesticVoyageReportDuty.expected a b).violated = .negated ↔
-      a = .negated ∨ b = .established := by
-  cases a <;> cases b <;> decide
-
-theorem art46_domestic_report_violation_undetermined_iff (a b : FactStatus) :
-    (art46DomesticVoyageReportDuty.expected a b).violated = .undetermined ↔
       (a = .undetermined ∧ b ≠ .established) ∨ (a ≠ .negated ∧ b = .undetermined) := by
   cases a <;> cases b <;> decide
 
