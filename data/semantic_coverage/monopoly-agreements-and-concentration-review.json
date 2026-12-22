@@ -1,0 +1,260 @@
+[
+  {
+    "law_id": "cn_05_041",
+    "article": "17",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art17_horizontal_agreement_iff"
+  },
+  {
+    "law_id": "cn_05_041",
+    "article": "17",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art17_horizontal_agreement_negated_iff"
+  },
+  {
+    "law_id": "cn_05_041",
+    "article": "17",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art17_horizontal_agreement_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_041",
+    "article": "17",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art17_horizontal_agreement_boundaries"
+  },
+  {
+    "law_id": "cn_05_041",
+    "article": "17",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art17_horizontal_agreement_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_05_041",
+    "article": "18",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art18_resale_price_iff"
+  },
+  {
+    "law_id": "cn_05_041",
+    "article": "18",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art18_resale_price_negated_iff"
+  },
+  {
+    "law_id": "cn_05_041",
+    "article": "18",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art18_resale_price_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_041",
+    "article": "18",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art18_resale_price_boundaries"
+  },
+  {
+    "law_id": "cn_05_041",
+    "article": "18",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art18_resale_price_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_05_041",
+    "article": "19",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art19_organizing_help_iff"
+  },
+  {
+    "law_id": "cn_05_041",
+    "article": "19",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art19_organizing_help_negated_iff"
+  },
+  {
+    "law_id": "cn_05_041",
+    "article": "19",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art19_organizing_help_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_041",
+    "article": "19",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art19_organizing_help_boundaries"
+  },
+  {
+    "law_id": "cn_05_041",
+    "article": "19",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art19_organizing_help_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_05_041",
+    "article": "21",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art21_trade_association_iff"
+  },
+  {
+    "law_id": "cn_05_041",
+    "article": "21",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art21_trade_association_negated_iff"
+  },
+  {
+    "law_id": "cn_05_041",
+    "article": "21",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art21_trade_association_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_041",
+    "article": "21",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art21_trade_association_boundaries"
+  },
+  {
+    "law_id": "cn_05_041",
+    "article": "21",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art21_trade_association_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_05_041",
+    "article": "22",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art22_abuse_of_dominance_iff"
+  },
+  {
+    "law_id": "cn_05_041",
+    "article": "22",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art22_abuse_of_dominance_negated_iff"
+  },
+  {
+    "law_id": "cn_05_041",
+    "article": "22",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art22_abuse_of_dominance_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_041",
+    "article": "22",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art22_abuse_of_dominance_boundaries"
+  },
+  {
+    "law_id": "cn_05_041",
+    "article": "22",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art22_abuse_of_dominance_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_05_041",
+    "article": "30",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art30_initial_review_spec_none"
+  },
+  {
+    "law_id": "cn_05_041",
+    "article": "30",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art30_initial_review_spec_some"
+  },
+  {
+    "law_id": "cn_05_041",
+    "article": "30",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art30_initial_review_spec_some_true"
+  },
+  {
+    "law_id": "cn_05_041",
+    "article": "30",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art30_initial_review_spec_some_false"
+  },
+  {
+    "law_id": "cn_05_041",
+    "article": "30",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art30_initial_review_iff"
+  },
+  {
+    "law_id": "cn_05_041",
+    "article": "30",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art30_initial_review_negated_iff"
+  },
+  {
+    "law_id": "cn_05_041",
+    "article": "30",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art30_initial_review_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_041",
+    "article": "30",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art30_initial_review_boundaries"
+  },
+  {
+    "law_id": "cn_05_041",
+    "article": "30",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art30_initial_review_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_05_041",
+    "article": "31",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art31_further_review_spec_none"
+  },
+  {
+    "law_id": "cn_05_041",
+    "article": "31",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art31_further_review_spec_some"
+  },
+  {
+    "law_id": "cn_05_041",
+    "article": "31",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art31_further_review_spec_some_true"
+  },
+  {
+    "law_id": "cn_05_041",
+    "article": "31",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art31_further_review_spec_some_false"
+  },
+  {
+    "law_id": "cn_05_041",
+    "article": "31",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art31_further_review_iff"
+  },
+  {
+    "law_id": "cn_05_041",
+    "article": "31",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art31_further_review_negated_iff"
+  },
+  {
+    "law_id": "cn_05_041",
+    "article": "31",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art31_further_review_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_041",
+    "article": "31",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art31_further_review_boundaries"
+  },
+  {
+    "law_id": "cn_05_041",
+    "article": "31",
+    "module": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview",
+    "theorem": "CnLaw.Semantics.Economic.MarketRegulation.MonopolyAgreementsAndConcentrationReview.art31_further_review_unknown_boundaries"
+  }
+]
