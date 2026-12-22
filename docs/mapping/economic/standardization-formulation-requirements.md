@@ -4,7 +4,7 @@
 
 [《中华人民共和国标准化法》](https://flk.npc.gov.cn/)（2018-01-01 施行，`cn_05_007`；官方来源：国家法律法规数据库，核对日期 2026-12-18）。固定镜像 `lexifina/china-law@8cfb75cf/法律/标准化法` 所载条文与本专题引文一致。本专题涵盖第10条（应当制定强制性国家标准的技术要求、立项审查）、第14条（急需标准项目的优先立项与及时完成）、第15条（制定强制性、推荐性标准的需求调查、论证评估与征求意见程序）、第16条（推荐性标准组织标准化技术委员会或者专家组）、第17条（强制性标准文本免费公开）、第18条第2款（团体标准的原则与论证）、第21条第1款（技术要求不得低于强制性国家标准）、第22条第2款（禁止利用标准排除、限制市场竞争）、第25条（不符合强制性标准的产品、服务禁止生产、销售、进口或者提供）、第28条（企业研制新产品等应当符合标准化要求）、第36条（承担民事责任的构成要件）与第38条（未依法公开执行的标准时责令改正与公示）。第27条已在 [`market-duties`](market-duties.md) 处理，本专题不重复；第11条至第13条、第19条至第20条等授权或鼓励性条款，第29条至第35条、第37条、第39条至第45条等监督检查与行政责任条款不在本专题范围。
 
-模块 `CnLaw.Semantics.Economic.Standardization.FormulationAndRequirements`，命名空间 `CnLaw.Semantics.Economic.Standardization.FormulationAndRequirements`，覆盖记录见 [standardization-formulation-requirements.json](../../../data/semantic_coverage/standardization-formulation-requirements.json)。
+模块 `CnLaw.Semantics.Economic.MarketDuties.FormulationAndRequirements`，命名空间 `CnLaw.Semantics.Economic.MarketDuties.FormulationAndRequirements`，覆盖记录见 [standardization-formulation-requirements.json](../../../data/semantic_coverage/standardization-formulation-requirements.json)。
 
 | 条款 | 前提、结论与边界 | 定理 |
 | --- | --- | --- |

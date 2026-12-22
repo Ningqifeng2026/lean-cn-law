@@ -8,7 +8,7 @@ import CnLaw.Kernel.LegalModel.Attributes
 每个模型只覆盖条文的一个义务、禁止或责任结构，三态取值采用强 Kleene 逻辑，具体边界由定理逐格锁定。
 -/
 
-namespace CnLaw.Semantics.Economic.Standardization.FormulationAndRequirements
+namespace CnLaw.Semantics.Economic.MarketDuties.FormulationAndRequirements
 
 open CnLaw CnLaw.Organization
 
@@ -795,4 +795,4 @@ theorem art38_unknown_boundaries :
     (art38DisclosureOrder.expected .undetermined .undetermined).orderApplies = .undetermined := by
   decide
 
-end CnLaw.Semantics.Economic.Standardization.FormulationAndRequirements
+end CnLaw.Semantics.Economic.MarketDuties.FormulationAndRequirements
