@@ -9,7 +9,31 @@
     "law_id": "cn_04_043",
     "article": "42",
     "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
-    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art42_ordinary_spec_some"
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art42_ordinary_spec_some_other_est"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art42_ordinary_spec_some_other_neg_ext"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art42_ordinary_spec_some_other_neg_none"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art42_ordinary_spec_some_other_und_ext"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art42_ordinary_spec_some_other_und_none"
   },
   {
     "law_id": "cn_04_043",
@@ -40,6 +64,12 @@
     "article": "42",
     "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
     "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art42_ordinary_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art42_ordinary_beyond_max"
   },
   {
     "law_id": "cn_04_043",
@@ -87,7 +117,13 @@
     "law_id": "cn_04_043",
     "article": "42",
     "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
-    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art42_joint_spec_some"
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art42_joint_spec_some_ext"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art42_joint_spec_some_none"
   },
   {
     "law_id": "cn_04_043",
@@ -118,6 +154,12 @@
     "article": "42",
     "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
     "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art42_joint_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_04_043",
+    "article": "42",
+    "module": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees",
+    "theorem": "CnLaw.Semantics.Administrative.Licensing.DeadlinesAndFees.art42_joint_beyond_max"
   },
   {
     "law_id": "cn_04_043",
