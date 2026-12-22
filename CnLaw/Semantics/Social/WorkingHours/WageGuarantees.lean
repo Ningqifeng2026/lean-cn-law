@@ -12,7 +12,7 @@ import CnLaw.Kernel.LegalModel.Attributes
 每次核同一用人单位、同一劳动者、同一工资期间。未核实或证据冲突的事实填未定。
 -/
 
-namespace CnLaw.Semantics.Social.WagePaymentFloor.WageGuarantees
+namespace CnLaw.Semantics.Social.WorkingHours.WageGuarantees
 open CnLaw CnLaw.Organization
 
 /-- 第46条第1款：同工且报酬差别无正当依据，才确认违反同工同酬。 -/
@@ -342,4 +342,4 @@ example :
      wageRemedies.provision].map (fun p => (p.article, p.paragraph)) =
     [(46, "1"), (48, "1"), (48, "1"), (48, "2"), (50, "1"), (51, "1"), (91, "1")] := rfl
 
-end CnLaw.Semantics.Social.WagePaymentFloor.WageGuarantees
+end CnLaw.Semantics.Social.WorkingHours.WageGuarantees
