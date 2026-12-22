@@ -2,7 +2,7 @@
 
 [《中华人民共和国标准化法》](https://www.gov.cn/xinwen/2017-11/05/content_5237326.htm)（cn_05_007）于 2017-11-04 修订，2018-01-01 起施行。本专题审查强制性标准文本免费向社会公开义务、推荐性等标准技术要求不得低于强制性国家标准相关技术要求的底线、禁止利用标准实施妨碍商品服务自由流通等排除限制竞争行为、不符合强制性标准的产品服务禁止生产销售进口提供、企业公开其执行标准编号和名称义务、企业执行自行制定企业标准时公开功能指标和性能指标义务、企业产品服务符合企业公开标准技术要求义务、标准复审周期一般不超过五年，以及国务院标准化行政主管部门对未编号、未复审或者未备案部门要求说明情况并限期改正的义务。
 
-模块 `CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption`，命名空间 `CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption`。
+模块 `CnLaw.Semantics.Economic.MarketDuties.StandardsFormulationAndAdoption`，命名空间 `CnLaw.Semantics.Economic.MarketDuties.StandardsFormulationAndAdoption`。
 
 某国务院有关部门制定的强制性标准文本仅向内部发行；某团体标准的技术要求低于相应强制性国家标准；某行业协会利用标准限制外地商品进入本地市场；某企业生产不符合强制性标准的产品并对外销售；某企业执行自行制定的企业标准但仅公开标准名称未公开功能指标和性能指标；某企业产品不符合其公开标准的技术要求；某部门制定的标准发布六年后仍未复审；某地方标准化行政主管部门未依法备案标准而国务院标准化行政主管部门未要求其说明情况或未限期改正。各条义务的适用前提、履行要件与期限需要逐条核对。
 

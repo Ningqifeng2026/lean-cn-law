@@ -16,7 +16,7 @@ import CnLaw.Kernel.Organization
 第 34 条国务院有关行政主管部门、设区的市级以上地方人民政府标准化行政主管部门未依照本法规定对标准进行编号、复审或者备案的，国务院标准化行政主管部门应当要求其说明情况并限期改正。
 -/
 
-namespace CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption
+namespace CnLaw.Semantics.Economic.MarketDuties.StandardsFormulationAndAdoption
 open CnLaw CnLaw.Organization
 
 /-- 第17条：强制性标准文本应当免费向社会公开。 -/
@@ -540,4 +540,4 @@ theorem art34_correction_violation_undetermined_iff (a b c : FactStatus) :
         (a ≠ .negated ∧ ((b = .undetermined ∧ c ≠ .negated) ∨ (b ≠ .negated ∧ c = .undetermined))) := by
   cases a <;> cases b <;> cases c <;> decide
 
-end CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption
+end CnLaw.Semantics.Economic.MarketDuties.StandardsFormulationAndAdoption
