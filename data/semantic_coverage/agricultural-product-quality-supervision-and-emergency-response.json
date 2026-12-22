@@ -1,0 +1,668 @@
+[
+  {
+    "law_id": "cn_05_038",
+    "article": "52",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art52_daily_inspection_duty_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "52",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art52_daily_inspection_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "52",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art52_daily_inspection_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "52",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art52_daily_inspection_violation_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "52",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art52_daily_inspection_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "52",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art52_daily_inspection_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "53",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art53_refusal_obstruction_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "53",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art53_refusal_obstruction_negated_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "53",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art53_refusal_obstruction_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "53",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art53_refusal_obstruction_boundaries"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "53",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art53_refusal_obstruction_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "54",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art54_credit_system_duty_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "54",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art54_credit_system_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "54",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art54_credit_system_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "54",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art54_credit_system_violation_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "54",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art54_credit_system_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "54",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art54_credit_system_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "55",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art55_producer_rectification_duty_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "55",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art55_producer_rectification_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "55",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art55_producer_rectification_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "55",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art55_producer_rectification_violation_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "55",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art55_producer_rectification_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "55",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art55_producer_rectification_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "56",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art56_complaint_handling_duty_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "56",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art56_complaint_handling_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "56",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art56_complaint_handling_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "56",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art56_complaint_handling_violation_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "56",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art56_complaint_handling_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "56",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art56_complaint_handling_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "56",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art56_referral_duty_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "56",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art56_referral_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "56",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art56_referral_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "56",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art56_referral_violation_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "56",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art56_referral_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "56",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art56_referral_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "57",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art57_training_duty_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "57",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art57_training_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "57",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art57_training_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "57",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art57_training_violation_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "57",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art57_training_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "57",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art57_training_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "57",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art57_unqualified_enforcement_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "57",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art57_unqualified_enforcement_negated_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "57",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art57_unqualified_enforcement_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "57",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art57_unqualified_enforcement_boundaries"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "57",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art57_unqualified_enforcement_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "58",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art58_superior_urging_duty_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "58",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art58_superior_urging_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "58",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art58_superior_urging_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "58",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art58_superior_urging_violation_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "58",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art58_superior_urging_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "58",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art58_superior_urging_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "58",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art58_rectification_duty_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "58",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art58_rectification_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "58",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art58_rectification_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "58",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art58_rectification_violation_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "58",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art58_rectification_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "58",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art58_rectification_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "59",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art59_national_plan_duty_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "59",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art59_national_plan_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "59",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art59_national_plan_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "59",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art59_national_plan_violation_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "59",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art59_national_plan_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "59",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art59_national_plan_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "59",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art59_local_plan_duty_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "59",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art59_local_plan_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "59",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art59_local_plan_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "59",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art59_local_plan_violation_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "59",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art59_local_plan_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "59",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art59_local_plan_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "59",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art59_accident_control_duty_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "59",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art59_accident_control_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "59",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art59_accident_control_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "59",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art59_accident_control_violation_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "59",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art59_accident_control_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "59",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art59_accident_control_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "59",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art59_receiving_authority_duty_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "59",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art59_receiving_authority_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "59",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art59_receiving_authority_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "59",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art59_receiving_authority_violation_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "59",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art59_receiving_authority_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "59",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art59_receiving_authority_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "59",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art59_concealment_evidence_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "59",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art59_concealment_evidence_negated_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "59",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art59_concealment_evidence_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "59",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art59_concealment_evidence_boundaries"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "59",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art59_concealment_evidence_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "60",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art60_market_inspection_duty_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "60",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art60_market_inspection_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "60",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art60_market_inspection_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "60",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art60_market_inspection_violation_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "60",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art60_market_inspection_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "60",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art60_market_inspection_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "61",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art61_criminal_transfer_duty_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "61",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art61_criminal_transfer_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "61",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art61_criminal_transfer_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "61",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art61_criminal_transfer_violation_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "61",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art61_criminal_transfer_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "61",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art61_criminal_transfer_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "61",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art61_reverse_transfer_duty_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "61",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art61_reverse_transfer_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "61",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art61_reverse_transfer_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "61",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art61_reverse_transfer_violation_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "61",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art61_reverse_transfer_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "61",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art61_reverse_transfer_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "61",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art61_assistance_duty_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "61",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art61_assistance_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "61",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art61_assistance_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "61",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art61_assistance_violation_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "61",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art61_assistance_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_05_038",
+    "article": "61",
+    "module": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision",
+    "theorem": "CnLaw.Semantics.Administrative.Agriculture.AgriculturalProductQualitySupervision.art61_assistance_violation_undetermined_iff"
+  }
+]
