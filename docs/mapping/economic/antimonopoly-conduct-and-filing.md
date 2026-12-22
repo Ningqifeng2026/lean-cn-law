@@ -4,7 +4,7 @@
 
 [《中华人民共和国反垄断法》](https://flk.npc.gov.cn/)（2022-08-01 施行，`cn_05_041`；官方来源：国家法律法规数据库，核对日期 2026-12-18）。固定镜像 `lexifina/china-law@8cfb75cf/法律/反垄断法` 所载条文与本专题引文一致。本专题涵盖第5条第2款（制定涉及市场主体经济活动的规定时的公平竞争审查）、第7条（禁止具有市场支配地位的经营者滥用市场支配地位、排除限制竞争）、第9条（禁止利用数据和算法、技术、资本优势以及平台规则从事垄断行为）、第17条（禁止横向垄断协议）、第18条第1款及第2款（纵向转售价格协议与不具有排除限制竞争效果的抗辩）、第19条（禁止组织、帮助达成垄断协议）、第20条第1款及第2款（豁免情形与第一项至第五项情形的附加证明条件）、第21条（禁止行业协会组织本行业经营者从事垄断行为）、第22条第1款及第2款（滥用市场支配地位与利用数据、算法、技术及平台规则的滥用）、第27条（经营者集中可以不申报的股权或者资产结构）、第29条（申报文件、资料不完备的补交义务与视为未申报）与第30条第1款（初步审查期限义务与决定前不得实施集中）。第26条已在 [`concentration-filing`](concentration-filing.md) 处理，本专题不重复；第1条至第4条、第6条、第8条、第10条至第16条、第23条至第25条、第28条、第31条至第45条、第46条至第70条等其他制度、调查程序与行政责任条款不在本专题范围。
 
-模块 `CnLaw.Semantics.Economic.AntiMonopoly.ConductAndFiling`，命名空间 `CnLaw.Semantics.Economic.AntiMonopoly.ConductAndFiling`，覆盖记录见 [antimonopoly-conduct-and-filing.json](../../../data/semantic_coverage/antimonopoly-conduct-and-filing.json)。
+模块 `CnLaw.Semantics.Economic.MarketRegulation.ConductAndFiling`，命名空间 `CnLaw.Semantics.Economic.MarketRegulation.ConductAndFiling`，覆盖记录见 [antimonopoly-conduct-and-filing.json](../../../data/semantic_coverage/antimonopoly-conduct-and-filing.json)。
 
 | 条款 | 前提、结论与边界 | 定理 |
 | --- | --- | --- |

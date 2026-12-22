@@ -8,7 +8,7 @@ import CnLaw.Kernel.LegalModel.Attributes
 每个模型只覆盖条文的一个义务、禁止、豁免、申报期限结构，三态取值采用强 Kleene 逻辑，具体边界由定理逐格锁定。
 -/
 
-namespace CnLaw.Semantics.Economic.AntiMonopoly.ConductAndFiling
+namespace CnLaw.Semantics.Economic.MarketRegulation.ConductAndFiling
 
 open CnLaw CnLaw.Organization
 
@@ -840,4 +840,4 @@ theorem art30_initial_review_days_literal :
       (art30InitialReview.expected .established .negated).violated = .established := by
   decide
 
-end CnLaw.Semantics.Economic.AntiMonopoly.ConductAndFiling
+end CnLaw.Semantics.Economic.MarketRegulation.ConductAndFiling
