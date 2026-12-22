@@ -1,0 +1,548 @@
+[
+  {
+    "law_id": "cn_03_015",
+    "article": "23",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art23_clarification_deadline_spec_none"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "23",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art23_clarification_deadline_spec_some"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "23",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art23_clarification_deadline_spec_some_true"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "23",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art23_clarification_deadline_spec_some_false"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "23",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art23_clarification_deadline_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "23",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art23_clarification_deadline_negated_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "23",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art23_clarification_deadline_undetermined_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "23",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art23_clarification_deadline_boundaries"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "23",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art23_clarification_deadline_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "23",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art23_written_notice_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "23",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art23_written_notice_negated_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "23",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art23_written_notice_undetermined_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "23",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art23_written_notice_boundaries"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "23",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art23_written_notice_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "24",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art24_minimum_period_spec_none"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "24",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art24_minimum_period_spec_some"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "24",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art24_minimum_period_spec_some_true"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "24",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art24_minimum_period_spec_some_false"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "24",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art24_minimum_period_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "24",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art24_minimum_period_negated_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "24",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art24_minimum_period_undetermined_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "24",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art24_minimum_period_boundaries"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "24",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art24_minimum_period_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "28",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art28_late_bid_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "28",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art28_late_bid_negated_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "28",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art28_late_bid_undetermined_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "28",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art28_late_bid_boundaries"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "28",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art28_late_bid_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "28",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art28_retender_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "28",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art28_retender_negated_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "28",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art28_retender_undetermined_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "28",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art28_retender_boundaries"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "28",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art28_retender_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "29",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art29_modification_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "29",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art29_modification_negated_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "29",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art29_modification_undetermined_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "29",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art29_modification_boundaries"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "29",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art29_modification_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "32",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art32_bidders_collusion_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "32",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art32_bidders_collusion_negated_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "32",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art32_bidders_collusion_undetermined_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "32",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art32_bidders_collusion_boundaries"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "32",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art32_bidders_collusion_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "32",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art32_tenderer_collusion_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "32",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art32_tenderer_collusion_negated_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "32",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art32_tenderer_collusion_undetermined_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "32",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art32_tenderer_collusion_boundaries"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "32",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art32_tenderer_collusion_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "32",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art32_bribery_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "32",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art32_bribery_negated_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "32",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art32_bribery_undetermined_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "32",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art32_bribery_boundaries"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "32",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art32_bribery_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "33",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art33_below_cost_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "33",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art33_below_cost_negated_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "33",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art33_below_cost_undetermined_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "33",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art33_below_cost_boundaries"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "33",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art33_below_cost_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "34",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art34_opening_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "34",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art34_opening_negated_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "34",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art34_opening_undetermined_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "34",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art34_opening_boundaries"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "34",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art34_opening_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "46",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art46_contract_deadline_spec_none"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "46",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art46_contract_deadline_spec_some"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "46",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art46_contract_deadline_spec_some_true"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "46",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art46_contract_deadline_spec_some_false"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "46",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art46_contract_deadline_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "46",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art46_contract_deadline_negated_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "46",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art46_contract_deadline_undetermined_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "46",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art46_contract_deadline_boundaries"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "46",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art46_contract_deadline_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "47",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art47_report_deadline_spec_none"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "47",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art47_report_deadline_spec_some"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "47",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art47_report_deadline_spec_some_true"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "47",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art47_report_deadline_spec_some_false"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "47",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art47_report_deadline_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "47",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art47_report_deadline_negated_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "47",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art47_report_deadline_undetermined_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "47",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art47_report_deadline_boundaries"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "47",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art47_report_deadline_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "48",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art48_transfer_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "48",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art48_transfer_negated_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "48",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art48_transfer_undetermined_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "48",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art48_transfer_boundaries"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "48",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art48_transfer_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "48",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art48_subcontract_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "48",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art48_subcontract_negated_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "48",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art48_subcontract_undetermined_iff"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "48",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art48_subcontract_boundaries"
+  },
+  {
+    "law_id": "cn_03_015",
+    "article": "48",
+    "module": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures",
+    "theorem": "CnLaw.Semantics.Economic.Tendering.BidDeadlinesAndProcedures.art48_subcontract_unknown_boundaries"
+  }
+]
