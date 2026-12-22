@@ -8,7 +8,7 @@ import CnLaw.Kernel.LegalModel.Attributes
 每个模型只覆盖条文的一个义务、禁止或边界结构，三态取值采用强 Kleene 逻辑，具体边界由定理逐格锁定。
 -/
 
-namespace CnLaw.Semantics.UnfairCompetition.Conducts
+namespace CnLaw.Semantics.CivilCommercial.IntellectualProperty.Conducts
 
 open CnLaw CnLaw.Organization
 
@@ -1236,4 +1236,4 @@ theorem art21_disposal_unknown_boundaries :
     (art21PlatformDisposal.expected .undetermined .undetermined).dutyApplies = .undetermined := by
   decide
 
-end CnLaw.Semantics.UnfairCompetition.Conducts
+end CnLaw.Semantics.CivilCommercial.IntellectualProperty.Conducts
