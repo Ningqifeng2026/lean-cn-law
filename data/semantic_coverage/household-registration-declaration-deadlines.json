@@ -2,661 +2,661 @@
   {
     "law_id": "cn_04_001",
     "article": "6",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art06_residence_duty_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art06_residence_duty_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "6",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art06_residence_duty_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art06_residence_duty_negated_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "6",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art06_residence_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art06_residence_duty_undetermined_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "6",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art06_residence_violation_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art06_residence_violation_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "6",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art06_residence_violation_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art06_residence_violation_negated_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "6",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art06_residence_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art06_residence_violation_undetermined_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "6",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art06_duplicate_residence_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art06_duplicate_residence_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "6",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art06_duplicate_residence_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art06_duplicate_residence_negated_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "6",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art06_duplicate_residence_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art06_duplicate_residence_undetermined_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "6",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art06_duplicate_residence_boundaries"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art06_duplicate_residence_boundaries"
   },
   {
     "law_id": "cn_04_001",
     "article": "6",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art06_duplicate_residence_unknown_boundaries"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art06_duplicate_residence_unknown_boundaries"
   },
   {
     "law_id": "cn_04_001",
     "article": "7",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art07_birth_registration_spec_none"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art07_birth_registration_spec_none"
   },
   {
     "law_id": "cn_04_001",
     "article": "7",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art07_birth_registration_spec_some"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art07_birth_registration_spec_some"
   },
   {
     "law_id": "cn_04_001",
     "article": "7",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art07_birth_registration_spec_some_true"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art07_birth_registration_spec_some_true"
   },
   {
     "law_id": "cn_04_001",
     "article": "7",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art07_birth_registration_spec_some_false"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art07_birth_registration_spec_some_false"
   },
   {
     "law_id": "cn_04_001",
     "article": "7",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art07_birth_registration_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art07_birth_registration_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "7",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art07_birth_registration_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art07_birth_registration_negated_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "7",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art07_birth_registration_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art07_birth_registration_undetermined_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "7",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art07_birth_registration_boundaries"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art07_birth_registration_boundaries"
   },
   {
     "law_id": "cn_04_001",
     "article": "7",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art07_birth_registration_unknown_boundaries"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art07_birth_registration_unknown_boundaries"
   },
   {
     "law_id": "cn_04_001",
     "article": "8",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art08_death_registration_duty_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art08_death_registration_duty_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "8",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art08_death_registration_duty_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art08_death_registration_duty_negated_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "8",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art08_death_registration_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art08_death_registration_duty_undetermined_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "8",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art08_death_registration_violation_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art08_death_registration_violation_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "8",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art08_death_registration_violation_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art08_death_registration_violation_negated_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "8",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art08_death_registration_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art08_death_registration_violation_undetermined_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "8",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art08_unexpected_death_report_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art08_unexpected_death_report_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "8",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art08_unexpected_death_report_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art08_unexpected_death_report_negated_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "8",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art08_unexpected_death_report_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art08_unexpected_death_report_undetermined_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "8",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art08_unexpected_death_report_boundaries"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art08_unexpected_death_report_boundaries"
   },
   {
     "law_id": "cn_04_001",
     "article": "8",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art08_unexpected_death_report_unknown_boundaries"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art08_unexpected_death_report_unknown_boundaries"
   },
   {
     "law_id": "cn_04_001",
     "article": "9",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art09_birth_death_duty_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art09_birth_death_duty_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "9",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art09_birth_death_duty_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art09_birth_death_duty_negated_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "9",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art09_birth_death_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art09_birth_death_duty_undetermined_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "9",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art09_birth_death_violation_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art09_birth_death_violation_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "9",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art09_birth_death_violation_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art09_birth_death_violation_negated_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "9",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art09_birth_death_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art09_birth_death_violation_undetermined_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "10",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art10_move_out_duty_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art10_move_out_duty_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "10",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art10_move_out_duty_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art10_move_out_duty_negated_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "10",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art10_move_out_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art10_move_out_duty_undetermined_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "10",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art10_move_out_violation_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art10_move_out_violation_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "10",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art10_move_out_violation_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art10_move_out_violation_negated_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "10",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art10_move_out_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art10_move_out_violation_undetermined_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "10",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art10_rural_to_city_proof_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art10_rural_to_city_proof_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "10",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art10_rural_to_city_proof_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art10_rural_to_city_proof_negated_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "10",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art10_rural_to_city_proof_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art10_rural_to_city_proof_undetermined_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "10",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art10_rural_to_city_proof_boundaries"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art10_rural_to_city_proof_boundaries"
   },
   {
     "law_id": "cn_04_001",
     "article": "10",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art10_rural_to_city_proof_unknown_boundaries"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art10_rural_to_city_proof_unknown_boundaries"
   },
   {
     "law_id": "cn_04_001",
     "article": "10",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art10_border_approval_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art10_border_approval_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "10",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art10_border_approval_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art10_border_approval_negated_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "10",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art10_border_approval_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art10_border_approval_undetermined_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "10",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art10_border_approval_boundaries"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art10_border_approval_boundaries"
   },
   {
     "law_id": "cn_04_001",
     "article": "10",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art10_border_approval_unknown_boundaries"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art10_border_approval_unknown_boundaries"
   },
   {
     "law_id": "cn_04_001",
     "article": "11",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art11_enlistment_move_out_duty_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art11_enlistment_move_out_duty_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "11",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art11_enlistment_move_out_duty_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art11_enlistment_move_out_duty_negated_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "11",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art11_enlistment_move_out_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art11_enlistment_move_out_duty_undetermined_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "11",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art11_enlistment_move_out_violation_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art11_enlistment_move_out_violation_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "11",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art11_enlistment_move_out_violation_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art11_enlistment_move_out_violation_negated_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "11",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art11_enlistment_move_out_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art11_enlistment_move_out_violation_undetermined_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "12",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art12_arrest_cancellation_duty_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art12_arrest_cancellation_duty_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "12",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art12_arrest_cancellation_duty_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art12_arrest_cancellation_duty_negated_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "12",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art12_arrest_cancellation_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art12_arrest_cancellation_duty_undetermined_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "12",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art12_arrest_cancellation_violation_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art12_arrest_cancellation_violation_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "12",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art12_arrest_cancellation_violation_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art12_arrest_cancellation_violation_negated_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "12",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art12_arrest_cancellation_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art12_arrest_cancellation_violation_undetermined_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "13",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art13_urban_move_in_spec_none"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art13_urban_move_in_spec_none"
   },
   {
     "law_id": "cn_04_001",
     "article": "13",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art13_urban_move_in_spec_some"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art13_urban_move_in_spec_some"
   },
   {
     "law_id": "cn_04_001",
     "article": "13",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art13_urban_move_in_spec_some_true"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art13_urban_move_in_spec_some_true"
   },
   {
     "law_id": "cn_04_001",
     "article": "13",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art13_urban_move_in_spec_some_false"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art13_urban_move_in_spec_some_false"
   },
   {
     "law_id": "cn_04_001",
     "article": "13",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art13_urban_move_in_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art13_urban_move_in_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "13",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art13_urban_move_in_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art13_urban_move_in_negated_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "13",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art13_urban_move_in_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art13_urban_move_in_undetermined_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "13",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art13_urban_move_in_boundaries"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art13_urban_move_in_boundaries"
   },
   {
     "law_id": "cn_04_001",
     "article": "13",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art13_urban_move_in_unknown_boundaries"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art13_urban_move_in_unknown_boundaries"
   },
   {
     "law_id": "cn_04_001",
     "article": "13",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art13_rural_move_in_spec_none"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art13_rural_move_in_spec_none"
   },
   {
     "law_id": "cn_04_001",
     "article": "13",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art13_rural_move_in_spec_some"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art13_rural_move_in_spec_some"
   },
   {
     "law_id": "cn_04_001",
     "article": "13",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art13_rural_move_in_spec_some_true"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art13_rural_move_in_spec_some_true"
   },
   {
     "law_id": "cn_04_001",
     "article": "13",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art13_rural_move_in_spec_some_false"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art13_rural_move_in_spec_some_false"
   },
   {
     "law_id": "cn_04_001",
     "article": "13",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art13_rural_move_in_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art13_rural_move_in_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "13",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art13_rural_move_in_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art13_rural_move_in_negated_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "13",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art13_rural_move_in_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art13_rural_move_in_undetermined_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "13",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art13_rural_move_in_boundaries"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art13_rural_move_in_boundaries"
   },
   {
     "law_id": "cn_04_001",
     "article": "13",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art13_rural_move_in_unknown_boundaries"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art13_rural_move_in_unknown_boundaries"
   },
   {
     "law_id": "cn_04_001",
     "article": "14",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art14_special_move_approval_duty_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art14_special_move_approval_duty_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "14",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art14_special_move_approval_duty_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art14_special_move_approval_duty_negated_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "14",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art14_special_move_approval_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art14_special_move_approval_duty_undetermined_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "14",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art14_special_move_approval_violation_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art14_special_move_approval_violation_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "14",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art14_special_move_approval_violation_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art14_special_move_approval_violation_negated_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "14",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art14_special_move_approval_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art14_special_move_approval_violation_undetermined_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "14",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art14_immediate_move_in_duty_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art14_immediate_move_in_duty_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "14",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art14_immediate_move_in_duty_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art14_immediate_move_in_duty_negated_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "14",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art14_immediate_move_in_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art14_immediate_move_in_duty_undetermined_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "14",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art14_immediate_move_in_violation_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art14_immediate_move_in_violation_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "14",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art14_immediate_move_in_violation_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art14_immediate_move_in_violation_negated_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "14",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art14_immediate_move_in_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art14_immediate_move_in_violation_undetermined_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "15",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art15_temporary_residence_spec_none"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art15_temporary_residence_spec_none"
   },
   {
     "law_id": "cn_04_001",
     "article": "15",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art15_temporary_residence_spec_some"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art15_temporary_residence_spec_some"
   },
   {
     "law_id": "cn_04_001",
     "article": "15",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art15_temporary_residence_spec_some_true"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art15_temporary_residence_spec_some_true"
   },
   {
     "law_id": "cn_04_001",
     "article": "15",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art15_temporary_residence_spec_some_false"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art15_temporary_residence_spec_some_false"
   },
   {
     "law_id": "cn_04_001",
     "article": "15",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art15_temporary_residence_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art15_temporary_residence_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "15",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art15_temporary_residence_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art15_temporary_residence_negated_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "15",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art15_temporary_residence_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art15_temporary_residence_undetermined_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "15",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art15_temporary_residence_boundaries"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art15_temporary_residence_boundaries"
   },
   {
     "law_id": "cn_04_001",
     "article": "15",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art15_temporary_residence_unknown_boundaries"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art15_temporary_residence_unknown_boundaries"
   },
   {
     "law_id": "cn_04_001",
     "article": "16",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art16_extended_stay_duty_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art16_extended_stay_duty_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "16",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art16_extended_stay_duty_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art16_extended_stay_duty_negated_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "16",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art16_extended_stay_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art16_extended_stay_duty_undetermined_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "16",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art16_extended_stay_violation_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art16_extended_stay_violation_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "16",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art16_extended_stay_violation_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art16_extended_stay_violation_negated_iff"
   },
   {
     "law_id": "cn_04_001",
     "article": "16",
-    "module": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines.art16_extended_stay_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines.art16_extended_stay_violation_undetermined_iff"
   }
 ]

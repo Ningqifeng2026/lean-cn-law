@@ -19,7 +19,7 @@ import CnLaw.Kernel.Organization
 第 16 条公民因私事离开常住地外出、暂住的时间超过三个月的，应当向户口登记机关申请延长时间或者办理迁移手续。
 -/
 
-namespace CnLaw.Semantics.Administrative.HouseholdRegistration.DeclarationDeadlines
+namespace CnLaw.Semantics.Administrative.PublicServices.DeclarationDeadlines
 open CnLaw CnLaw.Organization
 
 /-- 第6条第1款：公民应当在经常居住的地方登记为常住人口。 -/
