@@ -16,7 +16,7 @@ import CnLaw.Kernel.Organization
 第 75 条文物行政部门在审核拟拍卖的文物时，可以指定国有文物收藏单位优先购买其中的珍贵文物。购买价格由国有文物收藏单位的代表与文物的委托人协商确定。
 -/
 
-namespace CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade
+namespace CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade
 open CnLaw CnLaw.Organization
 
 
@@ -834,4 +834,4 @@ theorem art74_confidentiality_violation_undetermined_iff (a b : FactStatus) :
         (a ≠ .negated ∧ b = .undetermined) := by
   cases a <;> cases b <;> decide
 
-end CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade
+end CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade

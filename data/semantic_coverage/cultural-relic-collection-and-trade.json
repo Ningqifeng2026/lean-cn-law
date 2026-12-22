@@ -2,553 +2,553 @@
   {
     "law_id": "cn_04_004",
     "article": "68",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art68_prohibited_sale_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art68_prohibited_sale_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "68",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art68_prohibited_sale_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art68_prohibited_sale_negated_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "68",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art68_prohibited_sale_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art68_prohibited_sale_undetermined_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "68",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art68_prohibited_sale_boundaries"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art68_prohibited_sale_boundaries"
   },
   {
     "law_id": "cn_04_004",
     "article": "68",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art68_prohibited_sale_unknown_boundaries"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art68_prohibited_sale_unknown_boundaries"
   },
   {
     "law_id": "cn_04_004",
     "article": "69",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art69_donee_respect_duty_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art69_donee_respect_duty_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "69",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art69_donee_respect_duty_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art69_donee_respect_duty_negated_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "69",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art69_donee_respect_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art69_donee_respect_duty_undetermined_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "69",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art69_donee_respect_violation_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art69_donee_respect_violation_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "69",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art69_donee_respect_violation_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art69_donee_respect_violation_negated_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "69",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art69_donee_respect_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art69_donee_respect_violation_undetermined_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "69",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art69_export_prohibited_transaction_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art69_export_prohibited_transaction_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "69",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art69_export_prohibited_transaction_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art69_export_prohibited_transaction_negated_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "69",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art69_export_prohibited_transaction_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art69_export_prohibited_transaction_undetermined_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "69",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art69_export_prohibited_transaction_boundaries"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art69_export_prohibited_transaction_boundaries"
   },
   {
     "law_id": "cn_04_004",
     "article": "69",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art69_export_prohibited_transaction_unknown_boundaries"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art69_export_prohibited_transaction_unknown_boundaries"
   },
   {
     "law_id": "cn_04_004",
     "article": "70",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art70_sales_license_duty_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art70_sales_license_duty_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "70",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art70_sales_license_duty_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art70_sales_license_duty_negated_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "70",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art70_sales_license_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art70_sales_license_duty_undetermined_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "70",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art70_sales_license_violation_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art70_sales_license_violation_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "70",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art70_sales_license_violation_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art70_sales_license_violation_negated_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "70",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art70_sales_license_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art70_sales_license_violation_undetermined_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "70",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art70_sales_unit_auction_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art70_sales_unit_auction_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "70",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art70_sales_unit_auction_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art70_sales_unit_auction_negated_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "70",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art70_sales_unit_auction_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art70_sales_unit_auction_undetermined_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "70",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art70_sales_unit_auction_boundaries"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art70_sales_unit_auction_boundaries"
   },
   {
     "law_id": "cn_04_004",
     "article": "70",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art70_sales_unit_auction_unknown_boundaries"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art70_sales_unit_auction_unknown_boundaries"
   },
   {
     "law_id": "cn_04_004",
     "article": "71",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art71_auction_license_duty_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art71_auction_license_duty_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "71",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art71_auction_license_duty_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art71_auction_license_duty_negated_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "71",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art71_auction_license_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art71_auction_license_duty_undetermined_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "71",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art71_auction_license_violation_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art71_auction_license_violation_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "71",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art71_auction_license_violation_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art71_auction_license_violation_negated_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "71",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art71_auction_license_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art71_auction_license_violation_undetermined_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "71",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art71_auction_enterprise_sales_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art71_auction_enterprise_sales_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "71",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art71_auction_enterprise_sales_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art71_auction_enterprise_sales_negated_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "71",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art71_auction_enterprise_sales_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art71_auction_enterprise_sales_undetermined_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "71",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art71_auction_enterprise_sales_boundaries"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art71_auction_enterprise_sales_boundaries"
   },
   {
     "law_id": "cn_04_004",
     "article": "71",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art71_auction_enterprise_sales_unknown_boundaries"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art71_auction_enterprise_sales_unknown_boundaries"
   },
   {
     "law_id": "cn_04_004",
     "article": "72",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art72_admin_staff_participation_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art72_admin_staff_participation_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "72",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art72_admin_staff_participation_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art72_admin_staff_participation_negated_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "72",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art72_admin_staff_participation_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art72_admin_staff_participation_undetermined_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "72",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art72_admin_staff_participation_boundaries"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art72_admin_staff_participation_boundaries"
   },
   {
     "law_id": "cn_04_004",
     "article": "72",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art72_admin_staff_participation_unknown_boundaries"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art72_admin_staff_participation_unknown_boundaries"
   },
   {
     "law_id": "cn_04_004",
     "article": "72",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art72_collection_participation_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art72_collection_participation_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "72",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art72_collection_participation_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art72_collection_participation_negated_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "72",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art72_collection_participation_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art72_collection_participation_undetermined_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "72",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art72_collection_participation_boundaries"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art72_collection_participation_boundaries"
   },
   {
     "law_id": "cn_04_004",
     "article": "72",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art72_collection_participation_unknown_boundaries"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art72_collection_participation_unknown_boundaries"
   },
   {
     "law_id": "cn_04_004",
     "article": "72",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art72_foreign_investment_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art72_foreign_investment_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "72",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art72_foreign_investment_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art72_foreign_investment_negated_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "72",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art72_foreign_investment_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art72_foreign_investment_undetermined_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "72",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art72_foreign_investment_boundaries"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art72_foreign_investment_boundaries"
   },
   {
     "law_id": "cn_04_004",
     "article": "72",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art72_foreign_investment_unknown_boundaries"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art72_foreign_investment_unknown_boundaries"
   },
   {
     "law_id": "cn_04_004",
     "article": "72",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art72_others_commercial_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art72_others_commercial_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "72",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art72_others_commercial_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art72_others_commercial_negated_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "72",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art72_others_commercial_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art72_others_commercial_undetermined_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "72",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art72_others_commercial_boundaries"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art72_others_commercial_boundaries"
   },
   {
     "law_id": "cn_04_004",
     "article": "72",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art72_others_commercial_unknown_boundaries"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art72_others_commercial_unknown_boundaries"
   },
   {
     "law_id": "cn_04_004",
     "article": "73",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art73_prohibited_relic_sale_auction_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art73_prohibited_relic_sale_auction_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "73",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art73_prohibited_relic_sale_auction_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art73_prohibited_relic_sale_auction_negated_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "73",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art73_prohibited_relic_sale_auction_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art73_prohibited_relic_sale_auction_undetermined_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "73",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art73_prohibited_relic_sale_auction_boundaries"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art73_prohibited_relic_sale_auction_boundaries"
   },
   {
     "law_id": "cn_04_004",
     "article": "73",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art73_prohibited_relic_sale_auction_unknown_boundaries"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art73_prohibited_relic_sale_auction_unknown_boundaries"
   },
   {
     "law_id": "cn_04_004",
     "article": "73",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art73_auction_review_duty_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art73_auction_review_duty_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "73",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art73_auction_review_duty_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art73_auction_review_duty_negated_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "73",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art73_auction_review_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art73_auction_review_duty_undetermined_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "73",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art73_auction_review_violation_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art73_auction_review_violation_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "73",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art73_auction_review_violation_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art73_auction_review_violation_negated_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "73",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art73_auction_review_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art73_auction_review_violation_undetermined_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "73",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art73_false_promotion_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art73_false_promotion_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "73",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art73_false_promotion_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art73_false_promotion_negated_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "73",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art73_false_promotion_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art73_false_promotion_undetermined_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "73",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art73_false_promotion_boundaries"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art73_false_promotion_boundaries"
   },
   {
     "law_id": "cn_04_004",
     "article": "73",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art73_false_promotion_unknown_boundaries"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art73_false_promotion_unknown_boundaries"
   },
   {
     "law_id": "cn_04_004",
     "article": "74",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art74_info_credit_system_duty_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art74_info_credit_system_duty_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "74",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art74_info_credit_system_duty_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art74_info_credit_system_duty_negated_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "74",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art74_info_credit_system_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art74_info_credit_system_duty_undetermined_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "74",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art74_info_credit_system_violation_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art74_info_credit_system_violation_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "74",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art74_info_credit_system_violation_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art74_info_credit_system_violation_negated_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "74",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art74_info_credit_system_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art74_info_credit_system_violation_undetermined_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "74",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art74_record_filing_duty_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art74_record_filing_duty_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "74",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art74_record_filing_duty_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art74_record_filing_duty_negated_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "74",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art74_record_filing_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art74_record_filing_duty_undetermined_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "74",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art74_record_filing_violation_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art74_record_filing_violation_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "74",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art74_record_filing_violation_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art74_record_filing_violation_negated_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "74",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art74_record_filing_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art74_record_filing_violation_undetermined_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "74",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art74_confidentiality_duty_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art74_confidentiality_duty_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "74",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art74_confidentiality_duty_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art74_confidentiality_duty_negated_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "74",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art74_confidentiality_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art74_confidentiality_duty_undetermined_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "74",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art74_confidentiality_violation_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art74_confidentiality_violation_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "74",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art74_confidentiality_violation_negated_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art74_confidentiality_violation_negated_iff"
   },
   {
     "law_id": "cn_04_004",
     "article": "74",
-    "module": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade",
-    "theorem": "CnLaw.Semantics.Administrative.Culture.CulturalRelicCollectionAndTrade.art74_confidentiality_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade",
+    "theorem": "CnLaw.Semantics.Administrative.CulturalRelics.CulturalRelicCollectionAndTrade.art74_confidentiality_violation_undetermined_iff"
   }
 ]
