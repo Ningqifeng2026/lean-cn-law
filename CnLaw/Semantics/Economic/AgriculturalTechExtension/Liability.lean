@@ -20,7 +20,7 @@ import CnLaw.Kernel.LegalModel.Attributes
 附条件要件（如“造成损失”“构成犯罪的”）为未定时，相应附随后果保持未定。
 -/
 
-namespace CnLaw.Semantics.Economic.AgriculturalExtension.Liability
+namespace CnLaw.Semantics.Economic.AgriculturalTechExtension.Liability
 
 open CnLaw CnLaw.Organization
 
@@ -565,4 +565,4 @@ theorem extension_funds_unknown_boundaries :
     (extensionFundsLiability.expected .undetermined .negated .negated).discipline = .undetermined := by
   decide
 
-end CnLaw.Semantics.Economic.AgriculturalExtension.Liability
+end CnLaw.Semantics.Economic.AgriculturalTechExtension.Liability

@@ -4,7 +4,7 @@
 
 [《中华人民共和国农业技术推广法》](https://flk.npc.gov.cn/)（2024-04-26 施行，`cn_05_014`；官方来源：国家法律法规数据库，核对日期 2026-12-18）。固定镜像 `lexifina/china-law@8cfb75cf/法律/农业技术推广法` 所载条文与本专题引文一致。本专题只取第21、22、24、28、34、35、36、37、38条（第22条第3款、第24条第1款与第2款、第28条第4款，其余各条第1款），所引原文均为该镜像中的条文本句。
 
-模块 `CnLaw.Semantics.Economic.AgriculturalExtension.Liability`，命名空间 `CnLaw.Semantics.Economic.AgriculturalExtension.Liability`，覆盖记录见 [agricultural-extension-liability.json](../../../data/semantic_coverage/agricultural-extension-liability.json)。
+模块 `CnLaw.Semantics.Economic.AgriculturalTechExtension.Liability`，命名空间 `CnLaw.Semantics.Economic.AgriculturalTechExtension.Liability`，覆盖记录见 [agricultural-extension-liability.json](../../../data/semantic_coverage/agricultural-extension-liability.json)。
 
 | 条款 | 前提、结论与边界 | 定理 |
 | --- | --- | --- |

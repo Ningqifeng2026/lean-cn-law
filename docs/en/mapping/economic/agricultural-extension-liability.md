@@ -4,7 +4,7 @@
 
 [Agricultural Technology Extension Law of the People's Republic of China](https://flk.npc.gov.cn/) (effective 2024-04-26, `cn_05_014`; official source: National Database of Laws and Regulations, checked 2026-12-18). The articles carried by the pinned mirror `lexifina/china-law@8cfb75cf/法律/农业技术推广法` agree with the quotations of this topic. The topic covers only Articles 21, 22, 24, 28, 34, 35, 36, 37 and 38 (Article 22 paragraph 3, Article 24 paragraphs 1 and 2, Article 28 paragraph 4, and paragraph 1 of each remaining article); all quotations are the article text of that mirror.
 
-Module `CnLaw.Semantics.Economic.AgriculturalExtension.Liability`, namespace `CnLaw.Semantics.Economic.AgriculturalExtension.Liability`; coverage records: [agricultural-extension-liability.json](../../../../data/semantic_coverage/agricultural-extension-liability.json).
+Module `CnLaw.Semantics.Economic.AgriculturalTechExtension.Liability`, namespace `CnLaw.Semantics.Economic.AgriculturalTechExtension.Liability`; coverage records: [agricultural-extension-liability.json](../../../../data/semantic_coverage/agricultural-extension-liability.json).
 
 | Provision | Test, conclusion and boundaries | Theorems |
 | --- | --- | --- |
