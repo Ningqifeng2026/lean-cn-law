@@ -31,7 +31,7 @@ open CnLaw CnLaw.Organization
         "开展数据处理活动应当依照法律、法规的规定，建立健全全流程数据安全管理制度，组织开展数据安全教育培训，采取相应的技术措施和其他必要措施，保障数据安全。"
      methods := [.literal]
      conclusion := "开展数据处理活动（`carriesOutDataProcessing`）时，建立健全全流程数据安全管理制度（`establishedFullProcessSystem`）、组织开展数据安全教育培训（`organizedSecurityTraining`）并采取相应技术措施和其他必要措施（`tookTechnicalAndOtherMeasures`）的义务（`dutyApplies`）成立；义务成立而上述三项中任一项未履行的，违反（`violated`）成立；义务成立而三项均未明确否定且至少一项未定的，未定；未开展数据处理活动的，本模型不设该义务。"
-     scopeNote := "只核第27条第1款数据处理活动全流程数据安全管理制度、数据安全教育培训以及相应技术措施和其他必要措施义务。第27条第2款利用互联网等信息网络开展数据处理活动应当在网络安全等级保护制度基础上履行义务的规则，以及第27条第3款重要数据处理者明确数据安全负责人和管理机构的义务，不在本专题模型范围。三项履行情况均作为外部事实提供，不审查制度内容、培训课时或者技术措施的具体标准。"
+     scopeNote := "只核第27条第1款数据处理活动全流程数据安全管理制度、数据安全教育培训以及相应技术措施和其他必要措施义务。同款第2句利用互联网等信息网络开展数据处理活动应当在网络安全等级保护制度基础上履行义务的规则，以及第27条第2款重要数据处理者明确数据安全负责人和管理机构的义务，不在本专题模型范围。三项履行情况均作为外部事实提供，不审查制度内容、培训课时或者技术措施的具体标准。"
      externalFacts := [
        "是否开展数据处理活动（`carriesOutDataProcessing`）",
        "是否建立健全全流程数据安全管理制度（`establishedFullProcessSystem`）",
@@ -415,59 +415,64 @@ theorem art33_intermediary_violation_undetermined_iff (a b c d : FactStatus) :
 
 /-- 第36条：非经中华人民共和国主管机关批准，境内的组织、个人不得向外国司法或者执法机构提供存储于中华人民共和国境内的数据。 -/
 @[legal_model] def art36ForeignProvision :
-    LegalModel (FactStatus → FactStatus → FactStatus) :=
+    LegalModel (FactStatus → FactStatus → FactStatus → FactStatus) :=
   ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 36 "1"
         "非经中华人民共和国主管机关批准，境内的组织、个人不得向外国司法或者执法机构提供存储于中华人民共和国境内的数据。"
      methods := [.literal]
-     conclusion := "向外国司法或者执法机构提供存储于中华人民共和国境内的数据（`providedDataToForeignAuthority` 确认），且未经中华人民共和国主管机关批准（`approvedByChineseAuthority` 明确否定）时，违反第36条禁止成立；提供行为被明确否定或者经主管机关批准时，违反否定；无明确否定而仍有未核实项时未定。"
-     scopeNote := "只核第36条非经主管机关批准不得向外国司法或者执法机构提供境内存储数据的禁止。主管机关对设在境外的司法或者执法机构通过条约、协定等途径提出的数据请求进行处理的前段规则不在本专题模型范围。数据是否存储于境内、提出请求的是否为外国司法或者执法机构、是否获批均作为外部事实提供。"
+     conclusion := "提供数据的主体属于境内的组织、个人（`domesticSubject` 确认），且向外国司法或者执法机构提供存储于中华人民共和国境内的数据（`providedDataToForeignAuthority` 确认），且未经中华人民共和国主管机关批准（`approvedByChineseAuthority` 明确否定）时，违反第36条禁止成立；主体不属于境内的组织、个人、未提供数据或者经主管机关批准时，违反否定；无明确否定而仍有未核实项时未定。"
+     scopeNote := "只核第36条非经主管机关批准不得向外国司法或者执法机构提供境内存储数据的禁止。主管机关对设在境外的司法或者执法机构通过条约、协定等途径提出的数据请求进行处理的前段规则不在本专题模型范围。主体是否为境内的组织、个人，数据是否存储于境内，提供对象是否为外国司法或者执法机构，以及是否获批，均作为外部事实提供。"
      externalFacts := [
+       "提供数据的主体是否属于中华人民共和国境内的组织、个人（`domesticSubject`）",
        "是否向外国司法或者执法机构提供存储于境内的数据（`providedDataToForeignAuthority`）",
        "是否经中华人民共和国主管机关批准（`approvedByChineseAuthority`）"
      ] },
-   fun providedDataToForeignAuthority approvedByChineseAuthority =>
-     providedDataToForeignAuthority.and approvedByChineseAuthority.not⟩
+   fun domesticSubject providedDataToForeignAuthority approvedByChineseAuthority =>
+     domesticSubject.and (providedDataToForeignAuthority.and approvedByChineseAuthority.not)⟩
 
+-- `domesticSubject`：提供数据的主体属于中华人民共和国境内的组织、个人
 -- `providedDataToForeignAuthority`：向外国司法或者执法机构提供存储于境内的数据
 -- `approvedByChineseAuthority`：经中华人民共和国主管机关批准
 
-theorem art36_foreign_provision_iff (a b : FactStatus) :
-    art36ForeignProvision.expected a b = .established ↔
-      a = .established ∧ b = .negated := by
-  cases a <;> cases b <;> decide
+theorem art36_foreign_provision_iff (a b c : FactStatus) :
+    art36ForeignProvision.expected a b c = .established ↔
+      a = .established ∧ b = .established ∧ c = .negated := by
+  cases a <;> cases b <;> cases c <;> decide
 
-theorem art36_foreign_provision_negated_iff (a b : FactStatus) :
-    art36ForeignProvision.expected a b = .negated ↔
-      a = .negated ∨ b = .established := by
-  cases a <;> cases b <;> decide
+theorem art36_foreign_provision_negated_iff (a b c : FactStatus) :
+    art36ForeignProvision.expected a b c = .negated ↔
+      a = .negated ∨ b = .negated ∨ c = .established := by
+  cases a <;> cases b <;> cases c <;> decide
 
-theorem art36_foreign_provision_undetermined_iff (a b : FactStatus) :
-    art36ForeignProvision.expected a b = .undetermined ↔
-      (a = .undetermined ∧ b ≠ .established) ∨ (a ≠ .negated ∧ b = .undetermined) := by
-  cases a <;> cases b <;> decide
+theorem art36_foreign_provision_undetermined_iff (a b c : FactStatus) :
+    art36ForeignProvision.expected a b c = .undetermined ↔
+      a ≠ .negated ∧ b ≠ .negated ∧ c ≠ .established ∧
+        (a = .undetermined ∨ b = .undetermined ∨ c = .undetermined) := by
+  cases a <;> cases b <;> cases c <;> decide
 
 theorem art36_foreign_provision_boundaries :
-    art36ForeignProvision.expected .established .negated = .established ∧
-      art36ForeignProvision.expected .established .established = .negated ∧
-      art36ForeignProvision.expected .negated .negated = .negated ∧
-      art36ForeignProvision.expected .negated .established = .negated := by
+    art36ForeignProvision.expected .established .established .negated = .established ∧
+      art36ForeignProvision.expected .negated .established .negated = .negated ∧
+      art36ForeignProvision.expected .established .negated .negated = .negated ∧
+      art36ForeignProvision.expected .established .established .established = .negated := by
   decide
 
 theorem art36_foreign_provision_unknown_boundaries :
-    art36ForeignProvision.expected .undetermined .negated = .undetermined ∧
-      art36ForeignProvision.expected .established .undetermined = .undetermined ∧
-      art36ForeignProvision.expected .undetermined .established = .negated ∧
-      art36ForeignProvision.expected .negated .undetermined = .negated := by
+    art36ForeignProvision.expected .undetermined .established .negated = .undetermined ∧
+      art36ForeignProvision.expected .established .undetermined .negated = .undetermined ∧
+      art36ForeignProvision.expected .established .established .undetermined = .undetermined ∧
+      art36ForeignProvision.expected .negated .undetermined .undetermined = .negated ∧
+      art36ForeignProvision.expected .undetermined .established .established = .negated := by
   decide
 
-/-- 第38条：国家机关对在履行职责中知悉的个人隐私、个人信息、商业秘密、保密商务信息等数据应当依法予以保密，不得泄露或者非法向他人提供。 -/
+/-- 第38条：国家机关为履行法定职责的需要收集、使用数据，应当在其履行法定职责的范围内依照法律、行政法规规定的条件和程序进行；对在履行职责中知悉的个人隐私、个人信息、商业秘密、保密商务信息等数据应当依法予以保密，不得泄露或者非法向他人提供。
+设准原文取分号后完整句子；主语“国家机关”见同条分号前前半句。 -/
 @[legal_model] def art38UnlawfulDisclosure :
     LegalModel (FactStatus → FactStatus → FactStatus) :=
   ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 38 "1"
-        "国家机关对在履行职责中知悉的个人隐私、个人信息、商业秘密、保密商务信息等数据应当依法予以保密，不得泄露或者非法向他人提供。"
+        "对在履行职责中知悉的个人隐私、个人信息、商业秘密、保密商务信息等数据应当依法予以保密，不得泄露或者非法向他人提供。"
      methods := [.literal]
-     conclusion := "国家机关在履行职责中知悉相关数据（`learnedInDutyPerformance` 确认），且泄露或者非法向他人提供该等数据（`disclosedOrIllegallyProvided` 确认）时，违反第38条禁止成立；知悉事实被明确否定或者不存在泄露、非法提供时，违反否定；无明确否定而仍有未核实项时未定。"
-     scopeNote := "只核第38条国家机关对在履行职责中知悉的数据应当依法予以保密、不得泄露或者非法向他人提供的禁止。第38条前段国家机关为履行法定职责收集、使用数据应当在法定职责范围内依照法律、行政法规规定的条件和程序进行的要求不在本专题模型范围。数据是否属于在履行职责中知悉以及是否属于泄露或者非法提供由适用者作为外部事实认定。"
+     conclusion := "国家机关（第38条分号前半句主语）在履行职责中知悉相关数据（`learnedInDutyPerformance` 确认），且泄露或者非法向他人提供该等数据（`disclosedOrIllegallyProvided` 确认）时，违反第38条禁止成立；知悉事实被明确否定或者不存在泄露、非法提供时，违反否定；无明确否定而仍有未核实项时未定。"
+     scopeNote := "只核第38条分号后国家机关对在履行职责中知悉的数据应当依法予以保密、不得泄露或者非法向他人提供的禁止；主体国家机关由同条分号前半句载明。分号前半句国家机关为履行法定职责收集、使用数据应当在法定职责范围内依照法律、行政法规规定的条件和程序进行的要求不在本专题模型范围。数据是否属于在履行职责中知悉以及是否属于泄露或者非法提供由适用者作为外部事实认定。"
      externalFacts := [
        "国家机关是否在履行职责中知悉相关数据（`learnedInDutyPerformance`）",
        "是否泄露或者非法向他人提供该等数据（`disclosedOrIllegallyProvided`）"
