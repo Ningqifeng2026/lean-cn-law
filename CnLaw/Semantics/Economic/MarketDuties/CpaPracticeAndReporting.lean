@@ -15,7 +15,7 @@ import CnLaw.Kernel.Organization
 第 32 条会计师事务所不得有本法第二十二条第（一）项至第（四）项、第（六）项、第（七）项所列的行为。
 -/
 
-namespace CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting
+namespace CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting
 open CnLaw CnLaw.Organization
 
 /-- 第18条：注册会计师与委托人有利害关系的，应当回避。 -/

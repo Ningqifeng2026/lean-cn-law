@@ -2,355 +2,355 @@
   {
     "law_id": "cn_05_017",
     "article": "18",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art18_recusal_duty_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art18_recusal_duty_iff"
   },
   {
     "law_id": "cn_05_017",
     "article": "18",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art18_recusal_duty_negated_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art18_recusal_duty_negated_iff"
   },
   {
     "law_id": "cn_05_017",
     "article": "18",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art18_recusal_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art18_recusal_duty_undetermined_iff"
   },
   {
     "law_id": "cn_05_017",
     "article": "18",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art18_recusal_violation_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art18_recusal_violation_iff"
   },
   {
     "law_id": "cn_05_017",
     "article": "18",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art18_recusal_violation_negated_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art18_recusal_violation_negated_iff"
   },
   {
     "law_id": "cn_05_017",
     "article": "18",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art18_recusal_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art18_recusal_violation_undetermined_iff"
   },
   {
     "law_id": "cn_05_017",
     "article": "19",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art19_confidentiality_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art19_confidentiality_iff"
   },
   {
     "law_id": "cn_05_017",
     "article": "19",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art19_confidentiality_negated_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art19_confidentiality_negated_iff"
   },
   {
     "law_id": "cn_05_017",
     "article": "19",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art19_confidentiality_undetermined_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art19_confidentiality_undetermined_iff"
   },
   {
     "law_id": "cn_05_017",
     "article": "19",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art19_confidentiality_boundaries"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art19_confidentiality_boundaries"
   },
   {
     "law_id": "cn_05_017",
     "article": "19",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art19_confidentiality_unknown_boundaries"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art19_confidentiality_unknown_boundaries"
   },
   {
     "law_id": "cn_05_017",
     "article": "20",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art20_refuse_report_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art20_refuse_report_iff"
   },
   {
     "law_id": "cn_05_017",
     "article": "20",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art20_refuse_report_negated_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art20_refuse_report_negated_iff"
   },
   {
     "law_id": "cn_05_017",
     "article": "20",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art20_refuse_report_undetermined_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art20_refuse_report_undetermined_iff"
   },
   {
     "law_id": "cn_05_017",
     "article": "20",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art20_refuse_report_boundaries"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art20_refuse_report_boundaries"
   },
   {
     "law_id": "cn_05_017",
     "article": "20",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art20_refuse_report_unknown_boundaries"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art20_refuse_report_unknown_boundaries"
   },
   {
     "law_id": "cn_05_017",
     "article": "21",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art21_report_procedure_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art21_report_procedure_iff"
   },
   {
     "law_id": "cn_05_017",
     "article": "21",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art21_report_procedure_negated_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art21_report_procedure_negated_iff"
   },
   {
     "law_id": "cn_05_017",
     "article": "21",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art21_report_procedure_undetermined_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art21_report_procedure_undetermined_iff"
   },
   {
     "law_id": "cn_05_017",
     "article": "21",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art21_report_procedure_boundaries"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art21_report_procedure_boundaries"
   },
   {
     "law_id": "cn_05_017",
     "article": "21",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art21_report_procedure_unknown_boundaries"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art21_report_procedure_unknown_boundaries"
   },
   {
     "law_id": "cn_05_017",
     "article": "21",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art21_omission_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art21_omission_iff"
   },
   {
     "law_id": "cn_05_017",
     "article": "21",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art21_omission_negated_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art21_omission_negated_iff"
   },
   {
     "law_id": "cn_05_017",
     "article": "21",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art21_omission_undetermined_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art21_omission_undetermined_iff"
   },
   {
     "law_id": "cn_05_017",
     "article": "21",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art21_omission_boundaries"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art21_omission_boundaries"
   },
   {
     "law_id": "cn_05_017",
     "article": "21",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art21_omission_unknown_boundaries"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art21_omission_unknown_boundaries"
   },
   {
     "law_id": "cn_05_017",
     "article": "22",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art22_prohibited_conduct_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art22_prohibited_conduct_iff"
   },
   {
     "law_id": "cn_05_017",
     "article": "22",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art22_prohibited_conduct_negated_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art22_prohibited_conduct_negated_iff"
   },
   {
     "law_id": "cn_05_017",
     "article": "22",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art22_prohibited_conduct_undetermined_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art22_prohibited_conduct_undetermined_iff"
   },
   {
     "law_id": "cn_05_017",
     "article": "22",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art22_prohibited_conduct_boundaries"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art22_prohibited_conduct_boundaries"
   },
   {
     "law_id": "cn_05_017",
     "article": "22",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art22_prohibited_conduct_unknown_boundaries"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art22_prohibited_conduct_unknown_boundaries"
   },
   {
     "law_id": "cn_05_017",
     "article": "22",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art22_practice_restrictions_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art22_practice_restrictions_iff"
   },
   {
     "law_id": "cn_05_017",
     "article": "22",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art22_practice_restrictions_negated_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art22_practice_restrictions_negated_iff"
   },
   {
     "law_id": "cn_05_017",
     "article": "22",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art22_practice_restrictions_undetermined_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art22_practice_restrictions_undetermined_iff"
   },
   {
     "law_id": "cn_05_017",
     "article": "22",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art22_practice_restrictions_boundaries"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art22_practice_restrictions_boundaries"
   },
   {
     "law_id": "cn_05_017",
     "article": "22",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art22_practice_restrictions_unknown_boundaries"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art22_practice_restrictions_unknown_boundaries"
   },
   {
     "law_id": "cn_05_017",
     "article": "26",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art26_approval_spec_none"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art26_approval_spec_none"
   },
   {
     "law_id": "cn_05_017",
     "article": "26",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art26_approval_spec_some"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art26_approval_spec_some"
   },
   {
     "law_id": "cn_05_017",
     "article": "26",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art26_approval_spec_some_true"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art26_approval_spec_some_true"
   },
   {
     "law_id": "cn_05_017",
     "article": "26",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art26_approval_spec_some_false"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art26_approval_spec_some_false"
   },
   {
     "law_id": "cn_05_017",
     "article": "26",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art26_approval_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art26_approval_iff"
   },
   {
     "law_id": "cn_05_017",
     "article": "26",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art26_approval_negated_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art26_approval_negated_iff"
   },
   {
     "law_id": "cn_05_017",
     "article": "26",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art26_approval_undetermined_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art26_approval_undetermined_iff"
   },
   {
     "law_id": "cn_05_017",
     "article": "26",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art26_approval_boundaries"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art26_approval_boundaries"
   },
   {
     "law_id": "cn_05_017",
     "article": "26",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art26_approval_unknown_boundaries"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art26_approval_unknown_boundaries"
   },
   {
     "law_id": "cn_05_017",
     "article": "26",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art26_filing_review_spec_none"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art26_filing_review_spec_none"
   },
   {
     "law_id": "cn_05_017",
     "article": "26",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art26_filing_review_spec_some"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art26_filing_review_spec_some"
   },
   {
     "law_id": "cn_05_017",
     "article": "26",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art26_filing_review_spec_some_true"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art26_filing_review_spec_some_true"
   },
   {
     "law_id": "cn_05_017",
     "article": "26",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art26_filing_review_spec_some_false"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art26_filing_review_spec_some_false"
   },
   {
     "law_id": "cn_05_017",
     "article": "26",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art26_filing_review_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art26_filing_review_iff"
   },
   {
     "law_id": "cn_05_017",
     "article": "26",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art26_filing_review_negated_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art26_filing_review_negated_iff"
   },
   {
     "law_id": "cn_05_017",
     "article": "26",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art26_filing_review_undetermined_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art26_filing_review_undetermined_iff"
   },
   {
     "law_id": "cn_05_017",
     "article": "26",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art26_filing_review_boundaries"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art26_filing_review_boundaries"
   },
   {
     "law_id": "cn_05_017",
     "article": "26",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art26_filing_review_unknown_boundaries"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art26_filing_review_unknown_boundaries"
   },
   {
     "law_id": "cn_05_017",
     "article": "32",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art32_firm_prohibited_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art32_firm_prohibited_iff"
   },
   {
     "law_id": "cn_05_017",
     "article": "32",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art32_firm_prohibited_negated_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art32_firm_prohibited_negated_iff"
   },
   {
     "law_id": "cn_05_017",
     "article": "32",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art32_firm_prohibited_undetermined_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art32_firm_prohibited_undetermined_iff"
   },
   {
     "law_id": "cn_05_017",
     "article": "32",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art32_firm_prohibited_boundaries"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art32_firm_prohibited_boundaries"
   },
   {
     "law_id": "cn_05_017",
     "article": "32",
-    "module": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.CpaPracticeAndReporting.art32_firm_prohibited_unknown_boundaries"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.CpaPracticeAndReporting.art32_firm_prohibited_unknown_boundaries"
   }
 ]
