@@ -18,7 +18,7 @@ open CnLaw CnLaw.Organization
 
 @[legal_model] def art22RiskAssessmentAndWarningMechanisms :
     LegalModel (FactStatus → FactStatus → FactStatus → FactStatus → Art22RiskAssessmentAndWarningMechanismsOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 22 "1" "国家建立集中统一、高效权威的数据安全风险评估、报告、信息共享、监测预警机制。国家数据安全工作协调机制统筹协调有关部门加强数据安全风险信息的获取、分析、研判、预警工作。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 22 "1" "国家建立集中统一、高效权威的数据安全风险评估、报告、信息共享、监测预警机制。国家数据安全工作协调机制统筹协调有关部门加强数据安全风险信息的获取、分析、研判、预警工作。"
      methods := [.literal]
      conclusion := "国家建立数据安全风险评估、报告、信息共享、监测预警机制；属于四类机制之一即落入本条机制范围。"
      scopeNote := "本条为机制建设条款，不设针对个人或组织的行为义务；四类机制的建立主体为国家。"
@@ -47,7 +47,7 @@ theorem art22_risk_assessment_and_warning_mechanisms_mechanism_scope_undetermine
 
 @[legal_model] def art23EmergencyResponseMechanism :
     LegalModel (FactStatus → Art23EmergencyResponseMechanismOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 23 "1" "国家建立数据安全应急处置机制。发生数据安全事件，有关主管部门应当依法启动应急预案，采取相应的应急处置措施，防止危害扩大，消除安全隐患，并及时向社会发布与公众有关的警示信息。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 23 "1" "国家建立数据安全应急处置机制。发生数据安全事件，有关主管部门应当依法启动应急预案，采取相应的应急处置措施，防止危害扩大，消除安全隐患，并及时向社会发布与公众有关的警示信息。"
      methods := [.literal]
      conclusion := "国家建立数据安全应急处置机制；属于该机制即落入本条的机制范围。"
      scopeNote := "本条为机制建设条款，不设针对个人或组织的直接行为义务；“国家”为建立主体。"
@@ -78,7 +78,7 @@ theorem art23_emergency_response_mechanism_mechanism_scope_undetermined_iff (a :
 
 @[legal_model] def art23IncidentResponseDuty :
     LegalModel (FactStatus → FactStatus → FactStatus → FactStatus → FactStatus → FactStatus → Art23IncidentResponseDutyOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 23 "1" "发生数据安全事件，有关主管部门应当依法启动应急预案，采取相应的应急处置措施，防止危害扩大，消除安全隐患，并及时向社会发布与公众有关的警示信息。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 23 "1" "发生数据安全事件，有关主管部门应当依法启动应急预案，采取相应的应急处置措施，防止危害扩大，消除安全隐患，并及时向社会发布与公众有关的警示信息。"
      methods := [.literal]
      conclusion := "发生数据安全事件，有关主管部门应当依法启动应急预案，采取应急处置措施，防止危害扩大，消除安全隐患，并及时向社会发布与公众有关的警示信息。事件发生且主管部门适格时义务成立；启动预案、应急处置、防止危害扩大并消除隐患、发布警示信息四项任一未履行时违反成立。"
      scopeNote := "本条为应急处置义务条款，主体是“有关主管部门”；具体负责部门依第6条等职权配置确定。“及时”的具体期限由裁量确定。"
@@ -122,7 +122,7 @@ theorem art23_incident_response_duty_violation_undetermined_iff (a b c d e f : F
 
 @[legal_model] def art24DataSecurityReview :
     LegalModel (FactStatus → FactStatus → FactStatus → Art24DataSecurityReviewOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 24 "1" "国家建立数据安全审查制度，对影响或者可能影响国家安全的数据处理活动进行国家安全审查。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 24 "1" "国家建立数据安全审查制度，对影响或者可能影响国家安全的数据处理活动进行国家安全审查。"
      methods := [.literal]
      conclusion := "国家建立数据安全审查制度，对影响或者可能影响国家安全的数据处理活动进行国家安全审查；活动属于数据处理并且影响或可能影响国家安全时，安全审查适用。"
      scopeNote := "本条为审查制度条款，仅确认审查适用的要件；审查的主体、程序与后果由相关制度另行规定。"
@@ -151,7 +151,7 @@ theorem art24_data_security_review_review_undetermined_iff (a b c : FactStatus) 
 
 @[legal_model] def art24ReviewDecisionFinality :
     LegalModel (FactStatus → Art24ReviewDecisionFinalityOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 24 "1" "依法作出的安全审查决定为最终决定。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 24 "1" "依法作出的安全审查决定为最终决定。"
      methods := [.literal]
      conclusion := "依法作出的安全审查决定为最终决定；依法作出的审查决定具有终局性。"
      scopeNote := "本条只确认终局性，不涉及审查决定的内容审查；决定依法作出为前提。"
@@ -180,7 +180,7 @@ theorem art24_review_decision_finality_finality_undetermined_iff (a : FactStatus
 
 @[legal_model] def art25DataExportControl :
     LegalModel (FactStatus → FactStatus → FactStatus → Art25DataExportControlOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 25 "1" "国家对与维护国家安全和利益、履行国际义务相关的属于管制物项的数据依法实施出口管制。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 25 "1" "国家对与维护国家安全和利益、履行国际义务相关的属于管制物项的数据依法实施出口管制。"
      methods := [.literal]
      conclusion := "国家对与维护国家安全和利益、履行国际义务相关的属于管制物项的数据依法实施出口管制；数据属于管制物项且与国家安全利益或国际义务相关时，出口管制适用。"
      scopeNote := "本条为出口管制条款；管制物项目录与许可程序由出口管制法等另行规定，本模型不判断具体管制措施。"
@@ -209,7 +209,7 @@ theorem art25_data_export_control_export_control_undetermined_iff (a b c : FactS
 
 @[legal_model] def art26ReciprocalMeasures :
     LegalModel (FactStatus → FactStatus → Art26ReciprocalMeasuresOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 26 "1" "任何国家或者地区在与数据和数据开发利用技术等有关的投资、贸易等方面对中华人民共和国采取歧视性的禁止、限制或者其他类似措施的，中华人民共和国可以根据实际情况对该国家或者地区对等采取措施。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 26 "1" "任何国家或者地区在与数据和数据开发利用技术等有关的投资、贸易等方面对中华人民共和国采取歧视性的禁止、限制或者其他类似措施的，中华人民共和国可以根据实际情况对该国家或者地区对等采取措施。"
      methods := [.literal]
      conclusion := "任何国家或者地区在与数据和数据开发利用技术等有关的投资、贸易等方面对我国采取歧视性的禁止、限制或者其他类似措施的，我国可以根据实际情况对该国家或者地区采取对等措施；歧视性措施与相关领域同时成立时，采取对等措施的授权成立。"
      scopeNote := "本条为授权条款；“根据实际情况”属裁量要件，不在模型中形式化为要件。是否实际采取对等措施由有权机关决定。"

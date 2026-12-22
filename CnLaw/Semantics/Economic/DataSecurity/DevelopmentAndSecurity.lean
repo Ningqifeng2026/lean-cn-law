@@ -18,7 +18,7 @@ open CnLaw CnLaw.Organization
 
 @[legal_model] def art13CoordinatedDevelopmentAndSecurity :
     LegalModel (FactStatus → FactStatus → Art13CoordinatedDevelopmentAndSecurityOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 13 "1" "国家统筹发展和安全，坚持以数据开发利用和产业发展促进数据安全，以数据安全保障数据开发利用和产业发展。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 13 "1" "国家统筹发展和安全，坚持以数据开发利用和产业发展促进数据安全，以数据安全保障数据开发利用和产业发展。"
      methods := [.literal]
      conclusion := "国家统筹发展和安全，坚持以数据开发利用和产业发展促进数据安全，以数据安全保障数据开发利用和产业发展；两个方向的政策要求同时成立时，统筹发展和安全的政策取向成立。"
      scopeNote := "本条为方针条款，不设行为义务和罚则；两个方向均成立才构成完整的“统筹”，任一方向被否定则政策要求被否定。"
@@ -47,7 +47,7 @@ theorem art13_coordinated_development_and_security_coordinated_policy_undetermin
 
 @[legal_model] def art14BigDataStrategy :
     LegalModel (FactStatus → FactStatus → FactStatus → Art14BigDataStrategyOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 14 "1" "国家实施大数据战略，推进数据基础设施建设，鼓励和支持数据在各行业、各领域的创新应用。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 14 "1" "国家实施大数据战略，推进数据基础设施建设，鼓励和支持数据在各行业、各领域的创新应用。"
      methods := [.literal]
      conclusion := "国家实施大数据战略，推进数据基础设施建设，鼓励和支持数据在各行业、各领域的创新应用；属于三项措施之一即落入本条国家战略与促进措施范围。"
      scopeNote := "本条为政策促进条款，不设罚则；只用来识别国家促进措施的范围。"
@@ -78,7 +78,7 @@ theorem art14_big_data_strategy_strategy_scope_undetermined_iff (a b c : FactSta
 
 @[legal_model] def art14DigitalEconomyPlanningDuty :
     LegalModel (FactStatus → FactStatus → FactStatus → FactStatus → Art14DigitalEconomyPlanningDutyOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 14 "2" "省级以上人民政府应当将数字经济发展纳入本级国民经济和社会发展规划，并根据需要制定数字经济发展规划。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 14 "2" "省级以上人民政府应当将数字经济发展纳入本级国民经济和社会发展规划，并根据需要制定数字经济发展规划。"
      methods := [.literal]
      conclusion := "省级以上人民政府应当将数字经济发展纳入本级国民经济和社会发展规划，并根据需要制定数字经济发展规划。属于省级以上政府时义务成立；未纳入规划，或确有需要却未制定规划时，违反成立。"
      scopeNote := "本条为政府规划义务条款；“根据需要”为裁量要件：只能在“确有需要”成立且未制定时认定违反，需要性未定时不认定违反。"
@@ -122,7 +122,7 @@ theorem art14_digital_economy_planning_duty_violation_undetermined_iff (a b c d 
 
 @[legal_model] def art15SmartPublicServiceSupport :
     LegalModel (FactStatus → Art15SmartPublicServiceSupportOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 15 "1" "国家支持开发利用数据提升公共服务的智能化水平。提供智能化公共服务，应当充分考虑老年人、残疾人的需求，避免对老年人、残疾人的日常生活造成障碍。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 15 "1" "国家支持开发利用数据提升公共服务的智能化水平。提供智能化公共服务，应当充分考虑老年人、残疾人的需求，避免对老年人、残疾人的日常生活造成障碍。"
      methods := [.literal]
      conclusion := "国家支持开发利用数据提升公共服务的智能化水平；该活动属于国家支持范围。"
      scopeNote := "本条为政策支持条款，不设罚则。"
@@ -153,7 +153,7 @@ theorem art15_smart_public_service_support_support_scope_undetermined_iff (a : F
 
 @[legal_model] def art15AccessibilityDuty :
     LegalModel (FactStatus → FactStatus → FactStatus → Art15AccessibilityDutyOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 15 "1" "提供智能化公共服务，应当充分考虑老年人、残疾人的需求，避免对老年人、残疾人的日常生活造成障碍。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 15 "1" "提供智能化公共服务，应当充分考虑老年人、残疾人的需求，避免对老年人、残疾人的日常生活造成障碍。"
      methods := [.literal]
      conclusion := "提供智能化公共服务，应当充分考虑老年人、残疾人的需求，避免对老年人、残疾人的日常生活造成障碍。提供智能化公共服务时义务成立；未充分考虑或未避免障碍的，违反成立。"
      scopeNote := "本条为无障碍义务条款，不设独立罚则；义务主体为提供智能化公共服务的组织。"
@@ -197,7 +197,7 @@ theorem art15_accessibility_duty_violation_undetermined_iff (a b c : FactStatus)
 
 @[legal_model] def art16TechnologyInnovationSupport :
     LegalModel (FactStatus → FactStatus → FactStatus → Art16TechnologyInnovationSupportOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 16 "1" "国家支持数据开发利用和数据安全技术研究，鼓励数据开发利用和数据安全等领域的技术推广和商业创新，培育、发展数据开发利用和数据安全产品、产业体系。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 16 "1" "国家支持数据开发利用和数据安全技术研究，鼓励数据开发利用和数据安全等领域的技术推广和商业创新，培育、发展数据开发利用和数据安全产品、产业体系。"
      methods := [.literal]
      conclusion := "国家支持数据开发利用和数据安全技术研究，鼓励技术推广和商业创新，培育、发展产品、产业体系；属于三项之一即落入国家支持范围。"
      scopeNote := "本条为国家支持与鼓励条款，不设罚则。"
@@ -226,7 +226,7 @@ theorem art16_technology_innovation_support_support_scope_undetermined_iff (a b 
 
 @[legal_model] def art17StandardsSystemPromotion :
     LegalModel (FactStatus → FactStatus → Art17StandardsSystemPromotionOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 17 "1" "国家推进数据开发利用技术和数据安全标准体系建设。国务院标准化行政主管部门和国务院有关部门根据各自的职责，组织制定并适时修订有关数据开发利用技术、产品和数据安全相关标准。国家支持企业、社会团体和教育、科研机构等参与标准制定。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 17 "1" "国家推进数据开发利用技术和数据安全标准体系建设。国务院标准化行政主管部门和国务院有关部门根据各自的职责，组织制定并适时修订有关数据开发利用技术、产品和数据安全相关标准。国家支持企业、社会团体和教育、科研机构等参与标准制定。"
      methods := [.literal]
      conclusion := "国家推进数据开发利用技术和数据安全标准体系建设；属于两个标准体系建设之一即落入本条范围。"
      scopeNote := "本条为政策推进条款；不设罚则。"
@@ -257,7 +257,7 @@ theorem art17_standards_system_promotion_standards_system_undetermined_iff (a b 
 
 @[legal_model] def art17StandardsFormulationDuty :
     LegalModel (FactStatus → FactStatus → FactStatus → FactStatus → Art17StandardsFormulationDutyOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 17 "1" "国务院标准化行政主管部门和国务院有关部门根据各自的职责，组织制定并适时修订有关数据开发利用技术、产品和数据安全相关标准。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 17 "1" "国务院标准化行政主管部门和国务院有关部门根据各自的职责，组织制定并适时修订有关数据开发利用技术、产品和数据安全相关标准。"
      methods := [.literal]
      conclusion := "国务院标准化行政主管部门和国务院有关部门根据各自的职责，组织制定并适时修订有关数据开发利用技术、产品和数据安全相关标准；主体与职责范围同时成立时义务成立，未组织制定或未适时修订时违反成立。"
      scopeNote := "本条为部门职责条款，不设直接罚则。"
@@ -301,7 +301,7 @@ theorem art17_standards_formulation_duty_violation_undetermined_iff (a b c d : F
 
 @[legal_model] def art17StandardsParticipationSupport :
     LegalModel (FactStatus → FactStatus → FactStatus → Art17StandardsParticipationSupportOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 17 "1" "国家支持企业、社会团体和教育、科研机构等参与标准制定。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 17 "1" "国家支持企业、社会团体和教育、科研机构等参与标准制定。"
      methods := [.literal]
      conclusion := "国家支持企业、社会团体和教育、科研机构等参与标准制定；属于三类主体之一参与标准制定的即受本条支持。"
      scopeNote := "本条为支持参与条款，不设罚则。"
@@ -330,7 +330,7 @@ theorem art17_standards_participation_support_participation_support_undetermined
 
 @[legal_model] def art18AssessmentServicePromotion :
     LegalModel (FactStatus → FactStatus → Art18AssessmentServicePromotionOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 18 "1" "国家促进数据安全检测评估、认证等服务的发展，支持数据安全检测评估、认证等专业机构依法开展服务活动。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 18 "1" "国家促进数据安全检测评估、认证等服务的发展，支持数据安全检测评估、认证等专业机构依法开展服务活动。"
      methods := [.literal]
      conclusion := "国家促进数据安全检测评估、认证等服务的发展，支持专业机构依法开展服务活动；属于两类促进之一即落入本条范围。"
      scopeNote := "本条为服务促进条款，不设罚则。"
@@ -359,7 +359,7 @@ theorem art18_assessment_service_promotion_support_scope_undetermined_iff (a b :
 
 @[legal_model] def art18RiskCollaborationSupport :
     LegalModel (FactStatus → FactStatus → Art18RiskCollaborationSupportOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 18 "2" "国家支持有关部门、行业组织、企业、教育和科研机构、有关专业机构等在数据安全风险评估、防范、处置等方面开展协作。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 18 "2" "国家支持有关部门、行业组织、企业、教育和科研机构、有关专业机构等在数据安全风险评估、防范、处置等方面开展协作。"
      methods := [.literal]
      conclusion := "国家支持有关部门、行业组织、企业、教育和科研机构、有关专业机构等在数据安全风险评估、防范、处置等方面开展协作；多方参与与风险协作同时成立时受本条支持。"
      scopeNote := "本条为支持协作条款，不设罚则；参与主体为开放性示例。"
@@ -388,7 +388,7 @@ theorem art18_risk_collaboration_support_collaboration_support_undetermined_iff 
 
 @[legal_model] def art19DataTradingGovernance :
     LegalModel (FactStatus → FactStatus → FactStatus → Art19DataTradingGovernanceOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 19 "1" "国家建立健全数据交易管理制度，规范数据交易行为，培育数据交易市场。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 19 "1" "国家建立健全数据交易管理制度，规范数据交易行为，培育数据交易市场。"
      methods := [.literal]
      conclusion := "国家建立健全数据交易管理制度，规范数据交易行为，培育数据交易市场；属于三项之一即落入本条数据交易治理范围。"
      scopeNote := "本条为制度政策条款，不设罚则；数据交易的具体规则由有关法律、行政法规规定。"
@@ -417,7 +417,7 @@ theorem art19_data_trading_governance_trading_governance_undetermined_iff (a b c
 
 @[legal_model] def art20EducationAndTalentSupport :
     LegalModel (FactStatus → FactStatus → FactStatus → Art20EducationAndTalentSupportOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 20 "1" "国家支持教育、科研机构和企业等开展数据开发利用技术和数据安全相关教育和培训，采取多种方式培养数据开发利用技术和数据安全专业人才，促进人才交流。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 20 "1" "国家支持教育、科研机构和企业等开展数据开发利用技术和数据安全相关教育和培训，采取多种方式培养数据开发利用技术和数据安全专业人才，促进人才交流。"
      methods := [.literal]
      conclusion := "国家支持教育、科研机构和企业等开展数据开发利用技术和数据安全相关教育和培训，培养专业人才，促进人才交流；属于三项之一即落入国家支持范围。"
      scopeNote := "本条为国家支持条款，不设罚则。"

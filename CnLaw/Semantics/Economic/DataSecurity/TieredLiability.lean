@@ -40,10 +40,10 @@ attribute [legal_auxiliary "法律未把'一般数据'列为独立法定类别�
 /-- 第21条第1款原文在分类分级保护制度下明列重要数据；核心数据见第21条第2款。
 `statutoryDataTiers` 只列原文明列的两类，`classificationTiers` 另以0/1/2编码三档。 -/
 @[legal_model] def statutoryDataTiers : LegalModel (List DataTier) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 21 "1"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 21 "1"
         "国家建立数据分类分级保护制度，根据数据在经济社会发展中的重要程度，以及一旦遭到篡改、破坏、泄露或者非法获取、非法利用，对国家安全、公共利益或者个人、组织合法权益造成的危害程度，对数据实行分类分级保护。国家数据安全工作协调机制统筹协调有关部门制定重要数据目录，加强对重要数据的保护。"
      methods := [.literal]
-     supporting := [⟨.inEdition ⟨"cn_05_061", "2021-09-01"⟩ 21 "2"
+     supporting := [⟨.inEdition ⟨"cn_05_061", "2021-06-10"⟩ 21 "2"
         "关系国家安全、国民经济命脉、重要民生、重大公共利益等数据属于国家核心数据，实行更加严格的管理制度。",
         .relatedProvision, "第21条第2款明列国家核心数据。"⟩]
      conclusion := "原文明列重要数据与国家核心数据；'一般数据'不是原文明列类别，仅作剩余数据的技术编码。"
@@ -56,7 +56,7 @@ attribute [legal_auxiliary "法律未把'一般数据'列为独立法定类别�
 
 /-- 第21条第1款：分类分级的根据。三档在本模型中依次编码为一般、重要、核心。 -/
 @[legal_model] def classificationTiers : LegalModel (DataTier → Nat) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 21 "1"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 21 "1"
         "国家建立数据分类分级保护制度，根据数据在经济社会发展中的重要程度，以及一旦遭到篡改、破坏、泄露或者非法获取、非法利用，对国家安全、公共利益或者个人、组织合法权益造成的危害程度，对数据实行分类分级保护。国家数据安全工作协调机制统筹协调有关部门制定重要数据目录，加强对重要数据的保护。"
      methods := [.literal]
      conclusion := "数据分类分级以数据在经济社会发展中的重要程度和遭到篡改、破坏、泄露或者非法获取、非法利用后的危害程度为根据；一般、重要、核心三档在本模型中依次编码为0、1、2。"
@@ -73,7 +73,7 @@ theorem classificationTiers_order (a b : DataTier) :
 
 /-- 第21条第2款：只有核心数据实行更加严格的管理制度。 -/
 @[legal_model] def coreDataRegime : LegalModel (DataTier → Bool) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 21 "2"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 21 "2"
         "关系国家安全、国民经济命脉、重要民生、重大公共利益等数据属于国家核心数据，实行更加严格的管理制度。"
      methods := [.literal]
      conclusion := "属于国家核心数据的，实行更加严格的管理制度；一般数据和重要数据不适用本款特别管理制度。"
@@ -95,7 +95,7 @@ theorem coreDataRegime_iff (t : DataTier) :
 
 /-- 第27条第2款：主体限于"重要数据的处理者"；以所处理的数据是否列入重要数据目录为识别事实。 -/
 @[legal_model] def importantDataScope : LegalModel (DataProfile → Bool) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 27 "2"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 27 "2"
         "重要数据的处理者应当明确数据安全负责人和管理机构，落实数据安全保护责任。"
      methods := [.literal]
      conclusion := "明确数据安全负责人和管理机构、落实数据安全保护责任的主体限于重要数据的处理者；按第21条第1款、第3款，以所处理的数据已列入重要数据目录为识别依据。"
@@ -128,7 +128,7 @@ theorem importantDataScope_four_profiles :
 
 /-- 第29条第1款：风险监测、补救、处置、告知与报告义务不按数据类别设限。 -/
 @[legal_model] def riskMonitoringScope : LegalModel (DataProfile → Bool) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 29 "1"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 29 "1"
         "开展数据处理活动应当加强风险监测，发现数据安全缺陷、漏洞等风险时，应当立即采取补救措施；发生数据安全事件时，应当立即采取处置措施，按照规定及时告知用户并向有关主管部门报告。"
      methods := [.literal]
      conclusion := "凡开展数据处理活动，无论其属于一般数据、重要数据还是核心数据，均适用风险监测、补救、处置、告知与报告义务。"
@@ -141,7 +141,7 @@ theorem riskMonitoring_appliesToAll (p : DataProfile) :
 
 /-- 第30条第1款：定期风险评估与报送报告的主体同样限于重要数据的处理者。 -/
 @[legal_model] def riskAssessmentScope : LegalModel (DataProfile → Bool) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 30 "1"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 30 "1"
         "重要数据的处理者应当按照规定对其数据处理活动定期开展风险评估，并向有关主管部门报送风险评估报告。"
      methods := [.literal]
      conclusion := "定期开展风险评估并报送报告的义务主体限于重要数据的处理者，以所处理的数据已列入重要数据目录为识别依据。"
@@ -172,7 +172,7 @@ theorem riskAssessmentScope_four_profiles :
   deriving DecidableEq, Repr
 
 @[legal_model] def exportRouteClasses : LegalModel (List ExportRoute) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 31 "1"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 31 "1"
         "关键信息基础设施的运营者在中华人民共和国境内运营中收集和产生的重要数据的出境安全管理，适用《中华人民共和国网络安全法》的规定；其他数据处理者在中华人民共和国境内运营中收集和产生的重要数据的出境安全管理办法，由国家网信部门会同国务院有关部门制定。"
      methods := [.literal]
      conclusion := "第31条第1款按处理者是否为关键信息基础设施运营者，把重要数据出境安全管理分为适用《中华人民共和国网络安全法》与适用国家网信部门会同国务院有关部门制定的办法两条路径。"
@@ -185,7 +185,7 @@ theorem riskAssessmentScope_four_profiles :
                 ("其他数据处理者", [.otherProcessingMeasures])] }
 
 @[legal_model] def importantExportRoute : LegalModel (Bool → ExportRoute) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 31 "1"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 31 "1"
         "关键信息基础设施的运营者在中华人民共和国境内运营中收集和产生的重要数据的出境安全管理，适用《中华人民共和国网络安全法》的规定；其他数据处理者在中华人民共和国境内运营中收集和产生的重要数据的出境安全管理办法，由国家网信部门会同国务院有关部门制定。"
      methods := [.literal]
      conclusion := "关键信息基础设施运营者的重要数据出境安全管理适用《网络安全法》；其他数据处理者的重要数据出境安全管理办法由国家网信部门会同国务院有关部门制定。"
@@ -248,7 +248,7 @@ def exportSeriousBand : SanctionBand :=
 /-- 第45条第1款：前提是已确认不履行第27、29、30条之一的数据安全保护义务；
 输入为是否"拒不改正或者造成大量数据泄露等严重后果"。 -/
 @[legal_model] def art45GeneralPenalty : LegalModel (FactStatus → Option SanctionBand) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 45 "1"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 45 "1"
         "开展数据处理活动的组织、个人不履行本法第二十七条、第二十九条、第三十条规定的数据安全保护义务的，由有关主管部门责令改正，给予警告，可以并处五万元以上五十万元以下罚款，对直接负责的主管人员和其他直接责任人员可以处一万元以上十万元以下罚款；拒不改正或者造成大量数据泄露等严重后果的，处五十万元以上二百万元以下罚款，并可以责令暂停相关业务、停业整顿、吊销相关业务许可证或者吊销营业执照，对直接负责的主管人员和其他直接责任人员处五万元以上二十万元以下罚款。"
      methods := [.literal]
      conclusion := "已确认不履行第27、29、30条之一的数据安全保护义务时：明确否定拒不改正或造成大量数据泄露等严重后果的，适用基准档，对单位可并处5万至50万元、对直接责任人员可处1万至10万元；明确确认该等事实的，适用加重档，对单位处50万至200万元、对直接责任人员处5万至20万元；该事实未确认时不出档。"
@@ -292,7 +292,7 @@ theorem art45General_aggravated_literal :
 两个要件同时确认才适用；本款未规定对直接责任人员的罚款。 -/
 @[legal_model] def art45CorePenalty :
     LegalModel (FactStatus → FactStatus → Option SanctionBand) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 45 "2"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 45 "2"
         "违反国家核心数据管理制度，危害国家主权、安全和发展利益的，由有关主管部门处二百万元以上一千万元以下罚款，并根据情况责令暂停相关业务、停业整顿、吊销相关业务许可证或者吊销营业执照；构成犯罪的，依法追究刑事责任。"
      methods := [.literal]
      conclusion := "同时确认违反国家核心数据管理制度、危害国家主权、安全和发展利益的，对单位处200万至1000万元罚款；本款未规定对直接责任人员的罚款，只规定构成犯罪的依法追究刑事责任。"
@@ -330,7 +330,7 @@ theorem art45Core_literal :
 
 /-- 第46条：违反第31条向境外提供重要数据；输入为"情节严重"是否确认。 -/
 @[legal_model] def art46ExportPenalty : LegalModel (FactStatus → Option SanctionBand) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 46 "1"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 46 "1"
         "违反本法第三十一条规定，向境外提供重要数据的，由有关主管部门责令改正，给予警告，可以并处十万元以上一百万元以下罚款，对直接负责的主管人员和其他直接责任人员可以处一万元以上十万元以下罚款；情节严重的，处一百万元以上一千万元以下罚款，并可以责令暂停相关业务、停业整顿、吊销相关业务许可证或者吊销营业执照，对直接负责的主管人员和其他直接责任人员处十万元以上一百万元以下罚款。"
      methods := [.literal]
      conclusion := "已确认违反第31条向境外提供重要数据时：明确否定情节严重的，适用基准档，对单位可并处10万至100万元、对直接责任人员可处1万至10万元；明确确认情节严重的，适用加重档，对单位处100万至1000万元、对直接责任人员处10万至100万元；情节严重未确认时不出档。"

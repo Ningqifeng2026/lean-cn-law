@@ -20,7 +20,7 @@ open CnLaw CnLaw.Organization
 
 @[legal_model] def art1LegislativePurpose :
     LegalModel (FactStatus → FactStatus → FactStatus → FactStatus → FactStatus → Art1LegislativePurposeOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 1 "1" "为了规范数据处理活动，保障数据安全，促进数据开发利用，保护个人、组织的合法权益，维护国家主权、安全和发展利益，制定本法。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 1 "1" "为了规范数据处理活动，保障数据安全，促进数据开发利用，保护个人、组织的合法权益，维护国家主权、安全和发展利益，制定本法。"
      methods := [.literal]
      conclusion := "第一条五项立法目的并列：规范数据处理活动、保障数据安全、促进数据开发利用、保护个人组织的合法权益、维护国家主权安全和发展利益。任一目的成立即认定该措施落入第一条立法目的的射程；五项全部否定才否定。"
      scopeNote := "本条为目的条款，不单独设定行为义务或罚则；本模型仅用于识别规则解释所服务的目的射程，不对具体行为的合法性作判断。"
@@ -49,7 +49,7 @@ theorem art1_legislative_purpose_legislative_purpose_undetermined_iff (a b c d e
 
 @[legal_model] def art2TerritorialApplication :
     LegalModel (FactStatus → FactStatus → FactStatus → Art2TerritorialApplicationOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 2 "1" "在中华人民共和国境内开展数据处理活动及其安全监管，适用本法。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 2 "1" "在中华人民共和国境内开展数据处理活动及其安全监管，适用本法。"
      methods := [.literal]
      conclusion := "在中华人民共和国境内开展数据处理活动，或者对数据处理活动实施安全监管的，本法适用；境内与（数据处理活动或安全监管）同时成立时适用成立。"
      scopeNote := "仅确认属地适用范围，不判断具体行为是否合法或是否违反其他法律。"
@@ -78,7 +78,7 @@ theorem art2_territorial_application_law_applies_undetermined_iff (a b c : FactS
 
 @[legal_model] def art2ExtraterritorialLiability :
     LegalModel (FactStatus → FactStatus → FactStatus → FactStatus → FactStatus → Art2ExtraterritorialLiabilityOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 2 "2" "在中华人民共和国境外开展数据处理活动，损害中华人民共和国国家安全、公共利益或者公民、组织合法权益的，依法追究法律责任。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 2 "2" "在中华人民共和国境外开展数据处理活动，损害中华人民共和国国家安全、公共利益或者公民、组织合法权益的，依法追究法律责任。"
      methods := [.literal]
      conclusion := "在境外开展数据处理活动，损害国家安全、公共利益或公民、组织合法权益之一的，依法追究法律责任；地点、活动与法益损害三类要件同时成立时责任成立。"
      scopeNote := "仅确认域外适用与责任成立的要件；具体责任种类与幅度由其他相关法律确定。"
@@ -107,7 +107,7 @@ theorem art2_extraterritorial_liability_liability_applies_undetermined_iff (a b 
 
 @[legal_model] def art3DataDefinition :
     LegalModel (FactStatus → FactStatus → Art3DataDefinitionOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 3 "1" "本法所称数据，是指任何以电子或者其他方式对信息的记录。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 3 "1" "本法所称数据，是指任何以电子或者其他方式对信息的记录。"
      methods := [.literal]
      conclusion := "本法所称数据，是任何以电子或者其他方式对信息的记录；两类记录方式任一成立即构成数据。"
      scopeNote := "仅为定义条款的构成要件；不涉及数据权属或合法性评价。"
@@ -136,7 +136,7 @@ theorem art3_data_definition_qualifies_as_data_undetermined_iff (a b : FactStatu
 
 @[legal_model] def art3DataProcessingScope :
     LegalModel (FactStatus → FactStatus → FactStatus → FactStatus → FactStatus → FactStatus → FactStatus → Art3DataProcessingScopeOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 3 "2" "数据处理，包括数据的收集、存储、使用、加工、传输、提供、公开等。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 3 "2" "数据处理，包括数据的收集、存储、使用、加工、传输、提供、公开等。"
      methods := [.literal]
      conclusion := "数据处理包括数据的收集、存储、使用、加工、传输、提供、公开等；七类明列行为任一成立即落入数据处理范围。"
      scopeNote := "本条为开放式列举（等）；未列为明列行为但同质的活动，由外部事实补充认定，本模型只对七类明列行为给出机器可核的判定。"
@@ -165,7 +165,7 @@ theorem art3_data_processing_scope_processing_scope_undetermined_iff (a b c d e 
 
 @[legal_model] def art3DataSecurityDefinition :
     LegalModel (FactStatus → FactStatus → FactStatus → FactStatus → Art3DataSecurityDefinitionOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 3 "3" "数据安全，是指通过采取必要措施，确保数据处于有效保护和合法利用的状态，以及具备保障持续安全状态的能力。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 3 "3" "数据安全，是指通过采取必要措施，确保数据处于有效保护和合法利用的状态，以及具备保障持续安全状态的能力。"
      methods := [.literal]
      conclusion := "数据安全是指通过采取必要措施，确保数据处于有效保护和合法利用的状态，以及具备保障持续安全状态的能力；四项要件同时成立时数据安全成立。"
      scopeNote := "本条为定义条款；“以及”读为并列要件（有效保护、合法利用与持续保障能力均需具备），不读为选择关系。"
@@ -196,7 +196,7 @@ theorem art3_data_security_definition_data_security_undetermined_iff (a b c d : 
 
 @[legal_model] def art4GovernanceDuty :
     LegalModel (FactStatus → FactStatus → FactStatus → FactStatus → Art4GovernanceDutyOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 4 "1" "维护数据安全，应当坚持总体国家安全观，建立健全数据安全治理体系，提高数据安全保障能力。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 4 "1" "维护数据安全，应当坚持总体国家安全观，建立健全数据安全治理体系，提高数据安全保障能力。"
      methods := [.literal]
      conclusion := "维护数据安全应当坚持总体国家安全观、建立健全数据安全治理体系、提高数据安全保障能力。维护数据安全的活动发生时义务成立；三项要求任一未履行（或未明确履行）时违反成立；义务不成立时违反不成立。"
      scopeNote := "本条为原则性义务条款，不含具体罚则；违反的后果由本法及其他法律按相应规则处理。"
@@ -240,7 +240,7 @@ theorem art4_governance_duty_violation_undetermined_iff (a b c d : FactStatus) :
 
 @[legal_model] def art5CentralLeadershipMandate :
     LegalModel (FactStatus → FactStatus → FactStatus → FactStatus → Art5CentralLeadershipMandateOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 5 "1" "中央国家安全领导机构负责国家数据安全工作的决策和议事协调，研究制定、指导实施国家数据安全战略和有关重大方针政策，统筹协调国家数据安全的重大事项和重要工作，建立国家数据安全工作协调机制。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 5 "1" "中央国家安全领导机构负责国家数据安全工作的决策和议事协调，研究制定、指导实施国家数据安全战略和有关重大方针政策，统筹协调国家数据安全的重大事项和重要工作，建立国家数据安全工作协调机制。"
      methods := [.literal]
      conclusion := "中央国家安全领导机构负责国家数据安全工作的决策和议事协调，研究制定、指导实施国家数据安全战略和有关重大方针政策，统筹协调重大事项和重要工作，建立国家数据安全工作协调机制；属于四项职责之一即落入本条职责范围。"
      scopeNote := "本条为职责配置条款，只判定事项是否属于中央国家安全领导机构的法定职责射程，不创设针对个人的义务。"
@@ -269,7 +269,7 @@ theorem art5_central_leadership_mandate_mandate_undetermined_iff (a b c d : Fact
 
 @[legal_model] def art6RegionalDepartmentResponsibility :
     LegalModel (FactStatus → FactStatus → Art6RegionalDepartmentResponsibilityOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 6 "1" "各地区、各部门对本地区、本部门工作中收集和产生的数据及数据安全负责。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 6 "1" "各地区、各部门对本地区、本部门工作中收集和产生的数据及数据安全负责。"
      methods := [.literal]
      conclusion := "各地区、各部门对本地区、本部门工作中收集和产生的数据及数据安全负责；数据属于该地区、该部门工作中收集、产生时，属地主体的数据安全责任成立。"
      scopeNote := "本条为责任主体配置条款，不设定行为罚则；责任的具体承担方式依职权范围及有关规定。"
@@ -298,7 +298,7 @@ theorem art6_regional_department_responsibility_responsibility_undetermined_iff 
 
 @[legal_model] def art6SectorRegulatorResponsibility :
     LegalModel (FactStatus → FactStatus → Art6SectorRegulatorResponsibilityOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 6 "2" "工业、电信、交通、金融、自然资源、卫生健康、教育、科技等主管部门承担本行业、本领域数据安全监管职责。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 6 "2" "工业、电信、交通、金融、自然资源、卫生健康、教育、科技等主管部门承担本行业、本领域数据安全监管职责。"
      methods := [.literal]
      conclusion := "工业、电信、交通、金融、自然资源、卫生健康、教育、科技等主管部门承担本行业、本领域数据安全监管职责；主体与行业领域同时成立时监管职责成立。"
      scopeNote := "本条为监管职责配置条款；“等主管部门”为开放式列举，未列举的同类行业主管部门由外部事实认定。"
@@ -327,7 +327,7 @@ theorem art6_sector_regulator_responsibility_regulatory_duty_undetermined_iff (a
 
 @[legal_model] def art6SecurityAuthorityResponsibility :
     LegalModel (FactStatus → FactStatus → FactStatus → Art6SecurityAuthorityResponsibilityOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 6 "3" "公安机关、国家安全机关等依照本法和有关法律、行政法规的规定，在各自职责范围内承担数据安全监管职责。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 6 "3" "公安机关、国家安全机关等依照本法和有关法律、行政法规的规定，在各自职责范围内承担数据安全监管职责。"
      methods := [.literal]
      conclusion := "公安机关、国家安全机关等依照本法和有关法律、行政法规的规定，在各自职责范围内承担数据安全监管职责；主体、职责范围与法定依据同时成立时监管职责成立。"
      scopeNote := "本条为监管职责配置条款，不取代第35条等具体职权的另行规定。"
@@ -356,7 +356,7 @@ theorem art6_security_authority_responsibility_regulatory_duty_undetermined_iff 
 
 @[legal_model] def art6CyberspaceDepartmentCoordination :
     LegalModel (FactStatus → FactStatus → FactStatus → Art6CyberspaceDepartmentCoordinationOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 6 "4" "国家网信部门依照本法和有关法律、行政法规的规定，负责统筹协调网络数据安全和相关监管工作。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 6 "4" "国家网信部门依照本法和有关法律、行政法规的规定，负责统筹协调网络数据安全和相关监管工作。"
      methods := [.literal]
      conclusion := "国家网信部门依照本法和有关法律、行政法规的规定，负责统筹协调网络数据安全和相关监管工作；主体、事项与法定依据同时成立时统筹协调职责成立。"
      scopeNote := "本条为职责配置条款；仅确认国家网信部门的统筹协调职责范围。"
@@ -385,7 +385,7 @@ theorem art6_cyberspace_department_coordination_coordination_duty_undetermined_i
 
 @[legal_model] def art7StateDataPolicy :
     LegalModel (FactStatus → FactStatus → FactStatus → FactStatus → Art7StateDataPolicyOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 7 "1" "国家保护个人、组织与数据有关的权益，鼓励数据依法合理有效利用，保障数据依法有序自由流动，促进以数据为关键要素的数字经济发展。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 7 "1" "国家保护个人、组织与数据有关的权益，鼓励数据依法合理有效利用，保障数据依法有序自由流动，促进以数据为关键要素的数字经济发展。"
      methods := [.literal]
      conclusion := "国家保护个人、组织与数据有关的权益，鼓励数据依法合理有效利用，保障数据依法有序自由流动，促进以数据为关键要素的数字经济发展；落入四项政策取向之一即属本条政策射程。"
      scopeNote := "本条为国家政策取向条款，不设行为义务和罚则；用于目的解释与体系定位。"
@@ -416,7 +416,7 @@ theorem art7_state_data_policy_policy_scope_undetermined_iff (a b c d : FactStat
 
 @[legal_model] def art8LawfulDataProcessingDuty :
     LegalModel (FactStatus → FactStatus → FactStatus → FactStatus → FactStatus → Art8LawfulDataProcessingDutyOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 8 "1" "开展数据处理活动，应当遵守法律、法规，尊重社会公德和伦理，遵守商业道德和职业道德，诚实守信，履行数据安全保护义务，承担社会责任，不得危害国家安全、公共利益，不得损害个人、组织的合法权益。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 8 "1" "开展数据处理活动，应当遵守法律、法规，尊重社会公德和伦理，遵守商业道德和职业道德，诚实守信，履行数据安全保护义务，承担社会责任，不得危害国家安全、公共利益，不得损害个人、组织的合法权益。"
      methods := [.literal]
      conclusion := "开展数据处理活动应当依照法律、法规，遵守社会公德和伦理、商业道德和职业道德，诚实守信，履行数据安全保护义务，承担社会责任，不得危害国家安全、公共利益，不得损害个人、组织的合法权益。开展数据处理活动时义务成立；合规、履约两项要求任一被否定，或两类法益损害任一成立时违反成立；义务不成立时违反不成立。"
      scopeNote := "本条为一般原则性义务条款；具体罚则见第六章及分则条文。条文中的“等”与弹性表述由外部事实认定，不在模型内细化。"
@@ -460,7 +460,7 @@ theorem art8_lawful_data_processing_duty_violation_undetermined_iff (a b c d e :
 
 @[legal_model] def art9AwarenessAndParticipationSupport :
     LegalModel (FactStatus → FactStatus → FactStatus → Art9AwarenessAndParticipationSupportOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 9 "1" "国家支持开展数据安全知识宣传普及，提高全社会的数据安全保护意识和水平，推动有关部门、行业组织、科研机构、企业、个人等共同参与数据安全保护工作，形成全社会共同维护数据安全和促进发展的良好环境。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 9 "1" "国家支持开展数据安全知识宣传普及，提高全社会的数据安全保护意识和水平，推动有关部门、行业组织、科研机构、企业、个人等共同参与数据安全保护工作，形成全社会共同维护数据安全和促进发展的良好环境。"
      methods := [.literal]
      conclusion := "国家支持开展数据安全知识宣传普及工作，提高全社会数据安全保护意识和水平，推动有关部门、行业组织、科研机构、企业、个人等共同参与数据安全保护工作；属于三项活动之一即落入国家支持范围。"
      scopeNote := "本条为国家支持条款，不设罚则；只判定活动是否落入国家支持的政策范围。"
@@ -491,7 +491,7 @@ theorem art9_awareness_and_participation_support_support_scope_undetermined_iff 
 
 @[legal_model] def art10IndustryOrganizationDuty :
     LegalModel (FactStatus → FactStatus → FactStatus → FactStatus → FactStatus → Art10IndustryOrganizationDutyOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 10 "1" "相关行业组织按照章程，依法制定数据安全行为规范和团体标准，加强行业自律，指导会员加强数据安全保护，提高数据安全保护水平，促进行业健康发展。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 10 "1" "相关行业组织按照章程，依法制定数据安全行为规范和团体标准，加强行业自律，指导会员加强数据安全保护，提高数据安全保护水平，促进行业健康发展。"
      methods := [.literal]
      conclusion := "相关行业组织按照章程，依法制定数据安全行为规范和团体标准，加强行业自律，指导会员加强数据安全保护，提高数据安全保护水平。行业组织按章程活动时义务成立；制定规范标准、行业自律、指导会员三项要求任一未履行时违反成立。"
      scopeNote := "本条为行业组织自律义务条款，不含直接罚则；违反者由行业管理或其他规范处理。"
@@ -535,7 +535,7 @@ theorem art10_industry_organization_duty_violation_undetermined_iff (a b c d e :
 
 @[legal_model] def art11InternationalCooperation :
     LegalModel (FactStatus → FactStatus → FactStatus → FactStatus → Art11InternationalCooperationOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 11 "1" "国家积极开展数据安全治理、数据开发利用等领域的国际交流与合作，参与数据安全相关国际规则和标准的制定，促进数据跨境安全、自由流动。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 11 "1" "国家积极开展数据安全治理、数据开发利用等领域的国际交流与合作，参与数据安全相关国际规则和标准的制定，促进数据跨境安全、自由流动。"
      methods := [.literal]
      conclusion := "国家积极开展数据安全治理、数据开发利用等领域的国际交流与合作，参与数据安全相关国际规则和标准的制定，促进数据安全跨境流动；属于四项国际合作事项之一即落入本条范围。"
      scopeNote := "本条为国家对外合作政策条款，不设罚则。"
@@ -564,7 +564,7 @@ theorem art11_international_cooperation_cooperation_scope_undetermined_iff (a b 
 
 @[legal_model] def art12ComplaintReportingRight :
     LegalModel (FactStatus → FactStatus → FactStatus → Art12ComplaintReportingRightOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 12 "1" "任何个人、组织都有权对违反本法规定的行为向有关主管部门投诉、举报。收到投诉、举报的部门应当及时依法处理。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 12 "1" "任何个人、组织都有权对违反本法规定的行为向有关主管部门投诉、举报。收到投诉、举报的部门应当及时依法处理。"
      methods := [.literal]
      conclusion := "任何个人、组织都有权对违反本法规定的行为向有关主管部门投诉、举报；主体、行为违法性与向主管部门投诉举报三项要件同时成立时权利成立。"
      scopeNote := "本条为权利赋予条款，只确认投诉举报权的成立要件，不判断投诉处理结果。"
@@ -595,7 +595,7 @@ theorem art12_complaint_reporting_right_right_undetermined_iff (a b c : FactStat
 
 @[legal_model] def art12ComplaintHandlingDuty :
     LegalModel (FactStatus → FactStatus → Art12ComplaintHandlingDutyOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 12 "1" "任何个人、组织都有权对违反本法规定的行为向有关主管部门投诉、举报。收到投诉、举报的部门应当及时依法处理。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 12 "1" "任何个人、组织都有权对违反本法规定的行为向有关主管部门投诉、举报。收到投诉、举报的部门应当及时依法处理。"
      methods := [.literal]
      conclusion := "收到投诉、举报的部门应当及时依法处理；收到投诉、举报时处理义务成立；未及时依法处理的，违反成立。"
      scopeNote := "本条为受理部门处理义务条款；“及时”的具体期限由其他规定或裁量确定，模型只判断是否明确未依法及时处理。"
@@ -641,7 +641,7 @@ theorem art12_complaint_handling_duty_violation_undetermined_iff (a b : FactStat
 
 @[legal_model] def art12ReporterConfidentialityDuty :
     LegalModel (FactStatus → FactStatus → FactStatus → Art12ReporterConfidentialityDutyOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 12 "2" "有关主管部门应当对投诉、举报人的相关信息予以保密，保护投诉、举报人的合法权益。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 12 "2" "有关主管部门应当对投诉、举报人的相关信息予以保密，保护投诉、举报人的合法权益。"
      methods := [.literal]
      conclusion := "有关主管部门应当对投诉、举报人的相关信息予以保密，保护投诉、举报人的合法权益；主管部门掌握投诉、举报人信息时义务成立；未予保密或未保护其合法权益的，违反成立。"
      scopeNote := "本条为投诉举报人信息保护的义务条款，不设独立罚则。"

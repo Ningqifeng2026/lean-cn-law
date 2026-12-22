@@ -27,7 +27,7 @@ open CnLaw CnLaw.Organization
 
 @[legal_model] def art27SecurityManagementDuty :
     LegalModel (FactStatus → FactStatus → FactStatus → FactStatus → Art27SecurityManagementOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 27 "1"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 27 "1"
         "开展数据处理活动应当依照法律、法规的规定，建立健全全流程数据安全管理制度，组织开展数据安全教育培训，采取相应的技术措施和其他必要措施，保障数据安全。"
      methods := [.literal]
      conclusion := "开展数据处理活动（`carriesOutDataProcessing`）时，建立健全全流程数据安全管理制度（`establishedFullProcessSystem`）、组织开展数据安全教育培训（`organizedSecurityTraining`）并采取相应技术措施和其他必要措施（`tookTechnicalAndOtherMeasures`）的义务（`dutyApplies`）成立；义务成立而上述三项中任一项未履行的，违反（`violated`）成立；义务成立而三项均未明确否定且至少一项未定的，未定；未开展数据处理活动的，本模型不设该义务。"
@@ -88,7 +88,7 @@ theorem art27_security_management_violation_undetermined_iff (a b c d : FactStat
 
 @[legal_model] def art29RiskRemediationDuty :
     LegalModel (FactStatus → FactStatus → Art29RiskRemediationOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 29 "1"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 29 "1"
         "开展数据处理活动应当加强风险监测，发现数据安全缺陷、漏洞等风险时，应当立即采取补救措施；发生数据安全事件时，应当立即采取处置措施，按照规定及时告知用户并向有关主管部门报告。"
      methods := [.literal]
      conclusion := "发现数据安全缺陷、漏洞等风险（`riskDiscovered`）时，立即采取补救措施（`immediateRemediation`）的义务（`dutyApplies`）成立；义务成立而未立即采取补救措施的，违反（`violated`）成立；义务成立而补救措施情况未定的，未定。"
@@ -144,7 +144,7 @@ theorem art29_risk_remediation_violation_undetermined_iff (a b : FactStatus) :
 
 @[legal_model] def art29IncidentHandlingAndReportingDuty :
     LegalModel (FactStatus → FactStatus → FactStatus → FactStatus → Art29IncidentReportOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 29 "1"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 29 "1"
         "发生数据安全事件时，应当立即采取处置措施，按照规定及时告知用户并向有关主管部门报告。"
      methods := [.literal]
      conclusion := "发生数据安全事件（`incidentOccurred`）时，立即采取处置措施（`immediateHandling`）、按照规定及时告知用户（`timelyUserNotice`）并向有关主管部门报告（`reportedToAuthority`）的义务（`dutyApplies`）成立；义务成立而上述三项中任一项未履行的，违反（`violated`）成立；义务成立而三项均未明确否定且至少一项未定的，未定；未发生数据安全事件的，本模型不设该义务。"
@@ -205,7 +205,7 @@ theorem art29_incident_violation_undetermined_iff (a b c d : FactStatus) :
 
 @[legal_model] def art30RiskAssessmentDuty :
     LegalModel (FactStatus → FactStatus → FactStatus → Art30RiskAssessmentOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 30 "1"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 30 "1"
         "重要数据的处理者应当按照规定对其数据处理活动定期开展风险评估，并向有关主管部门报送风险评估报告。"
      methods := [.literal]
      conclusion := "作为重要数据的处理者（`isImportantDataProcessor`）时，按照规定定期开展风险评估（`conductedPeriodicAssessment`）并向有关主管部门报送风险评估报告（`submittedAssessmentReport`）的义务（`dutyApplies`）成立；义务成立而上述两项中任一项未履行的，违反（`violated`）成立；义务成立而两项均未明确否定且至少一项未定的，未定；非重要数据处理者的，本模型不设该义务。"
@@ -258,7 +258,7 @@ theorem art30_risk_assessment_violation_undetermined_iff (a b c : FactStatus) :
 /-- 第32条第1款：任何组织、个人收集数据，应当采取合法、正当的方式，不得窃取或者以其他非法方式获取数据。 -/
 @[legal_model] def art32UnlawfulCollection :
     LegalModel (FactStatus → FactStatus → FactStatus) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 32 "1"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 32 "1"
         "任何组织、个人收集数据，应当采取合法、正当的方式，不得窃取或者以其他非法方式获取数据。"
      methods := [.literal]
      conclusion := "收集数据（`collectedData` 确认）且以窃取或者以其他非法方式获取数据（`byTheftOrOtherIllegalMeans` 确认）时，违反第32条第1款禁止成立；收集数据被明确否定或者获取方式明确合法时，违反否定；无明确否定而仍有未核实项时未定。"
@@ -305,7 +305,7 @@ theorem art32_unlawful_collection_unknown_boundaries :
 /-- 第32条第2款：法律、行政法规对收集、使用数据的目的、范围有规定的，应当在法律、行政法规规定的目的和范围内收集、使用数据。 -/
 @[legal_model] def art32OutOfScopeCollection :
     LegalModel (FactStatus → FactStatus → FactStatus → FactStatus) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 32 "2"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 32 "2"
         "法律、行政法规对收集、使用数据的目的、范围有规定的，应当在法律、行政法规规定的目的和范围内收集、使用数据。"
      methods := [.literal]
      conclusion := "法律、行政法规对收集、使用数据的目的、范围有规定（`legalPurposeScopeRestriction` 确认）、存在收集或者使用数据的行为（`collectedOrUsedData` 确认），且超出法律、行政法规规定的目的和范围（`withinSpecifiedPurposeAndScope` 明确否定）时，违反第32条第2款成立；规定不适用、收集使用行为被明确否定或者收集使用在目的和范围内时，违反否定；无明确否定而仍有未核实项时未定。"
@@ -361,7 +361,7 @@ theorem art32_out_of_scope_unknown_boundaries :
 
 @[legal_model] def art33IntermediaryServiceDuty :
     LegalModel (FactStatus → FactStatus → FactStatus → FactStatus → Art33IntermediaryServiceOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 33 "1"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 33 "1"
         "从事数据交易中介服务的机构提供服务，应当要求数据提供方说明数据来源，审核交易双方的身份，并留存审核、交易记录。"
      methods := [.literal]
      conclusion := "从事数据交易中介服务的机构提供服务（`providesDataTradingIntermediaryService`）时，要求数据提供方说明数据来源（`requiredSourceExplanation`）、审核交易双方身份（`verifiedBothPartiesIdentity`）并留存审核、交易记录（`retainedReviewAndTransactionRecords`）的义务（`dutyApplies`）成立；义务成立而上述三项中任一项未履行的，违反（`violated`）成立；义务成立而三项均未明确否定且至少一项未定的，未定；未提供中介服务的，本模型不设该义务。"
@@ -416,7 +416,7 @@ theorem art33_intermediary_violation_undetermined_iff (a b c d : FactStatus) :
 /-- 第36条：非经中华人民共和国主管机关批准，境内的组织、个人不得向外国司法或者执法机构提供存储于中华人民共和国境内的数据。 -/
 @[legal_model] def art36ForeignProvision :
     LegalModel (FactStatus → FactStatus → FactStatus → FactStatus) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 36 "1"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 36 "1"
         "非经中华人民共和国主管机关批准，境内的组织、个人不得向外国司法或者执法机构提供存储于中华人民共和国境内的数据。"
      methods := [.literal]
      conclusion := "提供数据的主体属于境内的组织、个人（`domesticSubject` 确认），且向外国司法或者执法机构提供存储于中华人民共和国境内的数据（`providedDataToForeignAuthority` 确认），且未经中华人民共和国主管机关批准（`approvedByChineseAuthority` 明确否定）时，违反第36条禁止成立；主体不属于境内的组织、个人、未提供数据或者经主管机关批准时，违反否定；无明确否定而仍有未核实项时未定。"
@@ -468,7 +468,7 @@ theorem art36_foreign_provision_unknown_boundaries :
 设准原文取分号后完整句子；主语“国家机关”见同条分号前前半句。 -/
 @[legal_model] def art38UnlawfulDisclosure :
     LegalModel (FactStatus → FactStatus → FactStatus) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 38 "1"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 38 "1"
         "对在履行职责中知悉的个人隐私、个人信息、商业秘密、保密商务信息等数据应当依法予以保密，不得泄露或者非法向他人提供。"
      methods := [.literal]
      conclusion := "国家机关（第38条分号前半句主语）在履行职责中知悉相关数据（`learnedInDutyPerformance` 确认），且泄露或者非法向他人提供该等数据（`disclosedOrIllegallyProvided` 确认）时，违反第38条禁止成立；知悉事实被明确否定或者不存在泄露、非法提供时，违反否定；无明确否定而仍有未核实项时未定。"

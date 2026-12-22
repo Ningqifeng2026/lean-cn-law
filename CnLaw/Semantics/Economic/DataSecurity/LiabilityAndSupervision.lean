@@ -29,7 +29,7 @@ open CnLaw CnLaw.Organization
 
 @[legal_model] def art44RegulatoryInterviewAndRectification :
     LegalModel (FactStatus → FactStatus → FactStatus → FactStatus → FactStatus → FactStatus → Art44RegulatoryInterviewAndRectificationOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 44 "1" "有关主管部门在履行数据安全监管职责中，发现数据处理活动存在较大安全风险的，可以按照规定的权限和程序对有关组织、个人进行约谈，并要求有关组织、个人采取措施进行整改，消除隐患。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 44 "1" "有关主管部门在履行数据安全监管职责中，发现数据处理活动存在较大安全风险的，可以按照规定的权限和程序对有关组织、个人进行约谈，并要求有关组织、个人采取措施进行整改，消除隐患。"
      methods := [.literal]
      conclusion := "有关主管部门在履行数据安全监管职责中发现数据处理活动存在较大安全风险的，可以按照规定的权限和程序对有关组织、个人进行约谈并要求整改、消除隐患。主体、监管职责与较大风险三项同时成立时约谈权限适用；约谈与整改要求同时符合法定权限和程序并实际作出时，属于合法行使。"
      scopeNote := "本条是监管权限条款，“可以”不构成应当约谈的义务，亦不可直接作为处罚依据；约谈是否构成强制措施、整改期限与后果由相关规定另定。本模型只判定权限要件与行使合法性，不判断整改是否完成。"
@@ -75,7 +75,7 @@ theorem art44_regulatory_interview_rectification_lawful_exercise_undetermined_if
 
 @[legal_model] def art47DataTransactionIntermediaryLiability :
     LegalModel (FactStatus → FactStatus → FactStatus → FactStatus → Art47DataTransactionIntermediaryLiabilityOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 47 "1" "从事数据交易中介服务的机构未履行本法第三十三条规定的义务的，由有关主管部门责令改正，没收违法所得，处违法所得一倍以上十倍以下罚款，没有违法所得或者违法所得不足十万元的，处十万元以上一百万元以下罚款，并可以责令暂停相关业务、停业整顿、吊销相关业务许可证或者吊销营业执照；对直接负责的主管人员和其他直接责任人员处一万元以上十万元以下罚款。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 47 "1" "从事数据交易中介服务的机构未履行本法第三十三条规定的义务的，由有关主管部门责令改正，没收违法所得，处违法所得一倍以上十倍以下罚款，没有违法所得或者违法所得不足十万元的，处十万元以上一百万元以下罚款，并可以责令暂停相关业务、停业整顿、吊销相关业务许可证或者吊销营业执照；对直接负责的主管人员和其他直接责任人员处一万元以上十万元以下罚款。"
      methods := [.literal]
      conclusion := "从事数据交易中介服务的机构未履行第33条规定的义务的，责任成立；其中没有违法所得或者违法所得不足十万元的，适用十万元以上一百万元以下的定额罚款；其余情形按违法所得一倍以上十倍以下罚款。"
      scopeNote := "只判定责任成立与定额罚款档的适用；责令改正、没收违法所得、暂停业务、停业整顿、吊销证照、对直接责任人员一万元以上十万元以下罚款等后果另依本条处理。第33条义务的具体内容由该条及其模型确定。"
@@ -119,7 +119,7 @@ theorem art47_data_transaction_intermediary_liability_fixed_fine_undetermined_if
 
 @[legal_model] def art48RefusalOfDataRetrieval :
     LegalModel (FactStatus → FactStatus → FactStatus → Art48RefusalOfDataRetrievalOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 48 "1" "违反本法第三十五条规定，拒不配合数据调取的，由有关主管部门责令改正，给予警告，并处五万元以上五十万元以下罚款，对直接负责的主管人员和其他直接责任人员处一万元以上十万元以下罚款。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 48 "1" "违反本法第三十五条规定，拒不配合数据调取的，由有关主管部门责令改正，给予警告，并处五万元以上五十万元以下罚款，对直接负责的主管人员和其他直接责任人员处一万元以上十万元以下罚款。"
      methods := [.literal]
      conclusion := "开展数据处理活动的组织、个人违反第35条规定，拒不配合数据调取的，由有关主管部门责令改正、给予警告并处罚款，对直接负责的主管人员和其他直接责任人员并处罚款；主体适格、违反第35条且拒不配合三项同时成立时责任成立。"
      scopeNote := "只判定第48条第1款的责任成立；罚款幅度（单位五万元以上五十万元以下、直接责任人员一万元以上十万元以下）与责令改正、警告等后果另依本条处理。第35条调取的合法性（维护国家安全或侦查犯罪、经严格批准）由第35条及其模型确定。"
@@ -150,7 +150,7 @@ theorem art48_refusal_of_data_retrieval_liability_undetermined_iff (a b c : Fact
 
 @[legal_model] def art48ForeignJudicialLawEnforcementProvision :
     LegalModel (FactStatus → FactStatus → FactStatus → FactStatus → Art48ForeignJudicialLawEnforcementProvisionOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 48 "2" "违反本法第三十六条规定，未经主管机关批准向外国司法或者执法机构提供数据的，由有关主管部门给予警告，可以并处十万元以上一百万元以下罚款，对直接负责的主管人员和其他直接责任人员可以处一万元以上十万元以下罚款；造成严重后果的，处一百万元以上五百万元以下罚款，并可以责令暂停相关业务、停业整顿、吊销相关业务许可证或者吊销营业执照，对直接负责的主管人员和其他直接责任人员处五万元以上五十万元以下罚款。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 48 "2" "违反本法第三十六条规定，未经主管机关批准向外国司法或者执法机构提供数据的，由有关主管部门给予警告，可以并处十万元以上一百万元以下罚款，对直接负责的主管人员和其他直接责任人员可以处一万元以上十万元以下罚款；造成严重后果的，处一百万元以上五百万元以下罚款，并可以责令暂停相关业务、停业整顿、吊销相关业务许可证或者吊销营业执照，对直接负责的主管人员和其他直接责任人员处五万元以上五十万元以下罚款。"
      methods := [.literal]
      conclusion := "违反第36条规定，未经主管机关批准向外国司法或者执法机构提供数据的，责任成立，由有关主管部门给予警告并可并处罚款；造成严重后果的，适用加重档（一百万元以上五百万元以下罚款并可责令暂停业务、停业整顿、吊销证照），对直接责任人员适用五万元以上五十万元以下罚款。"
      scopeNote := "只判定第48条第2款基本责任与加重档的成立要件；警告、罚款、暂停业务、停业整顿、吊销证照的具体裁量另依本条处理。“严重后果”的认定标准由执法与司法实践确定；第36条的批准程序另见第36条模型。"
@@ -194,7 +194,7 @@ theorem art48_foreign_judicial_law_enforcement_provision_aggravated_undetermined
 
 @[legal_model] def art49StateOrganPersonnelDiscipline :
     LegalModel (FactStatus → FactStatus → Art49StateOrganPersonnelDisciplineOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 49 "1" "国家机关不履行本法规定的数据安全保护义务的，对直接负责的主管人员和其他直接责任人员依法给予处分。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 49 "1" "国家机关不履行本法规定的数据安全保护义务的，对直接负责的主管人员和其他直接责任人员依法给予处分。"
      methods := [.literal]
      conclusion := "国家机关不履行本法规定的数据安全保护义务的，对直接负责的主管人员和其他直接责任人员依法给予处分；主体为国家机关且未履行本法规定的保护义务时，处分责任成立。"
      scopeNote := "本条只针对机关中直接负责的主管人员和其他直接责任人员的处分责任，不规定对机关的罚款；所违反的义务分布于本法各章，具体违反的判定依相应义务模型。处分的种类与程序依照相关法律、行政法规确定。"
@@ -223,7 +223,7 @@ theorem art49_state_organ_personnel_discipline_discipline_undetermined_iff (a b 
 
 @[legal_model] def art50SupervisoryOfficialDiscipline :
     LegalModel (FactStatus → FactStatus → FactStatus → FactStatus → Art50SupervisoryOfficialDisciplineOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 50 "1" "履行数据安全监管职责的国家工作人员玩忽职守、滥用职权、徇私舞弊的，依法给予处分。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 50 "1" "履行数据安全监管职责的国家工作人员玩忽职守、滥用职权、徇私舞弊的，依法给予处分。"
      methods := [.literal]
      conclusion := "履行数据安全监管职责的国家工作人员玩忽职守、滥用职权、徇私舞弊的，依法给予处分；主体为承担数据安全监管职责的国家工作人员且实施三类行为之一时，处分责任成立。"
      scopeNote := "只判定处分责任成立；三类行为为选择性要件，任一成立即可。是否同时构成犯罪由刑事法律评价；处分种类与程序依照相关法律、行政法规确定。"
@@ -252,7 +252,7 @@ theorem art50_supervisory_official_discipline_discipline_undetermined_iff (a b c
 
 @[legal_model] def art51OtherLawsPenaltyReferral :
     LegalModel (FactStatus → FactStatus → FactStatus → Art51OtherLawsPenaltyReferralOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 51 "1" "窃取或者以其他非法方式获取数据，开展数据处理活动排除、限制竞争，或者损害个人、组织合法权益的，依照有关法律、行政法规的规定处罚。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 51 "1" "窃取或者以其他非法方式获取数据，开展数据处理活动排除、限制竞争，或者损害个人、组织合法权益的，依照有关法律、行政法规的规定处罚。"
      methods := [.literal]
      conclusion := "窃取或者以其他非法方式获取数据、开展数据处理活动排除或限制竞争、或者损害个人和组织合法权益的，依照有关法律、行政法规的规定处罚；三类行为任一成立即触发转致本条以外其他法律、行政法规的处罚。"
      scopeNote := "本条为转致条款，不自行设定处罚种类和幅度，须结合被转致的法律、行政法规适用；本模型只判定转致条件是否成立，不判断具体处罚。"
@@ -281,7 +281,7 @@ theorem art51_other_laws_penalty_referral_referred_liability_undetermined_iff (a
 
 @[legal_model] def art52CivilLiability :
     LegalModel (FactStatus → FactStatus → Art52CivilLiabilityOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 52 "1" "违反本法规定，给他人造成损害的，依法承担民事责任。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 52 "1" "违反本法规定，给他人造成损害的，依法承担民事责任。"
      methods := [.literal]
      conclusion := "违反本法规定，给他人造成损害的，依法承担民事责任；违法行为与损害结果同时成立时民事责任成立。"
      scopeNote := "只判定民事责任的规范前提（违反本法且造成损害）；归责原则、责任形式与损害赔偿范围依民事法律确定。"
@@ -312,7 +312,7 @@ theorem art52_civil_liability_civil_liability_undetermined_iff (a b : FactStatus
 
 @[legal_model] def art52PublicSecurityAndCriminalLiability :
     LegalModel (FactStatus → FactStatus → FactStatus → Art52PublicSecurityAndCriminalLiabilityOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 52 "2" "违反本法规定，构成违反治安管理行为的，依法给予治安管理处罚；构成犯罪的，依法追究刑事责任。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 52 "2" "违反本法规定，构成违反治安管理行为的，依法给予治安管理处罚；构成犯罪的，依法追究刑事责任。"
      methods := [.literal]
      conclusion := "违反本法规定，构成违反治安管理行为的，依法给予治安管理处罚；构成犯罪的，依法追究刑事责任。违反本法且构成违反治安管理行为时治安处罚成立；违反本法且构成犯罪时刑事责任成立。"
      scopeNote := "只判定治安管理处罚与刑事责任的衔接前提；具体处罚与罪名、刑罚依《治安管理处罚法》和《刑法》等确定。同一行为可能同时触发两类责任，本模型允许两项同时成立。"
