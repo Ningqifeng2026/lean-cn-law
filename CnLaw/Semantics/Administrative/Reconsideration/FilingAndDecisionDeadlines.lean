@@ -125,162 +125,247 @@ theorem art30_deemed_acceptance_unknown_boundaries :
       art30DeemedAcceptance.expected .undetermined .established = .negated := by
   decide
 
-/-- 第31条第2款、第3款：无正当理由逾期不补正视为申请人放弃行政复议申请。 -/
+/-- 第31条第2款、第3款：按当前有效届满日判断逾期，无正当理由逾期不补正视为申请人放弃行政复议申请。 -/
 @[legal_model] def art31DeemedAbandonment :
-    LegalModel (FactStatus → FactStatus → FactStatus → FactStatus) :=
+    LegalModel (FactStatus → FactStatus → FactStatus → FactStatus → FactStatus) :=
   ⟨{ source := .inEdition ⟨"cn_04_036", "2024-01-01"⟩ 31 "2"
         "申请人应当自收到补正通知之日起十日内提交补正材料。有正当理由不能按期补正的，行政复议机关可以延长合理的补正期限。无正当理由逾期不补正的，视为申请人放弃行政复议申请，并记录在案。"
      methods := [.literal]
-     conclusion := "申请人收到补正通知（`correctionNoticeReceived`）、未在十日内提交补正材料（`correctionSubmittedInTime` 被否定）且无正当理由或者行政复议机关未延长合理补正期限（`extendedOrJustifiedReason` 被否定）的，视为申请人放弃行政复议申请成立；未收到补正通知、已在十日内提交补正材料或者有正当理由/已延长补正期限的，视为放弃否定。"
-     scopeNote := "只核第31条第2款、第3款无正当理由逾期不补正视为放弃行政复议申请的效果。第31条第1款五日内书面通知补正、一次性载明需要补正的事项以及第31条第3款收到补正材料后依照第30条处理不在本模型展开。`extendedOrJustifiedReason` 为复合外部事实，同时涵盖有正当理由不能按期补正以及行政复议机关延长合理补正期限。"
+     conclusion := "申请人收到补正通知（`correctionNoticeReceived`）、按当前有效届满日已经届满（`currentDeadlineExpired`，原十个工作日或者行政复议机关延长的合理期限届满）、未在有效届满前提交补正材料（`correctionSubmittedBeforeDeadline` 被否定）且对本次逾期无正当理由（`justifiedReasonForThisDelay` 被否定）的，视为申请人放弃行政复议申请成立；未收到补正通知、尚未届满、届满前已补正，或者对本次逾期有正当理由的，视为放弃否定；无明确否定而仍有未核实项时未定。"
+     scopeNote := "只核第31条第2款、第3款按当前有效届满日判断的无正当理由逾期不补正视为放弃行政复议申请的效果。第31条第1款五日内书面通知补正、一次性载明需要补正的事项以及第31条第3款收到补正材料后依照第30条处理不在本模型展开。`currentDeadlineExpired` 指按原十个工作日（第31条第2款，按第88条十日以内期限为工作日，不含法定休假日）或者行政复议机关有正当理由时延长的合理补正期限计算出的当前有效届满日是否已经届满，已包含历史延长；`justifiedReasonForThisDelay` 只针对本次逾期是否有正当理由，已获历史延长不再作为本次逾期的正当理由。`correctionSubmittedBeforeDeadline` 指是否在有效届满日届满前提交补正材料。"
      externalFacts := [
        "申请人是否收到补正通知（`correctionNoticeReceived`）",
-       "申请人是否在收到补正通知之日起十日内提交补正材料（`correctionSubmittedInTime`）",
-       "申请人是否有正当理由不能按期补正或者行政复议机关是否延长合理补正期限（`extendedOrJustifiedReason`）"
+       "按原十个工作日或者行政复议机关延长的合理补正期限计算的当前有效届满日是否已经届满（`currentDeadlineExpired`）",
+       "申请人是否在有效届满日前提交补正材料（`correctionSubmittedBeforeDeadline`）",
+       "申请人对本次逾期是否仍有正当理由（`justifiedReasonForThisDelay`）"
      ] },
-   fun correctionNoticeReceived correctionSubmittedInTime extendedOrJustifiedReason =>
-     correctionNoticeReceived.and (correctionSubmittedInTime.not.and extendedOrJustifiedReason.not)⟩
+   fun correctionNoticeReceived currentDeadlineExpired correctionSubmittedBeforeDeadline justifiedReasonForThisDelay =>
+     correctionNoticeReceived.and
+       (currentDeadlineExpired.and
+         (correctionSubmittedBeforeDeadline.not.and justifiedReasonForThisDelay.not))⟩
 
-theorem art31_deemed_abandonment_iff (a b c : FactStatus) :
-    art31DeemedAbandonment.expected a b c = .established ↔
-      a = .established ∧ b = .negated ∧ c = .negated := by
-  cases a <;> cases b <;> cases c <;> decide
+theorem art31_deemed_abandonment_iff (a b c d : FactStatus) :
+    art31DeemedAbandonment.expected a b c d = .established ↔
+      a = .established ∧ b = .established ∧ c = .negated ∧ d = .negated := by
+  cases a <;> cases b <;> cases c <;> cases d <;> decide
 
-theorem art31_deemed_abandonment_negated_iff (a b c : FactStatus) :
-    art31DeemedAbandonment.expected a b c = .negated ↔
-      a = .negated ∨ b = .established ∨ c = .established := by
-  cases a <;> cases b <;> cases c <;> decide
+theorem art31_deemed_abandonment_negated_iff (a b c d : FactStatus) :
+    art31DeemedAbandonment.expected a b c d = .negated ↔
+      a = .negated ∨ b = .negated ∨ c = .established ∨ d = .established := by
+  cases a <;> cases b <;> cases c <;> cases d <;> decide
 
-theorem art31_deemed_abandonment_undetermined_iff (a b c : FactStatus) :
-    art31DeemedAbandonment.expected a b c = .undetermined ↔
-      (a = .undetermined ∧ b ≠ .established ∧ c ≠ .established) ∨
-        (a ≠ .negated ∧ ((b = .undetermined ∧ c ≠ .established) ∨
-          (b ≠ .established ∧ c = .undetermined))) := by
-  cases a <;> cases b <;> cases c <;> decide
+theorem art31_deemed_abandonment_undetermined_iff (a b c d : FactStatus) :
+    art31DeemedAbandonment.expected a b c d = .undetermined ↔
+      a ≠ .negated ∧ b ≠ .negated ∧ c ≠ .established ∧ d ≠ .established ∧
+        (a = .undetermined ∨ b = .undetermined ∨ c = .undetermined ∨ d = .undetermined) := by
+  cases a <;> cases b <;> cases c <;> cases d <;> decide
 
 theorem art31_deemed_abandonment_boundaries :
-    art31DeemedAbandonment.expected .established .negated .negated = .established ∧
-      art31DeemedAbandonment.expected .established .established .negated = .negated ∧
-      art31DeemedAbandonment.expected .negated .negated .negated = .negated ∧
-      art31DeemedAbandonment.expected .established .negated .established = .negated := by
+    art31DeemedAbandonment.expected .established .negated .negated .negated = .negated ∧
+      art31DeemedAbandonment.expected .established .established .established .negated = .negated ∧
+      art31DeemedAbandonment.expected .established .established .negated .negated = .established ∧
+      art31DeemedAbandonment.expected .established .established .negated .undetermined = .undetermined ∧
+      art31DeemedAbandonment.expected .negated .established .negated .negated = .negated := by
   decide
 
 theorem art31_deemed_abandonment_unknown_boundaries :
-    art31DeemedAbandonment.expected .undetermined .negated .negated = .undetermined ∧
-      art31DeemedAbandonment.expected .established .undetermined .negated = .undetermined ∧
-      art31DeemedAbandonment.expected .established .negated .undetermined = .undetermined := by
+    art31DeemedAbandonment.expected .undetermined .established .negated .negated = .undetermined ∧
+      art31DeemedAbandonment.expected .established .undetermined .negated .negated = .undetermined ∧
+      art31DeemedAbandonment.expected .established .established .undetermined .negated = .undetermined ∧
+      art31DeemedAbandonment.expected .established .undetermined .established .negated = .negated ∧
+      art31DeemedAbandonment.expected .established .undetermined .negated .established = .negated := by
   decide
 
-/-- 第62条第1款：普通程序审理的行政复议案件应当自受理申请之日起六十日内作出决定，经批准可以延长，最多不超过三十日。 -/
+/-- 第62条第1款：普通程序审理的行政复议案件应当自受理申请之日起六十日内作出决定（法律规定少于六十日的除外），情况复杂不能按期决定的经行政复议机构负责人批准并书面告知当事人可以适当延长，最多不超过三十日。 -/
 @[legal_model] def art62OrdinaryDecisionDeadline :
-    LegalModel (Option Nat → Option Nat → FactStatus → FactStatus) :=
+    LegalModel (Option Nat → Option Nat → Option Nat → FactStatus) :=
   ⟨{ source := .inEdition ⟨"cn_04_036", "2024-01-01"⟩ 62 "1"
         "适用普通程序审理的行政复议案件，行政复议机关应当自受理申请之日起六十日内作出行政复议决定；但是法律规定的行政复议期限少于六十日的除外。情况复杂，不能在规定期限内作出行政复议决定的，经行政复议机构的负责人批准，可以适当延长，并书面告知当事人；但是延长期限最多不得超过三十日。"
      methods := [.literal]
-     conclusion := "适用普通程序审理的行政复议案件，自受理申请之日起的审理天数（`decisionDays`）超过法定基准期限（`shorterStatutoryLimitDays` 为 `none` 时按六十日，为 `some m` 时按该较短的法律规定期限）的，只有存在经行政复议机构负责人批准、延长不超过三十日且已书面告知当事人的延长（`lawfulExtension`）才排除违法，否则违法成立；法定基准期限内违法的否定；审理天数未核定为 `none` 时待核。"
-     scopeNote := "只核第62条第1款普通程序审理期限。`shorterStatutoryLimitDays` 仅在法律规定的行政复议期限少于六十日时提供该较短期限（按日计），否则提供 `none` 按六十日；`lawfulExtension` 为复合外部事实，须同时包含经行政复议机构负责人批准、延长不超过三十日并书面告知当事人。简易程序审理期限由第62条第2款另设模型。"
+     conclusion := "适用普通程序审理的行政复议案件，自受理申请之日起的审理天数（`decisionDays`）超过法定基准期限（`shorterStatutoryLimitDays` 为 `none` 时按六十日，为 `some m` 时按该较短的法律规定期限）时，按已获批准并书面告知当事人的实际延长日数（`approvedExtensionDays`，最多按三十日计；未获批准或者未书面告知填 some 0，批准与告知情况或者日数未核定填 none）核算届满点：超过基准期限加实际延长日数的，违法成立，未超过的违法否定；延长日数未核定时，基准期限以上至基准期限加三十日（法定最晚届满点）之间未定，超过基准期限加三十日的违法成立；`decisionDays` 为 none 时未定。"
+     scopeNote := "只核第62条第1款普通程序审理期限。`shorterStatutoryLimitDays` 仅在法律规定的行政复议期限少于六十日时提供该较短期限（按日计），否则提供 none 按六十日；`approvedExtensionDays` 为经行政复议机构负责人批准并书面告知当事人的实际延长日数（未获批准或者未书面告知填 some 0，未核定的填 none）；延长以情况复杂、不能在规定期限内作出行政复议决定为条件，该条件由批准事实体现；依本条延长最多不得超过三十日，模型按实际延长日数与三十日的较小值核算届满点，超过三十日的延长不产生合法延期效果。简易程序审理期限由第62条第2款另设模型。"
      externalFacts := [
-       "自受理申请之日起到作出行政复议决定的天数（`decisionDays`）",
-       "法律规定的行政复议期限少于六十日时的该较短期限天数（`shorterStatutoryLimitDays`）",
-       "是否经行政复议机构负责人批准延长不超过三十日并书面告知当事人（`lawfulExtension`）"
+       "自受理申请之日起到作出行政复议决定的天数（`decisionDays`；未核定的填 none）",
+       "法律规定的行政复议期限少于六十日时的该较短期限天数（`shorterStatutoryLimitDays`；无较短期限的填 none）",
+       "经行政复议机构负责人批准并书面告知当事人的实际延长日数（`approvedExtensionDays`；未获批准或者未书面告知填 some 0，未核定的填 none）"
      ] },
-   fun decisionDays shorterStatutoryLimitDays lawfulExtension =>
+   fun decisionDays shorterStatutoryLimitDays approvedExtensionDays =>
      match decisionDays with
      | none => .undetermined
      | some n =>
-         match shorterStatutoryLimitDays with
-         | some m => if m < n then lawfulExtension.not else .negated
-         | none => if 60 < n then lawfulExtension.not else .negated⟩
+       let base : Nat := match shorterStatutoryLimitDays with
+         | some m => m
+         | none => 60
+       match approvedExtensionDays with
+       | some k => FactStatus.ofBool (base + Nat.min k 30 < n)
+       | none =>
+         if n ≤ base then .negated
+         else if base + 30 < n then .established
+         else .undetermined⟩
 
-theorem art62_ordinary_spec_none (s : Option Nat) (a : FactStatus) :
-    art62OrdinaryDecisionDeadline.expected none s a = .undetermined := rfl
+-- `decisionDays`：自受理申请之日起到作出行政复议决定的天数
+-- `shorterStatutoryLimitDays`：法律规定的行政复议期限少于六十日时的该较短期限（按日计）；无则 none 按六十日
+-- `approvedExtensionDays`：经行政复议机构负责人批准并书面告知当事人的实际延长日数（未获批准或者未书面告知填 some 0，未核定的填 none）
 
-theorem art62_ordinary_spec_some (n : Nat) (s : Option Nat) (a : FactStatus) :
-    art62OrdinaryDecisionDeadline.expected (some n) s a =
-      match s with
-      | some m => if m < n then a.not else .negated
-      | none => if 60 < n then a.not else .negated := rfl
+theorem art62_ordinary_spec_none (s e : Option Nat) :
+    art62OrdinaryDecisionDeadline.expected none s e = .undetermined := by
+  rfl
 
-theorem art62_ordinary_iff (d : Option Nat) (s : Option Nat) (a : FactStatus) :
-    art62OrdinaryDecisionDeadline.expected d s a = .established ↔
-      match d with
-      | none => False
-      | some n =>
-          match s with
-          | some m => m < n ∧ a = .negated
-          | none => 60 < n ∧ a = .negated := by
-  cases d with
-  | none => simp [art62_ordinary_spec_none]
-  | some n =>
-      rw [art62_ordinary_spec_some]
-      cases s with
+theorem art62_ordinary_spec_some_ext (n : Nat) (s : Option Nat) (k : Nat) :
+    art62OrdinaryDecisionDeadline.expected (some n) s (some k) =
+      FactStatus.ofBool
+        ((match s with | some m => m | none => 60) + Nat.min k 30 < n) := by
+  rfl
+
+theorem art62_ordinary_spec_some_noext (n : Nat) (s : Option Nat) :
+    art62OrdinaryDecisionDeadline.expected (some n) s none =
+      if n ≤ (match s with | some m => m | none => 60) then .negated
+      else if (match s with | some m => m | none => 60) + 30 < n then .established
+      else .undetermined := by
+  rfl
+
+theorem art62_ordinary_iff (n : Nat) (s : Option Nat) (e : Option Nat) :
+    art62OrdinaryDecisionDeadline.expected (some n) s e = .established ↔
+      match e with
+      | some k => (match s with | some m => m | none => 60) + Nat.min k 30 < n
+      | none => (match s with | some m => m | none => 60) + 30 < n := by
+  cases s with
+  | none =>
+      cases e with
       | none =>
-          by_cases h : 60 < n
-          · simp [h, FactStatus.not_eq_established_iff]
-          · simp [h]
-      | some m =>
-          by_cases h : m < n
-          · simp [h, FactStatus.not_eq_established_iff]
-          · simp [h]
-
-theorem art62_ordinary_negated_iff (d : Option Nat) (s : Option Nat) (a : FactStatus) :
-    art62OrdinaryDecisionDeadline.expected d s a = .negated ↔
-      match d with
-      | none => False
-      | some n =>
-          match s with
-          | some m => ¬ m < n ∨ a = .established
-          | none => ¬ 60 < n ∨ a = .established := by
-  cases d with
-  | none => simp [art62_ordinary_spec_none]
-  | some n =>
-      rw [art62_ordinary_spec_some]
-      cases s with
+          rw [art62_ordinary_spec_some_noext]
+          by_cases h1 : n ≤ 60
+          · have h2 : ¬ 60 + 30 < n := by omega
+            simp [h1, h2]
+          · by_cases h2 : 60 + 30 < n <;> simp [h1, h2]
+      | some k =>
+          rw [art62_ordinary_spec_some_ext, FactStatus.ofBool_eq_established_iff]
+          simp
+  | some m =>
+      cases e with
       | none =>
-          by_cases h : 60 < n
-          · simp [h, FactStatus.not_eq_negated_iff]
-          · simp [h]
-      | some m =>
-          by_cases h : m < n
-          · simp [h, FactStatus.not_eq_negated_iff]
-          · simp [h]
+          rw [art62_ordinary_spec_some_noext]
+          by_cases h1 : n ≤ m
+          · have h2 : ¬ m + 30 < n := by omega
+            simp [h1, h2]
+          · by_cases h2 : m + 30 < n <;> simp [h1, h2]
+      | some k =>
+          rw [art62_ordinary_spec_some_ext, FactStatus.ofBool_eq_established_iff]
+          simp
 
-theorem art62_ordinary_undetermined_iff (d : Option Nat) (s : Option Nat) (a : FactStatus) :
-    art62OrdinaryDecisionDeadline.expected d s a = .undetermined ↔
-      match d with
-      | none => True
-      | some n =>
-          match s with
-          | some m => m < n ∧ a = .undetermined
-          | none => 60 < n ∧ a = .undetermined := by
-  cases d with
-  | none => simp [art62_ordinary_spec_none]
-  | some n =>
-      rw [art62_ordinary_spec_some]
-      cases s with
+theorem art62_ordinary_negated_iff (n : Nat) (s : Option Nat) (e : Option Nat) :
+    art62OrdinaryDecisionDeadline.expected (some n) s e = .negated ↔
+      match e with
+      | some k => n ≤ (match s with | some m => m | none => 60) + Nat.min k 30
+      | none => n ≤ (match s with | some m => m | none => 60) := by
+  cases s with
+  | none =>
+      cases e with
       | none =>
-          by_cases h : 60 < n
-          · simp [h, FactStatus.not_eq_undetermined_iff]
-          · simp [h]
-      | some m =>
-          by_cases h : m < n
-          · simp [h, FactStatus.not_eq_undetermined_iff]
-          · simp [h]
+          rw [art62_ordinary_spec_some_noext]
+          by_cases h1 : n ≤ 60
+          · simp [h1]
+          · by_cases h2 : 60 + 30 < n <;> simp [h1, h2]
+      | some k =>
+          rw [art62_ordinary_spec_some_ext, FactStatus.ofBool_eq_negated_iff]
+          simp [Nat.not_lt]
+  | some m =>
+      cases e with
+      | none =>
+          rw [art62_ordinary_spec_some_noext]
+          by_cases h1 : n ≤ m
+          · simp [h1]
+          · by_cases h2 : m + 30 < n <;> simp [h1, h2]
+      | some k =>
+          rw [art62_ordinary_spec_some_ext, FactStatus.ofBool_eq_negated_iff]
+          simp [Nat.not_lt]
+
+theorem art62_ordinary_undetermined_iff (n : Nat) (s : Option Nat) (e : Option Nat) :
+    art62OrdinaryDecisionDeadline.expected (some n) s e = .undetermined ↔
+      match e with
+      | some _k => False
+      | none => (match s with | some m => m | none => 60) < n ∧
+          ¬ (match s with | some m => m | none => 60) + 30 < n := by
+  cases s with
+  | none =>
+      cases e with
+      | none =>
+          rw [art62_ordinary_spec_some_noext]
+          by_cases h1 : n ≤ 60
+          · simp [h1] <;> omega
+          · by_cases h2 : 60 + 30 < n <;> simp [h1, h2] <;> omega
+      | some k =>
+          rw [art62_ordinary_spec_some_ext]
+          simp [FactStatus.ofBool_ne_undetermined]
+  | some m =>
+      cases e with
+      | none =>
+          rw [art62_ordinary_spec_some_noext]
+          by_cases h1 : n ≤ m
+          · simp [h1] <;> omega
+          · by_cases h2 : m + 30 < n <;> simp [h1, h2] <;> omega
+      | some k =>
+          rw [art62_ordinary_spec_some_ext]
+          simp [FactStatus.ofBool_ne_undetermined]
 
 theorem art62_ordinary_boundaries :
-    art62OrdinaryDecisionDeadline.expected (some 60) none .negated = .negated ∧
-      art62OrdinaryDecisionDeadline.expected (some 61) none .established = .negated ∧
-      art62OrdinaryDecisionDeadline.expected (some 61) none .negated = .established ∧
-      art62OrdinaryDecisionDeadline.expected (some 90) none .established = .negated ∧
-      art62OrdinaryDecisionDeadline.expected (some 30) (some 30) .negated = .negated ∧
-      art62OrdinaryDecisionDeadline.expected (some 31) (some 30) .negated = .established := by
+    art62OrdinaryDecisionDeadline.expected (some 60) none none = .negated ∧
+      art62OrdinaryDecisionDeadline.expected (some 61) none none = .undetermined ∧
+      art62OrdinaryDecisionDeadline.expected (some 90) none none = .undetermined ∧
+      art62OrdinaryDecisionDeadline.expected (some 91) none none = .established ∧
+      art62OrdinaryDecisionDeadline.expected (some 60) none (some 0) = .negated ∧
+      art62OrdinaryDecisionDeadline.expected (some 61) none (some 0) = .established ∧
+      art62OrdinaryDecisionDeadline.expected (some 90) none (some 30) = .negated ∧
+      art62OrdinaryDecisionDeadline.expected (some 91) none (some 30) = .established ∧
+      art62OrdinaryDecisionDeadline.expected (some 75) none (some 15) = .negated ∧
+      art62OrdinaryDecisionDeadline.expected (some 76) none (some 15) = .established ∧
+      art62OrdinaryDecisionDeadline.expected (some 40) (some 40) none = .negated ∧
+      art62OrdinaryDecisionDeadline.expected (some 41) (some 40) (some 0) = .established ∧
+      art62OrdinaryDecisionDeadline.expected (some 70) (some 40) (some 30) = .negated ∧
+      art62OrdinaryDecisionDeadline.expected (some 71) (some 40) (some 30) = .established := by
   decide
 
 theorem art62_ordinary_unknown_boundaries :
-    art62OrdinaryDecisionDeadline.expected none none .negated = .undetermined ∧
-      art62OrdinaryDecisionDeadline.expected (some 61) none .undetermined = .undetermined ∧
-      art62OrdinaryDecisionDeadline.expected (some 60) none .undetermined = .negated := by
+    art62OrdinaryDecisionDeadline.expected none none none = .undetermined ∧
+      art62OrdinaryDecisionDeadline.expected (some 61) none none = .undetermined ∧
+      art62OrdinaryDecisionDeadline.expected (some 41) (some 40) none = .undetermined ∧
+      art62OrdinaryDecisionDeadline.expected (some 70) (some 40) none = .undetermined ∧
+      art62OrdinaryDecisionDeadline.expected (some 71) (some 40) none = .established ∧
+      art62OrdinaryDecisionDeadline.expected (some 71) (some 40) (some 30) = .established := by
   decide
+
+theorem art62_ordinary_beyond_max (n : Nat) (s : Option Nat) (e : Option Nat)
+    (h : (match s with | some m => m | none => 60) + 30 < n) :
+    art62OrdinaryDecisionDeadline.expected (some n) s e = .established := by
+  cases s with
+  | none =>
+      dsimp only at h
+      cases e with
+      | none =>
+          rw [art62_ordinary_spec_some_noext]
+          dsimp only
+          have h1 : ¬ n ≤ 60 := by omega
+          simp [h1, h]
+      | some k =>
+          rw [art62_ordinary_spec_some_ext, FactStatus.ofBool_eq_established_iff]
+          dsimp only
+          have hmin : Nat.min k 30 ≤ 30 := by
+            by_cases hk : k ≤ 30 <;> simp [Nat.min_def, hk]
+          simp [show 60 + Nat.min k 30 < n by omega]
+  | some m =>
+      dsimp only at h
+      cases e with
+      | none =>
+          rw [art62_ordinary_spec_some_noext]
+          dsimp only
+          have h1 : ¬ n ≤ m := by omega
+          simp [h1, h]
+      | some k =>
+          rw [art62_ordinary_spec_some_ext, FactStatus.ofBool_eq_established_iff]
+          dsimp only
+          have hmin : Nat.min k 30 ≤ 30 := by
+            by_cases hk : k ≤ 30 <;> simp [Nat.min_def, hk]
+          simp [show m + Nat.min k 30 < n by omega]
 
 /-- 第62条第2款：适用简易程序审理的行政复议案件应当自受理申请之日起三十日内作出行政复议决定。 -/
 @[legal_model] def art62SimplifiedDecisionDeadline :

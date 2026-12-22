@@ -111,7 +111,13 @@
     "law_id": "cn_04_036",
     "article": "62",
     "module": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines",
-    "theorem": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines.art62_ordinary_spec_some"
+    "theorem": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines.art62_ordinary_spec_some_ext"
+  },
+  {
+    "law_id": "cn_04_036",
+    "article": "62",
+    "module": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines.art62_ordinary_spec_some_noext"
   },
   {
     "law_id": "cn_04_036",
@@ -142,6 +148,12 @@
     "article": "62",
     "module": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines",
     "theorem": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines.art62_ordinary_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_04_036",
+    "article": "62",
+    "module": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines.art62_ordinary_beyond_max"
   },
   {
     "law_id": "cn_04_036",
