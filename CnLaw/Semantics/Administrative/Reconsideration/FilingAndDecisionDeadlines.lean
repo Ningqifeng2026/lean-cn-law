@@ -171,12 +171,6 @@ theorem art31_deemed_abandonment_unknown_boundaries :
       art31DeemedAbandonment.expected .established .negated .undetermined = .undetermined := by
   decide
 
-/-- 第62条第1款普通程序审理期限的法定基准天数：法律规定的复议期限少于六十日的从其规定，否则为六十日。 -/
-def art62OrdinaryLimit (shorterStatutoryLimitDays : Option Nat) : Nat :=
-  match shorterStatutoryLimitDays with
-  | some m => m
-  | none => 60
-
 /-- 第62条第1款：普通程序审理的行政复议案件应当自受理申请之日起六十日内作出决定，经批准可以延长，最多不超过三十日。 -/
 @[legal_model] def art62OrdinaryDecisionDeadline :
     LegalModel (Option Nat → Option Nat → FactStatus → FactStatus) :=
@@ -194,53 +188,84 @@ def art62OrdinaryLimit (shorterStatutoryLimitDays : Option Nat) : Nat :=
      match decisionDays with
      | none => .undetermined
      | some n =>
-         if art62OrdinaryLimit shorterStatutoryLimitDays < n then lawfulExtension.not else .negated⟩
+         match shorterStatutoryLimitDays with
+         | some m => if m < n then lawfulExtension.not else .negated
+         | none => if 60 < n then lawfulExtension.not else .negated⟩
 
 theorem art62_ordinary_spec_none (s : Option Nat) (a : FactStatus) :
     art62OrdinaryDecisionDeadline.expected none s a = .undetermined := rfl
 
 theorem art62_ordinary_spec_some (n : Nat) (s : Option Nat) (a : FactStatus) :
     art62OrdinaryDecisionDeadline.expected (some n) s a =
-      if art62OrdinaryLimit s < n then a.not else .negated := rfl
+      match s with
+      | some m => if m < n then a.not else .negated
+      | none => if 60 < n then a.not else .negated := rfl
 
 theorem art62_ordinary_iff (d : Option Nat) (s : Option Nat) (a : FactStatus) :
     art62OrdinaryDecisionDeadline.expected d s a = .established ↔
       match d with
       | none => False
-      | some n => art62OrdinaryLimit s < n ∧ a = .negated := by
+      | some n =>
+          match s with
+          | some m => m < n ∧ a = .negated
+          | none => 60 < n ∧ a = .negated := by
   cases d with
   | none => simp [art62_ordinary_spec_none]
   | some n =>
       rw [art62_ordinary_spec_some]
-      by_cases h : art62OrdinaryLimit s < n
-      · simp [h, FactStatus.not_eq_established_iff]
-      · simp [h]
+      cases s with
+      | none =>
+          by_cases h : 60 < n
+          · simp [h, FactStatus.not_eq_established_iff]
+          · simp [h]
+      | some m =>
+          by_cases h : m < n
+          · simp [h, FactStatus.not_eq_established_iff]
+          · simp [h]
 
 theorem art62_ordinary_negated_iff (d : Option Nat) (s : Option Nat) (a : FactStatus) :
     art62OrdinaryDecisionDeadline.expected d s a = .negated ↔
       match d with
       | none => False
-      | some n => ¬ art62OrdinaryLimit s < n ∨ a = .established := by
+      | some n =>
+          match s with
+          | some m => ¬ m < n ∨ a = .established
+          | none => ¬ 60 < n ∨ a = .established := by
   cases d with
   | none => simp [art62_ordinary_spec_none]
   | some n =>
       rw [art62_ordinary_spec_some]
-      by_cases h : art62OrdinaryLimit s < n
-      · simp [h, FactStatus.not_eq_negated_iff]
-      · simp [h]
+      cases s with
+      | none =>
+          by_cases h : 60 < n
+          · simp [h, FactStatus.not_eq_negated_iff]
+          · simp [h]
+      | some m =>
+          by_cases h : m < n
+          · simp [h, FactStatus.not_eq_negated_iff]
+          · simp [h]
 
 theorem art62_ordinary_undetermined_iff (d : Option Nat) (s : Option Nat) (a : FactStatus) :
     art62OrdinaryDecisionDeadline.expected d s a = .undetermined ↔
       match d with
       | none => True
-      | some n => art62OrdinaryLimit s < n ∧ a = .undetermined := by
+      | some n =>
+          match s with
+          | some m => m < n ∧ a = .undetermined
+          | none => 60 < n ∧ a = .undetermined := by
   cases d with
   | none => simp [art62_ordinary_spec_none]
   | some n =>
       rw [art62_ordinary_spec_some]
-      by_cases h : art62OrdinaryLimit s < n
-      · simp [h, FactStatus.not_eq_undetermined_iff]
-      · simp [h]
+      cases s with
+      | none =>
+          by_cases h : 60 < n
+          · simp [h, FactStatus.not_eq_undetermined_iff]
+          · simp [h]
+      | some m =>
+          by_cases h : m < n
+          · simp [h, FactStatus.not_eq_undetermined_iff]
+          · simp [h]
 
 theorem art62_ordinary_boundaries :
     art62OrdinaryDecisionDeadline.expected (some 60) none .negated = .negated ∧
