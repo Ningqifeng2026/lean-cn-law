@@ -1,0 +1,326 @@
+[
+  {
+    "law_id": "cn_05_007",
+    "article": "17",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art17_publication_duty_iff"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "17",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art17_publication_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "17",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art17_publication_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "17",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art17_publication_violation_iff"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "17",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art17_publication_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "17",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art17_publication_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "21",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art21_below_mandatory_iff"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "21",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art21_below_mandatory_negated_iff"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "21",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art21_below_mandatory_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "21",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art21_below_mandatory_boundaries"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "21",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art21_below_mandatory_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "22",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art22_anti_competition_iff"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "22",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art22_anti_competition_negated_iff"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "22",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art22_anti_competition_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "22",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art22_anti_competition_boundaries"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "22",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art22_anti_competition_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "25",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art25_nonconforming_iff"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "25",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art25_nonconforming_negated_iff"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "25",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art25_nonconforming_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "25",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art25_nonconforming_boundaries"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "25",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art25_nonconforming_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art27_disclosure_duty_iff"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art27_disclosure_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art27_disclosure_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art27_disclosure_violation_iff"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art27_disclosure_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art27_disclosure_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art27_self_indicators_duty_iff"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art27_self_indicators_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art27_self_indicators_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art27_self_indicators_violation_iff"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art27_self_indicators_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art27_self_indicators_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art27_conformity_duty_iff"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art27_conformity_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art27_conformity_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art27_conformity_violation_iff"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art27_conformity_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "27",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art27_conformity_violation_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "29",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art29_review_overdue_spec_none"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "29",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art29_review_overdue_spec_some"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "29",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art29_review_overdue_spec_some_true"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "29",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art29_review_overdue_spec_some_false"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "29",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art29_review_overdue_iff"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "29",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art29_review_overdue_negated_iff"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "29",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art29_review_overdue_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "29",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art29_review_overdue_boundaries"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "29",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art29_review_overdue_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "34",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art34_correction_duty_iff"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "34",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art34_correction_duty_negated_iff"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "34",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art34_correction_duty_undetermined_iff"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "34",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art34_correction_violation_iff"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "34",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art34_correction_violation_negated_iff"
+  },
+  {
+    "law_id": "cn_05_007",
+    "article": "34",
+    "module": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption",
+    "theorem": "CnLaw.Semantics.Economic.Standardization.StandardsFormulationAndAdoption.art34_correction_violation_undetermined_iff"
+  }
+]
