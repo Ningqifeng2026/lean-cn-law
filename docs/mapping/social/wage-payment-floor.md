@@ -6,7 +6,7 @@
 
 固定镜像 `corpus/labor_law.md` 载明 1994-07-05 通过、2018-12-29 修正并施行。本专题只取第46、48、50、51、91条，所引原文均为该镜像中的条文本句。
 
-模块与命名空间 `CnLaw.Semantics.Social.WagePaymentFloor.WageGuarantees`
+模块与命名空间 `CnLaw.Semantics.Social.WorkingHours.WageGuarantees`
 
 | 条款 | 前提、结论与边界 | 定理 |
 | --- | --- | --- |

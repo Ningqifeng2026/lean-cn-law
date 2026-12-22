@@ -6,7 +6,7 @@
 
 The pinned mirror `corpus/labor_law.md` records adoption on 1994-07-05 and amendment effective 2018-12-29. This topic covers only Articles 46, 48, 50, 51 and 91; all quotations are the sentence text of those articles in that mirror.
 
-Module and namespace `CnLaw.Semantics.Social.WagePaymentFloor.WageGuarantees`
+Module and namespace `CnLaw.Semantics.Social.WorkingHours.WageGuarantees`
 
 | Provision | Test and limits | Theorems |
 | --- | --- | --- |
