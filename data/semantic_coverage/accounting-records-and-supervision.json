@@ -2,499 +2,499 @@
   {
     "law_id": "cn_05_004",
     "article": "9",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art09_accounting_basis_duty_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art09_accounting_basis_duty_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "9",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art09_accounting_basis_duty_negated_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art09_accounting_basis_duty_negated_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "9",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art09_accounting_basis_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art09_accounting_basis_duty_undetermined_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "9",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art09_accounting_basis_violation_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art09_accounting_basis_violation_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "9",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art09_accounting_basis_violation_negated_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art09_accounting_basis_violation_negated_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "9",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art09_accounting_basis_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art09_accounting_basis_violation_undetermined_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "9",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art09_false_accounting_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art09_false_accounting_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "9",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art09_false_accounting_negated_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art09_false_accounting_negated_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "9",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art09_false_accounting_undetermined_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art09_false_accounting_undetermined_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "9",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art09_false_accounting_boundaries"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art09_false_accounting_boundaries"
   },
   {
     "law_id": "cn_05_004",
     "article": "9",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art09_false_accounting_unknown_boundaries"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art09_false_accounting_unknown_boundaries"
   },
   {
     "law_id": "cn_05_004",
     "article": "13",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art13_forgery_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art13_forgery_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "13",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art13_forgery_negated_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art13_forgery_negated_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "13",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art13_forgery_undetermined_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art13_forgery_undetermined_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "13",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art13_forgery_boundaries"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art13_forgery_boundaries"
   },
   {
     "law_id": "cn_05_004",
     "article": "13",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art13_forgery_unknown_boundaries"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art13_forgery_unknown_boundaries"
   },
   {
     "law_id": "cn_05_004",
     "article": "14",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art14_original_voucher_duty_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art14_original_voucher_duty_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "14",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art14_original_voucher_duty_negated_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art14_original_voucher_duty_negated_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "14",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art14_original_voucher_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art14_original_voucher_duty_undetermined_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "14",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art14_original_voucher_violation_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art14_original_voucher_violation_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "14",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art14_original_voucher_violation_negated_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art14_original_voucher_violation_negated_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "14",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art14_original_voucher_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art14_original_voucher_violation_undetermined_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "14",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art14_voucher_alteration_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art14_voucher_alteration_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "14",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art14_voucher_alteration_negated_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art14_voucher_alteration_negated_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "14",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art14_voucher_alteration_undetermined_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art14_voucher_alteration_undetermined_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "14",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art14_voucher_alteration_boundaries"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art14_voucher_alteration_boundaries"
   },
   {
     "law_id": "cn_05_004",
     "article": "14",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art14_voucher_alteration_unknown_boundaries"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art14_voucher_alteration_unknown_boundaries"
   },
   {
     "law_id": "cn_05_004",
     "article": "15",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art15_book_basis_duty_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art15_book_basis_duty_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "15",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art15_book_basis_duty_negated_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art15_book_basis_duty_negated_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "15",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art15_book_basis_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art15_book_basis_duty_undetermined_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "15",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art15_book_basis_violation_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art15_book_basis_violation_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "15",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art15_book_basis_violation_negated_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art15_book_basis_violation_negated_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "15",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art15_book_basis_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art15_book_basis_violation_undetermined_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "16",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art16_private_books_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art16_private_books_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "16",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art16_private_books_negated_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art16_private_books_negated_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "16",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art16_private_books_undetermined_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art16_private_books_undetermined_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "16",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art16_private_books_boundaries"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art16_private_books_boundaries"
   },
   {
     "law_id": "cn_05_004",
     "article": "16",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art16_private_books_unknown_boundaries"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art16_private_books_unknown_boundaries"
   },
   {
     "law_id": "cn_05_004",
     "article": "17",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art17_reconciliation_duty_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art17_reconciliation_duty_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "17",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art17_reconciliation_duty_negated_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art17_reconciliation_duty_negated_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "17",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art17_reconciliation_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art17_reconciliation_duty_undetermined_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "17",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art17_reconciliation_violation_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art17_reconciliation_violation_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "17",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art17_reconciliation_violation_negated_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art17_reconciliation_violation_negated_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "17",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art17_reconciliation_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art17_reconciliation_violation_undetermined_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "21",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art21_report_signature_duty_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art21_report_signature_duty_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "21",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art21_report_signature_duty_negated_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art21_report_signature_duty_negated_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "21",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art21_report_signature_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art21_report_signature_duty_undetermined_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "21",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art21_report_signature_violation_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art21_report_signature_violation_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "21",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art21_report_signature_violation_negated_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art21_report_signature_violation_negated_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "21",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art21_report_signature_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art21_report_signature_violation_undetermined_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "23",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art23_archive_duty_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art23_archive_duty_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "23",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art23_archive_duty_negated_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art23_archive_duty_negated_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "23",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art23_archive_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art23_archive_duty_undetermined_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "23",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art23_archive_violation_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art23_archive_violation_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "23",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art23_archive_violation_negated_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art23_archive_violation_negated_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "23",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art23_archive_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art23_archive_violation_undetermined_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "27",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art27_discrepancy_duty_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art27_discrepancy_duty_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "27",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art27_discrepancy_duty_negated_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art27_discrepancy_duty_negated_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "27",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art27_discrepancy_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art27_discrepancy_duty_undetermined_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "27",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art27_discrepancy_violation_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art27_discrepancy_violation_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "27",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art27_discrepancy_violation_negated_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art27_discrepancy_violation_negated_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "27",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art27_discrepancy_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art27_discrepancy_violation_undetermined_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "28",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art28_whistleblower_handling_duty_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art28_whistleblower_handling_duty_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "28",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art28_whistleblower_handling_duty_negated_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art28_whistleblower_handling_duty_negated_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "28",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art28_whistleblower_handling_duty_undetermined_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art28_whistleblower_handling_duty_undetermined_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "28",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art28_whistleblower_handling_violation_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art28_whistleblower_handling_violation_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "28",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art28_whistleblower_handling_violation_negated_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art28_whistleblower_handling_violation_negated_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "28",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art28_whistleblower_handling_violation_undetermined_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art28_whistleblower_handling_violation_undetermined_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "28",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art28_whistleblower_confidentiality_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art28_whistleblower_confidentiality_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "28",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art28_whistleblower_confidentiality_negated_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art28_whistleblower_confidentiality_negated_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "28",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art28_whistleblower_confidentiality_undetermined_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art28_whistleblower_confidentiality_undetermined_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "28",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art28_whistleblower_confidentiality_boundaries"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art28_whistleblower_confidentiality_boundaries"
   },
   {
     "law_id": "cn_05_004",
     "article": "28",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art28_whistleblower_confidentiality_unknown_boundaries"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art28_whistleblower_confidentiality_unknown_boundaries"
   },
   {
     "law_id": "cn_05_004",
     "article": "32",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art32_inspector_confidentiality_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art32_inspector_confidentiality_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "32",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art32_inspector_confidentiality_negated_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art32_inspector_confidentiality_negated_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "32",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art32_inspector_confidentiality_undetermined_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art32_inspector_confidentiality_undetermined_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "32",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art32_inspector_confidentiality_boundaries"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art32_inspector_confidentiality_boundaries"
   },
   {
     "law_id": "cn_05_004",
     "article": "32",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art32_inspector_confidentiality_unknown_boundaries"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art32_inspector_confidentiality_unknown_boundaries"
   },
   {
     "law_id": "cn_05_004",
     "article": "33",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art33_inspection_cooperation_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art33_inspection_cooperation_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "33",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art33_inspection_cooperation_negated_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art33_inspection_cooperation_negated_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "33",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art33_inspection_cooperation_undetermined_iff"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art33_inspection_cooperation_undetermined_iff"
   },
   {
     "law_id": "cn_05_004",
     "article": "33",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art33_inspection_cooperation_boundaries"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art33_inspection_cooperation_boundaries"
   },
   {
     "law_id": "cn_05_004",
     "article": "33",
-    "module": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision",
-    "theorem": "CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision.art33_inspection_cooperation_unknown_boundaries"
+    "module": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision",
+    "theorem": "CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision.art33_inspection_cooperation_unknown_boundaries"
   }
 ]

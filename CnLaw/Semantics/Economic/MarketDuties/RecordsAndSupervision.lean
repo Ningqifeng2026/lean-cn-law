@@ -20,7 +20,7 @@ import CnLaw.Kernel.Organization
 第 33 条各单位必须接受有关监督检查部门依法实施的监督检查，如实提供会计资料及有关情况，不得拒绝、隐匿、谎报。
 -/
 
-namespace CnLaw.Semantics.Economic.Accounting.RecordsAndSupervision
+namespace CnLaw.Semantics.Economic.MarketDuties.RecordsAndSupervision
 open CnLaw CnLaw.Organization
 
 /-- 第9条第1款：各单位必须根据实际发生的经济业务事项进行会计核算，填制会计凭证，登记会计账簿，编制财务会计报告。 -/
