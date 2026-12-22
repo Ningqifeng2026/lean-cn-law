@@ -6,11 +6,11 @@ namespace CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadli
 open CnLaw.Organization
 
 /-!
-# 行政复议法：申请期限、受理拟制、补正失权与审理期限
+# 行政复议法：申请期限、补正失权与审理期限
 
-《中华人民共和国行政复议法》（cn_04_036）第二十条、第三十条、第三十一条、第六十二条。
-形式化行政复议申请的六十日申请期限、审查期限届满未作不予受理决定视为受理、
-无正当理由逾期不补正视为放弃申请，以及普通程序和简易程序的审理期限。
+《中华人民共和国行政复议法》（cn_04_036）第二十条、第三十一条、第六十二条。
+形式化行政复议申请的六十日申请期限、无正当理由逾期不补正视为放弃申请，
+以及普通程序和简易程序的审理期限。
 -/
 
 /-- 第20条第1款：自知道或者应当知道行政行为之日起六十日内提出行政复议申请（法律规定的申请期限超过六十日的除外）。 -/
@@ -81,48 +81,6 @@ theorem art20_filing_unknown_boundaries :
     art20FilingPeriod.expected none .established = .undetermined ∧
       art20FilingPeriod.expected (some 61) .undetermined = .undetermined ∧
       art20FilingPeriod.expected (some 60) .undetermined = .established := by
-  decide
-
-/-- 第30条第3款：行政复议申请审查期限届满未作出不予受理决定的，审查期限届满之日起视为受理。 -/
-@[legal_model] def art30DeemedAcceptance :
-    LegalModel (FactStatus → FactStatus → FactStatus) :=
-  ⟨{ source := .inEdition ⟨"cn_04_036", "2024-01-01"⟩ 30 "3"
-        "行政复议申请的审查期限届满，行政复议机关未作出不予受理决定的，审查期限届满之日起视为受理。"
-     methods := [.literal]
-     conclusion := "行政复议申请的审查期限届满（`reviewPeriodExpired`）且行政复议机关未作出不予受理决定（`nonAcceptanceDecisionMade` 被否定）的，视为受理成立；审查期限届满前不成立；已作出不予受理决定的，不视为受理；届满或者是否作出不予受理决定待核的，按照适用条件得待核。"
-     scopeNote := "只核第30条第3款审查期限届满未作不予受理决定视为受理的拟制效果。第30条第1款五日内审查、第30条第2款不予受理决定说明理由及告知有管辖权机关的义务不在本模型展开；第30条所称审查期限的具体天数见该条第1款。`reviewPeriodExpired`、`nonAcceptanceDecisionMade` 均由外部事实提供。"
-     externalFacts := [
-       "行政复议申请的审查期限是否已经届满（`reviewPeriodExpired`）",
-       "行政复议机关是否作出不予受理决定（`nonAcceptanceDecisionMade`）"
-     ] },
-   fun reviewPeriodExpired nonAcceptanceDecisionMade =>
-     reviewPeriodExpired.and nonAcceptanceDecisionMade.not⟩
-
-theorem art30_deemed_acceptance_iff (a b : FactStatus) :
-    art30DeemedAcceptance.expected a b = .established ↔
-      a = .established ∧ b = .negated := by
-  cases a <;> cases b <;> decide
-
-theorem art30_deemed_acceptance_negated_iff (a b : FactStatus) :
-    art30DeemedAcceptance.expected a b = .negated ↔
-      a = .negated ∨ b = .established := by
-  cases a <;> cases b <;> decide
-
-theorem art30_deemed_acceptance_undetermined_iff (a b : FactStatus) :
-    art30DeemedAcceptance.expected a b = .undetermined ↔
-      (a = .undetermined ∧ b ≠ .established) ∨ (a ≠ .negated ∧ b = .undetermined) := by
-  cases a <;> cases b <;> decide
-
-theorem art30_deemed_acceptance_boundaries :
-    art30DeemedAcceptance.expected .established .negated = .established ∧
-      art30DeemedAcceptance.expected .established .established = .negated ∧
-      art30DeemedAcceptance.expected .negated .negated = .negated := by
-  decide
-
-theorem art30_deemed_acceptance_unknown_boundaries :
-    art30DeemedAcceptance.expected .undetermined .negated = .undetermined ∧
-      art30DeemedAcceptance.expected .established .undetermined = .undetermined ∧
-      art30DeemedAcceptance.expected .undetermined .established = .negated := by
   decide
 
 /-- 第31条第2款、第3款：按当前有效届满日判断逾期，无正当理由逾期不补正视为申请人放弃行政复议申请。 -/
