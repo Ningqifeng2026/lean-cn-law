@@ -1,0 +1,188 @@
+[
+  {
+    "law_id": "cn_04_036",
+    "article": "20",
+    "module": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines.art20_filing_spec_none"
+  },
+  {
+    "law_id": "cn_04_036",
+    "article": "20",
+    "module": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines.art20_filing_spec_some"
+  },
+  {
+    "law_id": "cn_04_036",
+    "article": "20",
+    "module": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines.art20_filing_iff"
+  },
+  {
+    "law_id": "cn_04_036",
+    "article": "20",
+    "module": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines.art20_filing_negated_iff"
+  },
+  {
+    "law_id": "cn_04_036",
+    "article": "20",
+    "module": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines.art20_filing_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_036",
+    "article": "20",
+    "module": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines.art20_filing_boundaries"
+  },
+  {
+    "law_id": "cn_04_036",
+    "article": "20",
+    "module": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines.art20_filing_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_04_036",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines.art30_deemed_acceptance_iff"
+  },
+  {
+    "law_id": "cn_04_036",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines.art30_deemed_acceptance_negated_iff"
+  },
+  {
+    "law_id": "cn_04_036",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines.art30_deemed_acceptance_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_036",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines.art30_deemed_acceptance_boundaries"
+  },
+  {
+    "law_id": "cn_04_036",
+    "article": "30",
+    "module": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines.art30_deemed_acceptance_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_04_036",
+    "article": "31",
+    "module": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines.art31_deemed_abandonment_iff"
+  },
+  {
+    "law_id": "cn_04_036",
+    "article": "31",
+    "module": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines.art31_deemed_abandonment_negated_iff"
+  },
+  {
+    "law_id": "cn_04_036",
+    "article": "31",
+    "module": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines.art31_deemed_abandonment_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_036",
+    "article": "31",
+    "module": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines.art31_deemed_abandonment_boundaries"
+  },
+  {
+    "law_id": "cn_04_036",
+    "article": "31",
+    "module": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines.art31_deemed_abandonment_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_04_036",
+    "article": "62",
+    "module": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines.art62_ordinary_spec_none"
+  },
+  {
+    "law_id": "cn_04_036",
+    "article": "62",
+    "module": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines.art62_ordinary_spec_some"
+  },
+  {
+    "law_id": "cn_04_036",
+    "article": "62",
+    "module": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines.art62_ordinary_iff"
+  },
+  {
+    "law_id": "cn_04_036",
+    "article": "62",
+    "module": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines.art62_ordinary_negated_iff"
+  },
+  {
+    "law_id": "cn_04_036",
+    "article": "62",
+    "module": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines.art62_ordinary_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_036",
+    "article": "62",
+    "module": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines.art62_ordinary_boundaries"
+  },
+  {
+    "law_id": "cn_04_036",
+    "article": "62",
+    "module": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines.art62_ordinary_unknown_boundaries"
+  },
+  {
+    "law_id": "cn_04_036",
+    "article": "62",
+    "module": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines.art62_simplified_spec_none"
+  },
+  {
+    "law_id": "cn_04_036",
+    "article": "62",
+    "module": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines.art62_simplified_spec_some"
+  },
+  {
+    "law_id": "cn_04_036",
+    "article": "62",
+    "module": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines.art62_simplified_iff"
+  },
+  {
+    "law_id": "cn_04_036",
+    "article": "62",
+    "module": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines.art62_simplified_negated_iff"
+  },
+  {
+    "law_id": "cn_04_036",
+    "article": "62",
+    "module": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines.art62_simplified_undetermined_iff"
+  },
+  {
+    "law_id": "cn_04_036",
+    "article": "62",
+    "module": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines.art62_simplified_boundaries"
+  },
+  {
+    "law_id": "cn_04_036",
+    "article": "62",
+    "module": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines",
+    "theorem": "CnLaw.Semantics.Administrative.Reconsideration.FilingAndDecisionDeadlines.art62_simplified_unknown_boundaries"
+  }
+]
