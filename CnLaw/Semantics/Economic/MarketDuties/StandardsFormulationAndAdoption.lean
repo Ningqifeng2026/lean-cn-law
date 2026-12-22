@@ -2,7 +2,7 @@ import CnLaw.Kernel.LegalModel.Attributes
 import CnLaw.Kernel.Organization
 
 /-!
-# 《中华人民共和国标准化法》：强制性标准免费公开、标准技术要求底线、禁止利用标准排除限制竞争、不符合强制性标准禁止生产销售进口提供、企业标准自我声明公开与符合要求、标准复审周期与限期改正
+# 《中华人民共和国标准化法》：强制性标准免费公开、标准技术要求底线、禁止利用标准排除限制竞争、不符合强制性标准禁止生产销售进口提供、标准复审周期与限期改正
 
 2017 年 11 月 4 日修订，2018 年 1 月 1 日施行。全国库经济法 `cn_05_007`。
 
@@ -10,8 +10,6 @@ import CnLaw.Kernel.Organization
 第 21 条第 1 款推荐性国家标准、行业标准、地方标准、团体标准、企业标准的技术要求不得低于强制性国家标准的相关技术要求；
 第 22 条第 2 款禁止利用标准实施妨碍商品、服务自由流通等排除、限制市场竞争的行为；
 第 25 条不符合强制性标准的产品、服务不得生产、销售、进口或者提供；
-第 27 条第 1 款企业应当公开其执行标准的编号和名称，执行自行制定的企业标准的还应当公开功能指标和性能指标；
-第 27 条第 2 款企业应当按照标准组织生产经营活动，其生产的产品、提供的服务应当符合企业公开标准的技术要求；
 第 29 条第 2 款标准复审周期一般不超过五年；
 第 34 条国务院有关行政主管部门、设区的市级以上地方人民政府标准化行政主管部门未依照本法规定对标准进行编号、复审或者备案的，国务院标准化行政主管部门应当要求其说明情况并限期改正。
 -/
@@ -211,177 +209,6 @@ theorem art25_nonconforming_unknown_boundaries :
       art25NonconformingMandatoryStandard.expected .undetermined .established = .negated ∧
       art25NonconformingMandatoryStandard.expected .negated .undetermined = .negated := by
   decide
-
-/-- 第27条第1款：企业应当公开其执行的强制性标准、推荐性标准、团体标准或者企业标准的编号和名称。 -/
-@[legal_model] structure Art27DisclosureOutcome where
-  /-- 企业执行标准时，公开该标准编号和名称的义务成立 -/
-  dutyApplies : FactStatus
-  /-- 企业未公开其执行的强制性标准、推荐性标准、团体标准或者企业标准的编号和名称 -/
-  violated : FactStatus
-
-@[legal_model] def art27StandardDisclosureDuty :
-    LegalModel (FactStatus → FactStatus → Art27DisclosureOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_007", "2018-01-01"⟩ 27 "1"
-        "国家实行团体标准、企业标准自我声明公开和监督制度。企业应当公开其执行的强制性标准、推荐性标准、团体标准或者企业标准的编号和名称；企业执行自行制定的企业标准的，还应当公开产品、服务的功能指标和产品的性能指标。"
-     methods := [.literal]
-     conclusion := "企业执行强制性标准、推荐性标准、团体标准或者企业标准（`executesStandard`）时，公开该标准编号和名称（`numberAndNamePublic`）的义务（`dutyApplies`）成立；义务成立而未公开编号和名称的，违反（`violated`）成立；义务成立而公开情况未定的，未定；企业不执行相关标准的，本模型不设该义务。"
-     scopeNote := "只核第27条第1款企业应当公开其执行的强制性标准、推荐性标准、团体标准或者企业标准的编号和名称的义务。企业执行自行制定的企业标准时还应当公开产品、服务的功能指标和产品的性能指标的义务另设模型；通过标准信息公共服务平台公开的鼓励性规定不在本模型设为义务。企业是否执行相关标准、是否公开编号和名称由适用者作为外部事实认定。"
-     externalFacts := [
-       "企业是否执行强制性标准、推荐性标准、团体标准或者企业标准（`executesStandard`）",
-       "企业是否公开其执行标准的编号和名称（`numberAndNamePublic`）"
-     ] },
-   fun executesStandard numberAndNamePublic =>
-     let duty := executesStandard
-     { dutyApplies := duty
-       violated := duty.and numberAndNamePublic.not }⟩
-
--- `executesStandard`：企业执行强制性标准、推荐性标准、团体标准或者企业标准
--- `numberAndNamePublic`：企业公开其执行标准的编号和名称
-
-theorem art27_disclosure_duty_iff (a b : FactStatus) :
-    (art27StandardDisclosureDuty.expected a b).dutyApplies = .established ↔
-      a = .established := by
-  cases a <;> cases b <;> decide
-
-theorem art27_disclosure_duty_negated_iff (a b : FactStatus) :
-    (art27StandardDisclosureDuty.expected a b).dutyApplies = .negated ↔
-      a = .negated := by
-  cases a <;> cases b <;> decide
-
-theorem art27_disclosure_duty_undetermined_iff (a b : FactStatus) :
-    (art27StandardDisclosureDuty.expected a b).dutyApplies = .undetermined ↔
-      a = .undetermined := by
-  cases a <;> cases b <;> decide
-
-theorem art27_disclosure_violation_iff (a b : FactStatus) :
-    (art27StandardDisclosureDuty.expected a b).violated = .established ↔
-      a = .established ∧ b = .negated := by
-  cases a <;> cases b <;> decide
-
-theorem art27_disclosure_violation_negated_iff (a b : FactStatus) :
-    (art27StandardDisclosureDuty.expected a b).violated = .negated ↔
-      a = .negated ∨ b = .established := by
-  cases a <;> cases b <;> decide
-
-theorem art27_disclosure_violation_undetermined_iff (a b : FactStatus) :
-    (art27StandardDisclosureDuty.expected a b).violated = .undetermined ↔
-      (a = .undetermined ∧ b ≠ .established) ∨ (a ≠ .negated ∧ b = .undetermined) := by
-  cases a <;> cases b <;> decide
-
-/-- 第27条第1款：企业执行自行制定的企业标准的，还应当公开产品、服务的功能指标和产品的性能指标。 -/
-@[legal_model] structure Art27SelfStandardIndicatorsOutcome where
-  /-- 企业执行自行制定的企业标准时，公开功能指标和性能指标的义务成立 -/
-  dutyApplies : FactStatus
-  /-- 未公开编号和名称、或者未公开功能指标和性能指标 -/
-  violated : FactStatus
-
-@[legal_model] def art27SelfStandardIndicatorsDuty :
-    LegalModel (FactStatus → FactStatus → FactStatus → Art27SelfStandardIndicatorsOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_007", "2018-01-01"⟩ 27 "1"
-        "企业执行自行制定的企业标准的，还应当公开产品、服务的功能指标和产品的性能指标。"
-     methods := [.literal]
-     conclusion := "企业执行自行制定的企业标准（`executesSelfDevelopedStandard`）时，公开该标准编号和名称（`numberAndNamePublic`）并公开产品、服务的功能指标和产品的性能指标（`indicatorsPublic`）的义务（`dutyApplies`）成立；义务成立而两项中任一项未履行的，违反（`violated`）成立；义务成立而两项均未明确否定且至少一项未定的，未定；不执行自行制定的企业标准的，本模型不设该义务。"
-     scopeNote := "只核第27条第1款企业执行自行制定的企业标准时除公开编号和名称外还应当公开产品、服务的功能指标和产品的性能指标的义务。企业执行其他标准时公开编号和名称的义务另设模型。功能指标和性能指标的具体内容、公开方式和平台要求不在本模型展开；是否执行自行制定的企业标准、是否公开指标作为外部事实提供。"
-     externalFacts := [
-       "企业是否执行自行制定的企业标准（`executesSelfDevelopedStandard`）",
-       "企业是否公开该标准的编号和名称（`numberAndNamePublic`）",
-       "企业是否公开产品、服务的功能指标和产品的性能指标（`indicatorsPublic`）"
-     ] },
-   fun executesSelfDevelopedStandard numberAndNamePublic indicatorsPublic =>
-     let duty := executesSelfDevelopedStandard
-     { dutyApplies := duty
-       violated := duty.and (numberAndNamePublic.and indicatorsPublic).not }⟩
-
--- `executesSelfDevelopedStandard`：企业执行自行制定的企业标准
--- `numberAndNamePublic`：企业公开该标准编号和名称
--- `indicatorsPublic`：企业公开产品、服务的功能指标和产品的性能指标
-
-theorem art27_self_indicators_duty_iff (a b c : FactStatus) :
-    (art27SelfStandardIndicatorsDuty.expected a b c).dutyApplies = .established ↔
-      a = .established := by
-  cases a <;> cases b <;> cases c <;> decide
-
-theorem art27_self_indicators_duty_negated_iff (a b c : FactStatus) :
-    (art27SelfStandardIndicatorsDuty.expected a b c).dutyApplies = .negated ↔
-      a = .negated := by
-  cases a <;> cases b <;> cases c <;> decide
-
-theorem art27_self_indicators_duty_undetermined_iff (a b c : FactStatus) :
-    (art27SelfStandardIndicatorsDuty.expected a b c).dutyApplies = .undetermined ↔
-      a = .undetermined := by
-  cases a <;> cases b <;> cases c <;> decide
-
-theorem art27_self_indicators_violation_iff (a b c : FactStatus) :
-    (art27SelfStandardIndicatorsDuty.expected a b c).violated = .established ↔
-      a = .established ∧ (b = .negated ∨ c = .negated) := by
-  cases a <;> cases b <;> cases c <;> decide
-
-theorem art27_self_indicators_violation_negated_iff (a b c : FactStatus) :
-    (art27SelfStandardIndicatorsDuty.expected a b c).violated = .negated ↔
-      a = .negated ∨ (b = .established ∧ c = .established) := by
-  cases a <;> cases b <;> cases c <;> decide
-
-theorem art27_self_indicators_violation_undetermined_iff (a b c : FactStatus) :
-    (art27SelfStandardIndicatorsDuty.expected a b c).violated = .undetermined ↔
-      (a = .undetermined ∧ ¬ (b = .established ∧ c = .established)) ∨
-        (a ≠ .negated ∧ ((b = .undetermined ∧ c ≠ .negated) ∨ (b ≠ .negated ∧ c = .undetermined))) := by
-  cases a <;> cases b <;> cases c <;> decide
-
-/-- 第27条第2款：企业应当按照标准组织生产经营活动，其生产的产品、提供的服务应当符合企业公开标准的技术要求。 -/
-@[legal_model] structure Art27ConformityOutcome where
-  /-- 企业按照标准组织生产经营活动时，产品、服务应当符合企业公开标准技术要求的义务成立 -/
-  dutyApplies : FactStatus
-  /-- 企业生产的产品、提供的服务不符合企业公开标准的技术要求 -/
-  violated : FactStatus
-
-@[legal_model] def art27StandardConformityDuty :
-    LegalModel (FactStatus → FactStatus → Art27ConformityOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_007", "2018-01-01"⟩ 27 "2"
-        "企业应当按照标准组织生产经营活动，其生产的产品、提供的服务应当符合企业公开标准的技术要求。"
-     methods := [.literal]
-     conclusion := "企业按照标准组织生产经营活动（`conductsProductionOrServiceActivities`）时，其生产的产品、提供的服务符合企业公开标准的技术要求（`conformsToPublicStandard`）的义务（`dutyApplies`）成立；义务成立而产品、服务不符合公开标准技术要求的，违反（`violated`）成立；义务成立而符合情况未定的，未定；未开展相关生产经营活动的，本模型不设该义务。"
-     scopeNote := "只核第27条第2款企业按照标准组织生产经营活动时其产品、服务应当符合企业公开标准技术要求的义务。第27条第1款企业标准自我声明公开义务另设模型。企业公开标准是否存在、产品服务是否符合其技术要求由适用者作为外部事实认定，不审查检验检测方法与判定规则。"
-     externalFacts := [
-       "企业是否按照标准组织生产经营活动（`conductsProductionOrServiceActivities`）",
-       "其生产的产品、提供的服务是否符合企业公开标准的技术要求（`conformsToPublicStandard`）"
-     ] },
-   fun conductsProductionOrServiceActivities conformsToPublicStandard =>
-     let duty := conductsProductionOrServiceActivities
-     { dutyApplies := duty
-       violated := duty.and conformsToPublicStandard.not }⟩
-
--- `conductsProductionOrServiceActivities`：企业按照标准组织生产经营活动
--- `conformsToPublicStandard`：产品、服务符合企业公开标准的技术要求
-
-theorem art27_conformity_duty_iff (a b : FactStatus) :
-    (art27StandardConformityDuty.expected a b).dutyApplies = .established ↔
-      a = .established := by
-  cases a <;> cases b <;> decide
-
-theorem art27_conformity_duty_negated_iff (a b : FactStatus) :
-    (art27StandardConformityDuty.expected a b).dutyApplies = .negated ↔
-      a = .negated := by
-  cases a <;> cases b <;> decide
-
-theorem art27_conformity_duty_undetermined_iff (a b : FactStatus) :
-    (art27StandardConformityDuty.expected a b).dutyApplies = .undetermined ↔
-      a = .undetermined := by
-  cases a <;> cases b <;> decide
-
-theorem art27_conformity_violation_iff (a b : FactStatus) :
-    (art27StandardConformityDuty.expected a b).violated = .established ↔
-      a = .established ∧ b = .negated := by
-  cases a <;> cases b <;> decide
-
-theorem art27_conformity_violation_negated_iff (a b : FactStatus) :
-    (art27StandardConformityDuty.expected a b).violated = .negated ↔
-      a = .negated ∨ b = .established := by
-  cases a <;> cases b <;> decide
-
-theorem art27_conformity_violation_undetermined_iff (a b : FactStatus) :
-    (art27StandardConformityDuty.expected a b).violated = .undetermined ↔
-      (a = .undetermined ∧ b ≠ .established) ∨ (a ≠ .negated ∧ b = .undetermined) := by
-  cases a <;> cases b <;> decide
 
 /-- 第29条第2款：国务院标准化行政主管部门和国务院有关行政主管部门、设区的市级以上地方人民政府标准化行政主管部门应当建立标准实施信息反馈和评估机制，根据反馈和评估情况对其制定的标准进行复审。标准的复审周期一般不超过五年。 -/
 @[legal_model] def art29StandardReviewCycle :
