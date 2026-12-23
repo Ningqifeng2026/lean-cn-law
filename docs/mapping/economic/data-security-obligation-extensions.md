@@ -10,4 +10,3 @@
 | 第35条 | 第35条前段：调取数据的程序义务。 公安机关、国家安全机关因依法维护国家安全或者侦查犯罪的需要调取数据，应当按照国家有关规定，经过严格的批准手续，依法进行。有权机关为实现法定目的而调取数据时程序义务成立；未按国家有关规定、未经严格批准手续或未依法进行的，违反成立。 | `art35_access_procedure_duty_duty_iff`、`art35_access_procedure_duty_duty_negated_iff`、`art35_access_procedure_duty_duty_undetermined_iff`、`art35_access_procedure_duty_violation_iff`、`art35_access_procedure_duty_violation_negated_iff`、`art35_access_procedure_duty_violation_undetermined_iff`、`art35_cooperation_duty_iff`、`art35_cooperation_duty_negated_iff`、`art35_cooperation_duty_undetermined_iff`、`art35_cooperation_violation_iff`、`art35_cooperation_violation_negated_iff`、`art35_cooperation_violation_undetermined_iff` |
 
 本模块补充第28条新技术研发取向、第34条许可义务、第35条调取程序义务与拒不配合的三值判定；第27、29–33、36条见 `ProtectionAndReporting`，第30–31条另见 `TieredLiability`。
-

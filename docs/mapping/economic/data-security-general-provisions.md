@@ -26,4 +26,3 @@
 | 第12条第2款 | 第12条第2款：投诉举报人信息保密与权益保护义务。 有关主管部门应当对投诉、举报人的相关信息予以保密，保护投诉、举报人的合法权益；主管部门掌握投诉、举报人信息时义务成立；未予保密或未保护其合法权益的，违反成立。 | `art12_reporter_confidentiality_duty_duty_iff`、`art12_reporter_confidentiality_duty_duty_negated_iff`、`art12_reporter_confidentiality_duty_duty_undetermined_iff`、`art12_reporter_confidentiality_duty_violation_iff`、`art12_reporter_confidentiality_duty_violation_negated_iff`、`art12_reporter_confidentiality_duty_violation_undetermined_iff` |
 
 本模块覆盖总则的立法目的、适用范围（含域外适用）、法定定义、治理职责、一般义务、行业自律、国际合作与投诉举报。
-

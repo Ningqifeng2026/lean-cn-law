@@ -24,7 +24,7 @@ open CnLaw CnLaw.Organization
      methods := [.literal]
      conclusion := "开展数据处理活动以及研究开发数据新技术，应当有利于促进经济社会发展、增进人民福祉，符合社会公德和伦理；从事该等活动时义务成立，未有利于经济社会发展或未符合公德伦理的，违反成立。"
      scopeNote := "本条为原则性义务条款，不含直接罚则；“有利于”“增进”由外部事实合并认定，模型不细分其程度。"
-     externalFacts := ["是否开展数据处理活动或研究开发数据新技术；是否有利于促进经济社会发展、增进人民福祉；是否符合社会公德和伦理。"] }, 
+     externalFacts := ["是否开展数据处理活动或研究开发数据新技术；是否有利于促进经济社会发展、增进人民福祉；是否符合社会公德和伦理。"] },
    fun conductsDataProcessingOrDevelopsNewTech promotesDevelopmentAndWellbeing conformsToPublicMoralsAndEthics => { obligationApplies := conductsDataProcessingOrDevelopsNewTech, violated := (conductsDataProcessingOrDevelopsNewTech).and (((promotesDevelopmentAndWellbeing).and (conformsToPublicMoralsAndEthics)).not) }⟩
 
 theorem art28_new_technology_principle_duty_iff (a b c : FactStatus) :
@@ -70,7 +70,7 @@ theorem art28_new_technology_principle_violation_undetermined_iff (a b c : FactS
      methods := [.literal]
      conclusion := "法律、行政法规规定提供数据处理相关服务应当取得行政许可的，服务提供者应当依法取得许可；法律、行政法规有许可要求且提供相关服务时义务成立，未取得许可的违反成立。"
      scopeNote := "本条的许可要求须由法律、行政法规明定（法律保留）；本模型不判断是否存在该等规范，只核对给定前提下的义务与违反成立与否。"
-     externalFacts := ["法律、行政法规是否规定提供数据处理相关服务应取得行政许可；是否提供数据处理相关服务；是否依法取得许可。"] }, 
+     externalFacts := ["法律、行政法规是否规定提供数据处理相关服务应取得行政许可；是否提供数据处理相关服务；是否依法取得许可。"] },
    fun lawRequiresAdministrativeLicense providesDataProcessingServices obtainsLicense => { dutyApplies := (lawRequiresAdministrativeLicense).and (providesDataProcessingServices), violated := ((lawRequiresAdministrativeLicense).and (providesDataProcessingServices)).and ((obtainsLicense).not) }⟩
 
 theorem art34_administrative_licensing_duty_duty_iff (a b c : FactStatus) :
@@ -116,7 +116,7 @@ theorem art34_administrative_licensing_duty_violation_undetermined_iff (a b c : 
      methods := [.literal]
      conclusion := "公安机关、国家安全机关因依法维护国家安全或者侦查犯罪的需要调取数据，应当按照国家有关规定，经过严格的批准手续，依法进行。有权机关为实现法定目的而调取数据时程序义务成立；未按国家有关规定、未经严格批准手续或未依法进行的，违反成立。"
      scopeNote := "本条程序义务的主体是公安机关、国家安全机关等有权机关；第 35 条后段的“有关组织、个人应当予以配合”另见 art35CooperationDuty 模型。"
-     externalFacts := ["是否为公安机关、国家安全机关；是否因依法维护国家安全或者侦查犯罪的需要；是否在调取数据；是否按照国家有关规定；是否经过严格的批准手续；是否依法进行。"] }, 
+     externalFacts := ["是否为公安机关、国家安全机关；是否因依法维护国家安全或者侦查犯罪的需要；是否在调取数据；是否按照国家有关规定；是否经过严格的批准手续；是否依法进行。"] },
    fun isPublicSecurityOrStateSecurityAuthority forNationalSecurityOrCriminalInvestigation collectsData compliesWithStateRegulations strictApprovalProcedure accordingToLaw => { dutyApplies := ((isPublicSecurityOrStateSecurityAuthority).and (forNationalSecurityOrCriminalInvestigation)).and (collectsData), violated := (((isPublicSecurityOrStateSecurityAuthority).and (forNationalSecurityOrCriminalInvestigation)).and (collectsData)).and ((((compliesWithStateRegulations).and (strictApprovalProcedure)).and (accordingToLaw)).not) }⟩
 
 theorem art35_access_procedure_duty_duty_iff (a b c d e f : FactStatus) :

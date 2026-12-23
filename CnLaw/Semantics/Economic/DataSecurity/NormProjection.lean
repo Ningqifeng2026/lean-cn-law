@@ -7,9 +7,8 @@ import CnLaw.Kernel.Organization
 
 https://www.npc.gov.cn/npc/c2/c30834/202106/t20210610_311888.html
 
-本模块只补齐全国库原文的实质字符映射（`.mappedText`），逐条和逐段对应第1至55条各款及
-各规则模型所引用的句段，使 NormVerify 的文本覆盖以“整段/整句映射”而非伪造细项抽取的方式闭合；
-不改变各章规则模型的事实判断与三值结论。
+本模块用 `.mappedText` 对应第1至55条各款和规则模型引用的句段。字符映射只说明原文覆盖范围。
+抽取记录与业务模型的语义对应仍须单独核验。
 -/
 
 namespace CnLaw.Semantics.Economic.DataSecurity.NormProjection
@@ -599,21 +598,6 @@ open CnLaw CnLaw.Organization
 
 @[legal_model] def nvArt24p1Q1Mapping : LegalModel.EnumerationMapping nvArt24p1Q1Scope :=
   nvArt24p1Q1Scope.mapSingle "国家建立数据安全审查制度，对影响或者可能影响国家安全的数据处理活动进行国家安全审查。"
-
-/-- 第24条引文片段 2 的原文字符映射。 -/
-@[legal_model, legal_non_action] inductive NvArt24p1Q2Clause where
-  | mappedText
-  deriving DecidableEq, Repr
-
-@[legal_model] def nvArt24p1Q2Scope : LegalModel (List NvArt24p1Q2Clause) :=
-  (LawSource.SourceText.inEdition ⟨"cn_05_061", "2021-06-10"⟩ (.ordinary 24) "1"
-    "依法作出的安全审查决定为最终决定。").literalModel
-    "对应第24条引文片段原文字符映射。"
-    "仅补齐原文实质字符映射，不伪造上游未抽取记录的投影。"
-    [.mappedText]
-
-@[legal_model] def nvArt24p1Q2Mapping : LegalModel.EnumerationMapping nvArt24p1Q2Scope :=
-  nvArt24p1Q2Scope.mapSingle "依法作出的安全审查决定为最终决定。"
 
 /-- 第24条引文片段 1 的原文字符映射。 -/
 @[legal_model, legal_non_action] inductive NvArt24p2Q1Clause where

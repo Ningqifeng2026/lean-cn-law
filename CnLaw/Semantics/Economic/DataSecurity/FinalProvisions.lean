@@ -25,7 +25,7 @@ open CnLaw CnLaw.Organization
      methods := [.literal]
      conclusion := "开展涉及国家秘密的数据处理活动的，适用《中华人民共和国保守国家秘密法》等法律、行政法规的规定；数据处理活动且涉及国家秘密两项同时成立时，保密法等法律、行政法规适用。"
      scopeNote := "本条为法律适用衔接条款，不自行设定具体义务或罚则；国家秘密的界定、保密措施与责任依保守国家秘密法等规定确定。"
-     externalFacts := ["是否开展数据处理活动；是否涉及国家秘密。"] }, 
+     externalFacts := ["是否开展数据处理活动；是否涉及国家秘密。"] },
    fun involvesStateSecrets carriesOutDataProcessing => { stateSecretsLawApplies := (involvesStateSecrets).and (carriesOutDataProcessing) }⟩
 
 theorem art53_state_secrets_law_applies_secrecy_law_applies_iff (a b : FactStatus) :
@@ -54,7 +54,7 @@ theorem art53_state_secrets_law_applies_secrecy_law_applies_undetermined_iff (a 
      methods := [.literal]
      conclusion := "在统计、档案工作中开展数据处理活动，或者开展涉及个人信息的数据处理活动的，除本法外还应当遵守有关法律、行政法规的规定；两类情形任一成立即触发其他法律、行政法规的叠加适用。"
      scopeNote := "本条为叠加适用条款，不列举被叠加的具体法律、行政法规；统计法、档案法、个人信息保护法等是否适用及其具体要求依各该规定确定。本法不因叠加适用而被排除。"
-     externalFacts := ["是否在统计、档案工作中开展数据处理活动；是否开展涉及个人信息的数据处理活动。"] }, 
+     externalFacts := ["是否在统计、档案工作中开展数据处理活动；是否开展涉及个人信息的数据处理活动。"] },
    fun inStatisticsOrArchivesWork involvesPersonalInformation => { otherLawsAlsoApply := (inStatisticsOrArchivesWork).or (involvesPersonalInformation) }⟩
 
 theorem art53_other_laws_also_apply_other_laws_also_apply_iff (a b : FactStatus) :
@@ -83,7 +83,7 @@ theorem art53_other_laws_also_apply_other_laws_also_apply_undetermined_iff (a b 
      methods := [.literal]
      conclusion := "军事数据安全保护的办法由中央军事委员会依据本法另行制定；属于军事数据安全保护且由中央军事委员会依据本法另行制定办法时，适用该特别办法。"
      scopeNote := "本条为授权立法条款，不直接设定行为义务或罚则；军事数据安全保护的具体规则以中央军事委员会另行制定的办法为准，其制定应依据本法。"
-     externalFacts := ["是否属于军事数据安全保护；是否由中央军事委员会依据本法另行制定办法。"] }, 
+     externalFacts := ["是否属于军事数据安全保护；是否由中央军事委员会依据本法另行制定办法。"] },
    fun militaryDataSecurityProtection measuresFormulatedByCMC => { separateMilitaryMeasuresApply := (militaryDataSecurityProtection).and (measuresFormulatedByCMC) }⟩
 
 theorem art54_military_data_security_measures_separate_measures_iff (a b : FactStatus) :
@@ -112,7 +112,7 @@ theorem art54_military_data_security_measures_separate_measures_undetermined_iff
      methods := [.literal]
      conclusion := "本法自 2021 年 9 月 1 日起施行；相关行为或事实发生在 2021 年 9 月 1 日及之后的，本法处于施行状态。"
      scopeNote := "仅判定本法的施行时间节点；施行前发生的行为原则上适用行为时的法律，本法的时间效力衔接依《立法法》等规定处理。"
-     externalFacts := ["相关行为或事实是否发生在 2021 年 9 月 1 日及之后。"] }, 
+     externalFacts := ["相关行为或事实是否发生在 2021 年 9 月 1 日及之后。"] },
    fun onOrAfterEffectiveDate => { lawInForce := onOrAfterEffectiveDate }⟩
 
 theorem art55_effective_date_in_force_iff (a : FactStatus) :

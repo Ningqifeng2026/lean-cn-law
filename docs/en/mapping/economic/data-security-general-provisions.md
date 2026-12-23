@@ -26,4 +26,3 @@ New module `CnLaw.Semantics.Economic.DataSecurity.GeneralProvisions`, theorem pr
 | Article 12(2) | Duty to keep complainants' and reporters' information confidential and protect their rights. | `art12_reporter_confidentiality_duty_duty_iff`、`art12_reporter_confidentiality_duty_duty_negated_iff`、`art12_reporter_confidentiality_duty_duty_undetermined_iff`、`art12_reporter_confidentiality_duty_violation_iff`、`art12_reporter_confidentiality_duty_violation_negated_iff`、`art12_reporter_confidentiality_duty_violation_undetermined_iff` |
 
 This module covers the legislative purpose, territorial and extraterritorial scope, statutory definitions, governance duties, general obligations, industry self-regulation, international cooperation and complaint reporting.
-

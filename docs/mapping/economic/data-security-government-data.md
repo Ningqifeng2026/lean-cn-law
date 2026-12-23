@@ -13,4 +13,3 @@
 | 第43条 | 第43条：法律、法规授权的公共管理组织准用第五章规定。 法律、法规授权的具有管理公共事务职能的组织，为履行法定职责开展数据处理活动的，适用第五章政务数据安全与开放的规定；授权依据、公共事务职能、数据处理活动与法定职责目的四项同时成立时准用成立。 | `art43_authorized_public_affairs_organizations_chapter_applies_iff`、`art43_authorized_public_affairs_organizations_chapter_applies_negated_iff`、`art43_authorized_public_affairs_organizations_chapter_applies_undetermined_iff` |
 
 本模块覆盖电子政务数据质量、国家机关的数据安全管理制度、委托处理、政务数据公开、开放目录与平台以及授权公共管理组织的准用；第38条见 `ProtectionAndReporting`。
-

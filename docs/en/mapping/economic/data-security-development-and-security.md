@@ -17,4 +17,3 @@ New module `CnLaw.Semantics.Economic.DataSecurity.DevelopmentAndSecurity`, theor
 | Article 20 | Education and talent cultivation in the data security field. | `art20_education_and_talent_support_support_scope_iff`、`art20_education_and_talent_support_support_scope_negated_iff`、`art20_education_and_talent_support_support_scope_undetermined_iff` |
 
 This module covers the promotion-oriented provisions on coordinated development and security, the big-data strategy, digital-economy planning, smart public services, technology innovation, standards, testing and certification services, data trading and talent cultivation.
-

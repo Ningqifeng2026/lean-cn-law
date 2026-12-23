@@ -16,4 +16,3 @@
 | 第52条第2款 | 第52条第2款：违反本法的治安管理处罚与刑事责任衔接。 违反本法规定，构成违反治安管理行为的，依法给予治安管理处罚；构成犯罪的，依法追究刑事责任。违反本法且构成违反治安管理行为时治安处罚成立；违反本法且构成犯罪时刑事责任成立。 | `art52_public_security_criminal_liability_public_security_iff`、`art52_public_security_criminal_liability_public_security_negated_iff`、`art52_public_security_criminal_liability_public_security_undetermined_iff`、`art52_public_security_criminal_liability_criminal_iff`、`art52_public_security_criminal_liability_criminal_negated_iff`、`art52_public_security_criminal_liability_criminal_undetermined_iff` |
 
 本模块覆盖监管约谈、数据交易中介机构罚则、拒不配合数据调取、未经批准向外国司法或执法机构提供数据、国家机关责任人员处分、监管人员处分、转致处罚以及民事、治安与刑事责任衔接；第45、46条见 `TieredLiability`。
-

@@ -13,4 +13,3 @@ New module `CnLaw.Semantics.Economic.DataSecurity.GovernmentData`, theorem prefi
 | Article 43 | Organizations authorized by laws or regulations to manage public affairs are subject to Chapter 5 when processing data for statutory duties. | `art43_authorized_public_affairs_organizations_chapter_applies_iff`、`art43_authorized_public_affairs_organizations_chapter_applies_negated_iff`、`art43_authorized_public_affairs_organizations_chapter_applies_undetermined_iff` |
 
 This module covers e-government data quality, state organs' data security management systems, entrusted processing, government data disclosure, open catalogues and platforms, and application to authorized public-affairs organizations; Article 38 is in `ProtectionAndReporting`.
-

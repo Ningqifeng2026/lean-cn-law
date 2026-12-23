@@ -16,13 +16,13 @@ import CnLaw.Kernel.LegalModel.Attributes
   的重要数据义务不自动触发，适用的是第21条第2款的特别管理制度。
 - 第45条第1款的触发清单只列第27、29、30条；违反第21条分类分级、目录确定
   或重点保护义务本身没有被该款直接列举。第31条出境义务则另有第46条对应。
-- 单位罚款阶梯：一般基准[5,50]万元、一般加重[50,200]万元、核心数据[200,1000]万元、
+- 违法主体罚款阶梯：一般基准[5,50]万元、一般加重[50,200]万元、核心数据[200,1000]万元、
   重要数据出境基准[10,100]万元、出境严重[100,1000]万元。相邻档端点相接。
-- 第45条第2款只规定对单位的罚款，未规定对直接责任人员的罚款；第45条第1款与
-  第46条则同时规定单位与直接责任人员的罚款，形成结构差异。
-- 基准档对单位、个人均用"可以并处/可以处"（裁量），加重档用"处"（强制）。
+- 第45条第2款未另列直接责任人员罚款；第45条第1款与
+  第46条同时列明违法主体与直接责任人员的罚款。
+- 基准档对违法主体、直接责任人员分别用"可以并处/可以处"（裁量），加重档用"处"（强制）。
   从重事实明确否定时适用基准档，明确确认时升档，未确认时不输出罚款档位；
-  违法前提本身未确认时也不输出罚款。
+  第45条第1款和第46条的违法前提由调用方先行确认，未确认时不应调用相应的选档函数。
 -/
 
 namespace CnLaw.Semantics.Economic.DataSecurity.TieredLiability
@@ -207,7 +207,8 @@ structure FineBand where
   hi : Nat
   deriving DecidableEq, Repr
 
-/-- 一个法定罚款档：单位幅度、直接责任人员幅度（可缺省），以及两者是否裁量。
+/-- `org` 表示违法主体的罚款幅度。第45条第1款所列主体包括开展数据处理活动的组织、个人。
+`person` 表示另列的直接负责的主管人员和其他直接责任人员的罚款幅度，未另列时为 `none`。
 金额单位均为万元；裁量标记 true 表示"可以并处/可以处"，false 表示"处"。 -/
 @[legal_auxiliary "一个罚款档的数值与裁量标记载体，具体法律效果由各条 LegalModel 给出"]
 structure SanctionBand where
@@ -251,7 +252,7 @@ def exportSeriousBand : SanctionBand :=
   ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 45 "1"
         "开展数据处理活动的组织、个人不履行本法第二十七条、第二十九条、第三十条规定的数据安全保护义务的，由有关主管部门责令改正，给予警告，可以并处五万元以上五十万元以下罚款，对直接负责的主管人员和其他直接责任人员可以处一万元以上十万元以下罚款；拒不改正或者造成大量数据泄露等严重后果的，处五十万元以上二百万元以下罚款，并可以责令暂停相关业务、停业整顿、吊销相关业务许可证或者吊销营业执照，对直接负责的主管人员和其他直接责任人员处五万元以上二十万元以下罚款。"
      methods := [.literal]
-     conclusion := "已确认不履行第27、29、30条之一的数据安全保护义务时：明确否定拒不改正或造成大量数据泄露等严重后果的，适用基准档，对单位可并处5万至50万元、对直接责任人员可处1万至10万元；明确确认该等事实的，适用加重档，对单位处50万至200万元、对直接责任人员处5万至20万元；该事实未确认时不出档。"
+     conclusion := "已确认不履行第27、29、30条之一的数据安全保护义务时：明确否定拒不改正或造成大量数据泄露等严重后果的，适用基准档，对开展数据处理活动的组织、个人可并处5万至50万元、对直接责任人员可处1万至10万元；明确确认该等事实的，适用加重档，对该组织、个人处50万至200万元、对直接责任人员处5万至20万元；该事实未确认时不出档。"
      scopeNote := "只模型化罚款幅度与裁量方式；责令改正、警告、暂停业务、停业整顿、吊销证照等后果另计。违法前提本身须由外部先行确认，本模型不核第27、29、30条是否违反。后果事实明确否定（即不属拒不改正或造成大量数据泄露等严重后果）时适用基准档；明确确认时升档；未确认时不输出档位，不把未知当作否定。"
      externalFacts := ["是否拒不改正或者造成大量数据泄露等严重后果。"] },
    fun aggravated =>
@@ -272,7 +273,7 @@ theorem art45General_undetermined :
     art45GeneralPenalty.expected .undetermined = none := by
   decide
 
-/-- 第45条第1款基准档的字面金额与裁量位：单位5万–50万元（可以并处），
+/-- 第45条第1款基准档的字面金额与裁量位：违法主体5万–50万元（可以并处），
 直接责任人员1万–10万元（可以处）。 -/
 theorem art45General_base_literal :
     art45GeneralPenalty.expected .negated =
@@ -280,7 +281,7 @@ theorem art45General_base_literal :
              orgDiscretionary := true, personDiscretionary := true } := by
   decide
 
-/-- 第45条第1款加重档的字面金额与裁量位：单位50万–200万元（处），
+/-- 第45条第1款加重档的字面金额与裁量位：违法主体50万–200万元（处），
 直接责任人员5万–20万元（处）。 -/
 theorem art45General_aggravated_literal :
     art45GeneralPenalty.expected .established =
@@ -295,8 +296,8 @@ theorem art45General_aggravated_literal :
   ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 45 "2"
         "违反国家核心数据管理制度，危害国家主权、安全和发展利益的，由有关主管部门处二百万元以上一千万元以下罚款，并根据情况责令暂停相关业务、停业整顿、吊销相关业务许可证或者吊销营业执照；构成犯罪的，依法追究刑事责任。"
      methods := [.literal]
-     conclusion := "同时确认违反国家核心数据管理制度、危害国家主权、安全和发展利益的，对单位处200万至1000万元罚款；本款未规定对直接责任人员的罚款，只规定构成犯罪的依法追究刑事责任。"
-     scopeNote := "只模型化单位罚款幅度；责令暂停业务、停业整顿、吊销证照是'根据情况'的裁量后果，刑事责任另计。两个要件缺一或未确认时不输出罚款；核心数据管理制度的具体内容须另依规定确认。" },
+     conclusion := "同时确认违反国家核心数据管理制度、危害国家主权、安全和发展利益的，对违法主体处200万至1000万元罚款；本款未另列直接责任人员罚款。构成犯罪的，依法追究刑事责任。"
+     scopeNote := "只模型化违法主体罚款幅度；责令暂停业务、停业整顿、吊销证照是'根据情况'的裁量后果，刑事责任另计。两个要件缺一或未确认时不输出罚款；核心数据管理制度的具体内容须另依规定确认。" },
    fun breach harm =>
      match breach.and harm with
      | .established => some coreBand
@@ -321,7 +322,7 @@ theorem art45Core_no_individual_fine :
     coreBand.person = none := by
   decide
 
-/-- 第45条第2款的字面金额与裁量位：单位200万–1000万元（处），无直接责任人员罚款。 -/
+/-- 第45条第2款的字面金额与裁量位：违法主体200万–1000万元（处），无直接责任人员罚款。 -/
 theorem art45Core_literal :
     art45CorePenalty.expected .established .established =
       some { org := ⟨200, 1000⟩, person := none,
@@ -333,7 +334,7 @@ theorem art45Core_literal :
   ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 46 "1"
         "违反本法第三十一条规定，向境外提供重要数据的，由有关主管部门责令改正，给予警告，可以并处十万元以上一百万元以下罚款，对直接负责的主管人员和其他直接责任人员可以处一万元以上十万元以下罚款；情节严重的，处一百万元以上一千万元以下罚款，并可以责令暂停相关业务、停业整顿、吊销相关业务许可证或者吊销营业执照，对直接负责的主管人员和其他直接责任人员处十万元以上一百万元以下罚款。"
      methods := [.literal]
-     conclusion := "已确认违反第31条向境外提供重要数据时：明确否定情节严重的，适用基准档，对单位可并处10万至100万元、对直接责任人员可处1万至10万元；明确确认情节严重的，适用加重档，对单位处100万至1000万元、对直接责任人员处10万至100万元；情节严重未确认时不出档。"
+     conclusion := "已确认违反第31条向境外提供重要数据时：明确否定情节严重的，适用基准档，对违法主体可并处10万至100万元、对直接责任人员可处1万至10万元；明确确认情节严重的，适用加重档，对违法主体处100万至1000万元、对直接责任人员处10万至100万元；情节严重未确认时不出档。"
      scopeNote := "只模型化罚款幅度与裁量方式；责令改正、警告、暂停业务、停业整顿、吊销证照等后果另计。第31条适用于所有违反者，不限于关键信息基础设施运营者。情节严重明确否定时适用基准档；明确确认时升档；未确认时不输出档位，不把未知当作否定。"
      externalFacts := ["是否情节严重。"] },
    fun serious =>
@@ -354,7 +355,7 @@ theorem art46Export_undetermined :
     art46ExportPenalty.expected .undetermined = none := by
   decide
 
-/-- 第46条基准档的字面金额与裁量位：单位10万–100万元（可以并处），
+/-- 第46条基准档的字面金额与裁量位：违法主体10万–100万元（可以并处），
 直接责任人员1万–10万元（可以处）。 -/
 theorem art46Export_base_literal :
     art46ExportPenalty.expected .negated =
@@ -362,7 +363,7 @@ theorem art46Export_base_literal :
              orgDiscretionary := true, personDiscretionary := true } := by
   decide
 
-/-- 第46条情节严重档的字面金额与裁量位：单位100万–1000万元（处），
+/-- 第46条情节严重档的字面金额与裁量位：违法主体100万–1000万元（处），
 直接责任人员10万–100万元（处）。 -/
 theorem art46Export_serious_literal :
     art46ExportPenalty.expected .established =
@@ -372,7 +373,7 @@ theorem art46Export_serious_literal :
 
 /-! ## 四、阶梯之间的结构关系与触发清单 -/
 
-/-- 单位罚款阶梯的端点结构：相邻档相接，基准档低于加重档，核心数据档
+/-- 违法主体罚款阶梯的端点结构：相邻档相接，基准档低于加重档，核心数据档
 不承接一般违法档次。 -/
 theorem sanction_org_ladder :
     art45GeneralPenalty.expected .negated = some generalBaseBand ∧
@@ -401,8 +402,8 @@ theorem sanction_person_ladder :
     coreBand.person = none := by
   decide
 
-/-- 基准档对单位罚款是"可以并处"（裁量），加重档是"处"（强制）；
-第二档的两个个人幅度存在5万至10万元的重叠。 -/
+/-- 基准档对违法主体罚款是"可以并处"（裁量），加重档是"处"（强制）；
+第二档的两个直接责任人员罚款幅度存在5万至10万元的重叠。 -/
 theorem sanction_modality_and_overlap :
     art45GeneralPenalty.expected .negated = some generalBaseBand ∧
     art45GeneralPenalty.expected .established = some generalAggravatedBand ∧
@@ -429,6 +430,7 @@ def art46ExportTrigger : Nat := 31
 theorem article21_not_directly_triggered :
     art45GeneralPenalty.expected .negated = some generalBaseBand ∧
     importantExportRoute.expected false = .otherProcessingMeasures ∧
+    art45GeneralTriggers = [27, 29, 30] ∧
     (21 : Nat) ∉ art45GeneralTriggers ∧
     (21 : Nat) ≠ art46ExportTrigger ∧
     (31 : Nat) ∉ art45GeneralTriggers ∧

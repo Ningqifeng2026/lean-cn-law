@@ -17,4 +17,3 @@
 | 第20条 | 第20条：数据安全领域教育与人才培养。 国家支持教育、科研机构和企业等开展数据开发利用技术和数据安全相关教育和培训，培养专业人才，促进人才交流；属于三项之一即落入国家支持范围。 | `art20_education_and_talent_support_support_scope_iff`、`art20_education_and_talent_support_support_scope_negated_iff`、`art20_education_and_talent_support_support_scope_undetermined_iff` |
 
 本模块覆盖统筹发展与安全、大数据战略、数字经济规划、公共服务智能化、技术创新、标准体系、检测评估服务、数据交易与人才培养等促进型条款。
-

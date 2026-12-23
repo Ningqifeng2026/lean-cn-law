@@ -11,4 +11,3 @@
 | 第55条 | 第55条：本法自 2021 年 9 月 1 日起施行。 本法自 2021 年 9 月 1 日起施行；相关行为或事实发生在 2021 年 9 月 1 日及之后的，本法处于施行状态。 | `art55_effective_date_in_force_iff`、`art55_effective_date_in_force_negated_iff`、`art55_effective_date_in_force_undetermined_iff` |
 
 本模块覆盖涉及国家秘密的数据处理、统计与档案以及个人信息数据处理的叠加适用、军事数据安全保护办法的授权立法和本法施行日期。
-
