@@ -11,3 +11,4 @@ New module `CnLaw.Semantics.Economic.DataSecurity.FinalProvisions`, theorem pref
 | Article 55 | The Law takes effect on September 1, 2021. | `art55_effective_date_in_force_iff`、`art55_effective_date_in_force_negated_iff`、`art55_effective_date_in_force_undetermined_iff` |
 
 This module covers processing involving state secrets, cumulative application of other laws to statistical, archival and personal-information processing, delegated legislation for military data security, and the effective date of the Law.
+

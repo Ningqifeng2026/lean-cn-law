@@ -861,6 +861,24 @@
   "law_id": "cn_05_061",
   "article": "12",
   "module": "CnLaw.Semantics.Economic.DataSecurity.GeneralProvisions",
+  "theorem": "CnLaw.Semantics.Economic.DataSecurity.GeneralProvisions.art12_complaint_reporting_right_exercise_iff"
+ },
+ {
+  "law_id": "cn_05_061",
+  "article": "12",
+  "module": "CnLaw.Semantics.Economic.DataSecurity.GeneralProvisions",
+  "theorem": "CnLaw.Semantics.Economic.DataSecurity.GeneralProvisions.art12_complaint_reporting_right_exercise_negated_iff"
+ },
+ {
+  "law_id": "cn_05_061",
+  "article": "12",
+  "module": "CnLaw.Semantics.Economic.DataSecurity.GeneralProvisions",
+  "theorem": "CnLaw.Semantics.Economic.DataSecurity.GeneralProvisions.art12_complaint_reporting_right_exercise_undetermined_iff"
+ },
+ {
+  "law_id": "cn_05_061",
+  "article": "12",
+  "module": "CnLaw.Semantics.Economic.DataSecurity.GeneralProvisions",
   "theorem": "CnLaw.Semantics.Economic.DataSecurity.GeneralProvisions.art12_complaint_handling_duty_duty_iff"
  },
  {
