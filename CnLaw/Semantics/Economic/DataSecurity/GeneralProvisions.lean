@@ -235,13 +235,13 @@ theorem art4_governance_duty_violation_undetermined_iff (a b c d : FactStatus) :
 
 
 
-@[legal_auxiliary "第4条回归：主体成立、两项要求成立而第三项待核时，义务成立、违反待核"]
+-- 第4条回归：主体成立、两项要求成立而第三项待核时，义务成立、违反待核
 theorem art4_violation_undetermined_when_requirement_unknown :
     (art4GovernanceDuty.expected .established .established .established .undetermined).dutyApplies = .established ∧
     (art4GovernanceDuty.expected .established .established .established .undetermined).violated = .undetermined := by
   decide
 
-@[legal_auxiliary "第4条回归：义务成立且任一要求被明确否定时，违反成立"]
+-- 第4条回归：义务成立且任一要求被明确否定时，违反成立
 theorem art4_violation_established_when_requirement_negated :
     (art4GovernanceDuty.expected .established .established .established .negated).violated = .established := by
   decide
@@ -619,13 +619,13 @@ theorem art12_complaint_reporting_right_exercise_undetermined_iff (a b c : FactS
 
 
 
-@[legal_auxiliary "第12条反例回归：主体与违法行为成立、尚未投诉举报时，投诉举报权仍成立而行使否定"]
+-- 第12条反例回归：主体与违法行为成立、尚未投诉举报时，投诉举报权仍成立而行使否定
 theorem art12_right_holds_without_exercise :
     (art12ComplaintReportingRight.expected .established .established .negated).rightApplies = .established ∧
     (art12ComplaintReportingRight.expected .established .established .negated).rightExercised = .negated := by
   decide
 
-@[legal_auxiliary "第12条反例回归：向有关主管部门提出投诉举报时，权利行使成立"]
+-- 第12条反例回归：向有关主管部门提出投诉举报时，权利行使成立
 theorem art12_exercise_holds_when_complaint_to_competent_department :
     (art12ComplaintReportingRight.expected .established .established .established).rightExercised = .established := by
   decide

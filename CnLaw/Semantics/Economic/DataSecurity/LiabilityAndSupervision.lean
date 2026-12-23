@@ -189,25 +189,25 @@ theorem art48_foreign_judicial_law_enforcement_provision_aggravated_undetermined
 
 
 
-@[legal_auxiliary "第48条第2款回归：境内存储且其余要件成立时，基本责任与加重档均成立"]
+-- 第48条第2款回归：境内存储且其余要件成立时，基本责任与加重档均成立
 theorem art48_foreign_domestic_storage_both_established :
     (art48ForeignJudicialLawEnforcementProvision.expected .established .established .established .established .established).liabilityApplies = .established ∧
     (art48ForeignJudicialLawEnforcementProvision.expected .established .established .established .established .established).aggravatedLiabilityApplies = .established := by
   decide
 
-@[legal_auxiliary "第48条第2款回归：仅境外存储时，基本责任与加重档均否定"]
+-- 第48条第2款回归：仅境外存储时，基本责任与加重档均否定
 theorem art48_foreign_only_overseas_storage_negated :
     (art48ForeignJudicialLawEnforcementProvision.expected .established .established .negated .established .established).liabilityApplies = .negated ∧
     (art48ForeignJudicialLawEnforcementProvision.expected .established .established .negated .established .established).aggravatedLiabilityApplies = .negated := by
   decide
 
-@[legal_auxiliary "第48条第2款回归：存储地待核时，基本责任与加重档均待核"]
+-- 第48条第2款回归：存储地待核时，基本责任与加重档均待核
 theorem art48_foreign_storage_undetermined :
     (art48ForeignJudicialLawEnforcementProvision.expected .established .established .undetermined .established .established).liabilityApplies = .undetermined ∧
     (art48ForeignJudicialLawEnforcementProvision.expected .established .established .undetermined .established .established).aggravatedLiabilityApplies = .undetermined := by
   decide
 
-@[legal_auxiliary "第48条第2款回归：排除严重后果仅排除加重档，不否定基本责任"]
+-- 第48条第2款回归：排除严重后果仅排除加重档，不否定基本责任
 theorem art48_foreign_serious_consequences_negated_only_excludes_aggravated :
     (art48ForeignJudicialLawEnforcementProvision.expected .established .established .established .established .negated).liabilityApplies = .established ∧
     (art48ForeignJudicialLawEnforcementProvision.expected .established .established .established .established .negated).aggravatedLiabilityApplies = .negated := by

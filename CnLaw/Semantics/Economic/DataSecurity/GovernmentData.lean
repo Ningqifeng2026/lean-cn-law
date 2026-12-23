@@ -113,13 +113,13 @@ theorem art39_government_data_security_management_duty_violation_undetermined_if
 
 
 
-@[legal_auxiliary "第39条回归：主体待核而三项履行要求成立时，义务待核、违反否定"]
+-- 第39条回归：主体待核而三项履行要求成立时，义务待核、违反否定
 theorem art39_subject_unknown_duty_undetermined_violation_negated :
     (art39GovernmentDataSecurityManagementDuty.expected .undetermined .established .established .established).dutyApplies = .undetermined ∧
     (art39GovernmentDataSecurityManagementDuty.expected .undetermined .established .established .established).violated = .negated := by
   decide
 
-@[legal_auxiliary "第39条回归：主体成立且任一要求被明确否定时，违反成立"]
+-- 第39条回归：主体成立且任一要求被明确否定时，违反成立
 theorem art39_violation_established_when_requirement_negated :
     (art39GovernmentDataSecurityManagementDuty.expected .established .established .negated .established).violated = .established := by
   decide

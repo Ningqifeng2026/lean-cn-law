@@ -178,7 +178,7 @@ def art35CooperationStatus (authority purpose approval lawful : FactStatus) : Fa
 
 @[legal_model] def art35CooperationDuty :
     LegalModel (FactStatus → FactStatus → FactStatus → FactStatus → FactStatus → Art35CooperationDutyOutcome) :=
-  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-09-01"⟩ 35 "1" "公安机关、国家安全机关因依法维护国家安全或者侦查犯罪的需要调取数据，应当按照国家有关规定，经过严格的批准手续，依法进行，有关组织、个人应当予以配合。"
+  ⟨{ source := .inEdition ⟨"cn_05_061", "2021-06-10"⟩ 35 "1" "公安机关、国家安全机关因依法维护国家安全或者侦查犯罪的需要调取数据，应当按照国家有关规定，经过严格的批准手续，依法进行，有关组织、个人应当予以配合。"
      methods := [.literal]
      conclusion := "有权机关、法定目的、严格批准手续与依法进行四项全部成立时，有关组织、个人的配合义务成立；有权机关或法定目的被否定时，本条不产生配合义务；其余情形（含批准手续或依法要件被否定、未查明）配合义务未定。配合义务成立而相对人未予配合的，违反成立。"
      scopeNote := "本条只规定合规调取时相对人应当配合，并未规定要件欠缺时相对人可以拒绝配合或仍应配合，故要件瑕疵情形一律记为未定而非否定。"
