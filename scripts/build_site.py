@@ -2562,6 +2562,84 @@ def check_isolated_pages(root: Path, targets: list[tuple[Path, str, str]], base:
     return errors
 
 
+PHASE3_DOC_SECTIONS = (
+    ("docs/findings-for-public.md", "zh", "findings"),
+    ("docs/en/findings-for-public.md", "en", "findings"),
+    ("docs/amendment-proposals.md", "zh", "amendments"),
+    ("docs/en/amendment-proposals.md", "en", "amendments"),
+)
+
+
+def _markdown_headings(markdown: str) -> list[tuple[int, str]]:
+    """Return level 2-4 ATX headings outside fenced code blocks."""
+    headings: list[tuple[int, str]] = []
+    fenced = False
+    for line in markdown.splitlines():
+        stripped = line.strip()
+        if stripped.startswith("```"):
+            fenced = not fenced
+            continue
+        if fenced:
+            continue
+        match = re.match(r"^(#{2,4})\s+(.+?)\s*$", stripped)
+        if match:
+            headings.append((len(match.group(1)), match.group(2)))
+    return headings
+
+
+def _phase3_section(page: str, anchor: str) -> str:
+    start = page.find(f'<section id="{anchor}">')
+    if start < 0:
+        return ""
+    end = page.find("</section>", start)
+    return page[start:end] if end >= 0 else page[start:]
+
+
+def _plain_heading_text(fragment: str) -> str:
+    return html.unescape(re.sub(r"<[^>]+>", "", fragment)).strip()
+
+
+def check_phase3_heading_projection(root: Path, base: str | None, pages: dict[str, str]) -> list[str]:
+    """Require headings added to the Phase-3 research docs to render inside the matching anchor section.
+
+    ``site/{,en/}research/phase-3.html`` is a volatile page regenerated after merge, so a topic PR keeps
+    the base snapshot. Rendering the page in memory here still proves that each new subsection heading
+    lands inside ``#findings`` or ``#amendments``, making that snapshot lag machine-visible.
+    """
+    if base is None:
+        return []
+    errors: list[str] = []
+    for rel, lang, anchor in PHASE3_DOC_SECTIONS:
+        path = root / rel
+        if not path.is_file():
+            continue
+        try:
+            previous = read_base_file(root, base, rel)
+        except TopicBaseError as exc:
+            errors.append(str(exc))
+            continue
+        current = _markdown_headings(path.read_text(encoding="utf-8"))
+        known = set(_markdown_headings(previous or ""))
+        added = [title for level, title in current if (level, title) not in known]
+        if not added:
+            continue
+        section = _phase3_section(pages.get(lang, ""), anchor)
+        if not section:
+            errors.append(f"Cannot find section #{anchor} in the rendered phase-3 page for {rel}")
+            continue
+        rendered = {
+            _plain_heading_text(inner)
+            for inner in re.findall(r"<h[234][^>]*>(.*?)</h[234]>", section, flags=re.S)
+        }
+        for title in added:
+            expected = _plain_heading_text(render_inline(title, path, lang, in_research_page=True))
+            if expected not in rendered:
+                errors.append(
+                    f"New heading in {rel} does not reach phase-3.html section #{anchor}: {title}"
+                )
+    return errors
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Build synchronized bilingual site pages (ZH & EN)")
     parser.add_argument("--check", action="store_true", help="Verify generated HTML files are up to date")
@@ -2683,6 +2761,19 @@ def main(argv: list[str] | None = None) -> int:
         if link_errors:
             print(*link_errors, sep="\n", file=sys.stderr)
             return 1
+        if not args.exclude_phase3:
+            rendered_volatile = dict(volatile_outputs)
+            projection_errors = check_phase3_heading_projection(
+                ROOT,
+                args.base,
+                {
+                    "zh": rendered_volatile.get(SITE_DIR / "research" / "phase-3.html", ""),
+                    "en": rendered_volatile.get(EN_SITE_DIR / "research" / "phase-3.html", ""),
+                },
+            )
+            if projection_errors:
+                print(*projection_errors, sep="\n", file=sys.stderr)
+                return 1
 
     tracked = volatile_outputs + outputs
     generated = tracked + review_outputs

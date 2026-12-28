@@ -392,3 +392,67 @@ class SiteOutputTests(unittest.TestCase):
         errors = site_output.check_site(self.site, self.overlay)
         for path in ("en/pilot.html", "assets/contributors.json", "missing.js"):
             self.assertTrue(any(path in e for e in errors))
+
+
+class Phase3HeadingProjectionTests(unittest.TestCase):
+    def _pages(self, findings_html: str) -> dict[str, str]:
+        return {
+            "zh": f'<section id="findings"><h2>研究发现与复核</h2>{findings_html}</section>',
+            "en": '<section id="findings"><h2>Findings</h2></section>',
+        }
+
+    def test_added_heading_must_render_inside_target_section(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "docs").mkdir()
+            (root / "docs" / "findings-for-public.md").write_text(
+                "## 已有小节\n\n正文\n\n## 新小节 `foo`\n\n正文\n", encoding="utf-8"
+            )
+            with patch.object(build_site, "read_base_file", return_value="## 已有小节\n\n正文\n"):
+                self.assertEqual(
+                    build_site.check_phase3_heading_projection(
+                        root, "base", self._pages("<h3>已有小节</h3><h3>新小节 <code>foo</code></h3>")
+                    ),
+                    [],
+                )
+                missing = build_site.check_phase3_heading_projection(
+                    root, "base", self._pages("<h3>已有小节</h3>")
+                )
+                no_section = build_site.check_phase3_heading_projection(root, "base", {"zh": "<p>stale</p>"})
+        self.assertEqual(len(missing), 1)
+        self.assertIn("docs/findings-for-public.md", missing[0])
+        self.assertIn("#findings", missing[0])
+        self.assertIn("新小节", missing[0])
+        self.assertEqual(len(no_section), 1)
+        self.assertIn("#findings", no_section[0])
+
+    def test_unchanged_headings_and_fenced_blocks_are_not_required(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "docs").mkdir()
+            base_md = "## 已有小节\n\n```text\n## 注释里的井号\n```\n"
+            (root / "docs" / "findings-for-public.md").write_text(
+                base_md + "\n```text\n## 新加的注释井号\n```\n\n### 已有三级小节\n", encoding="utf-8"
+            )
+            with patch.object(build_site, "read_base_file", return_value=base_md + "\n### 已有三级小节\n"):
+                self.assertEqual(
+                    build_site.check_phase3_heading_projection(
+                        root, "base", self._pages("<h3>已有小节</h3>")
+                    ),
+                    [],
+                )
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "docs").mkdir()
+            (root / "docs" / "findings-for-public.md").write_text("## 已有小节\n", encoding="utf-8")
+            with patch.object(build_site, "read_base_file", return_value=None):
+                self.assertEqual(
+                    build_site.check_phase3_heading_projection(
+                        root, "base", self._pages("<h3>已有小节</h3>")
+                    ),
+                    [],
+                )
+            self.assertEqual(
+                build_site.check_phase3_heading_projection(root, None, {"zh": "<p>stale</p>"}),
+                [],
+            )
