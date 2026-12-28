@@ -557,6 +557,37 @@ class ApiPaginationAndApplyTests(unittest.TestCase):
         self.assertEqual(by_num[2].reason, "already_nudged_same_sha")
         self.assertEqual(by_num[3].action, "nudge")
 
+    def test_fetch_open_draft_prs_backfills_truncated_review_history(self) -> None:
+        draft_long = _make_pr(4, is_draft=True, reviews_has_prev=True, reviews=[])
+        rest_reviews = [
+            {
+                "state": "COMMENTED",
+                "body": "LGTM",
+                "submitted_at": _iso(NOW - timedelta(hours=10)),
+                "user": {"login": "peer", "type": "User"},
+            }
+        ]
+        with patch.object(nudge, "_gh_graphql", return_value=self._gql_page([draft_long])) as gql, patch.object(
+            nudge, "_gh_request", return_value=(rest_reviews, {})
+        ) as rest:
+            drafts = nudge.fetch_open_draft_prs(nudge.DEFAULT_REPO, "tok")
+
+        self.assertEqual(gql.call_count, 1)
+        rest.assert_called_once()
+        self.assertIn("/pulls/4/reviews", rest.call_args.args[1])
+        decisions = nudge.plan_draft_nudges(drafts, now=NOW)
+        self.assertEqual(decisions[0].action, "nudge")
+
+        # A failing backfill keeps the truncated reviews connection and skips as incomplete_history.
+        with patch.object(nudge, "_gh_graphql", return_value=self._gql_page([draft_long])), patch.object(
+            nudge, "_gh_request", side_effect=RuntimeError("offline")
+        ) as rest:
+            drafts = nudge.fetch_open_draft_prs(nudge.DEFAULT_REPO, "tok")
+        rest.assert_called_once()
+        decisions = nudge.plan_draft_nudges(drafts, now=NOW)
+        self.assertEqual(decisions[0].action, "skip")
+        self.assertEqual(decisions[0].reason, "incomplete_history")
+
     @staticmethod
     def _gql_live_pr(pr: dict[str, object] | None) -> dict[str, object]:
         return {"repository": {"pullRequest": pr}}
@@ -575,6 +606,7 @@ class ApiPaginationAndApplyTests(unittest.TestCase):
         ]
         with (
             patch.object(nudge, "_gh_graphql", side_effect=pages) as fetch,
+            patch.object(nudge, "_gh_request", side_effect=RuntimeError("offline")) as rest,
             patch.object(nudge, "post_pr_comment", return_value="mock") as post,
         ):
             summary, rc = nudge.execute_nudge_run(repo=nudge.DEFAULT_REPO, token="tok", apply=True, now=NOW)
@@ -582,6 +614,8 @@ class ApiPaginationAndApplyTests(unittest.TestCase):
             query = " ".join(call.args[0].split())
             self.assertRegex(query, r"reviews\(last: \d+\) \{ pageInfo \{ hasPreviousPage \} "
                                     r"nodes \{ state body author \{ login __typename \}")
+        self.assertEqual(rest.call_count, 1)
+        self.assertIn("/pulls/2/reviews", rest.call_args.args[1])
         self.assertEqual(rc, 0)
         self.assertEqual(summary["skip_reasons"], {"opt_out": 1, "incomplete_history": 2})
         post.assert_called_once()

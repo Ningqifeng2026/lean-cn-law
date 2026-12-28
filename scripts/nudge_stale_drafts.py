@@ -845,12 +845,22 @@ def fetch_open_draft_prs(repo: str, token: str) -> list[dict[str, Any]]:
         for node in nodes:
             if not isinstance(node, dict) or node.get("isDraft") is not True:
                 continue
-            comments_field = node.get("comments")
-            page_info = comments_field.get("pageInfo") if isinstance(comments_field, dict) else None
-            if isinstance(page_info, dict) and page_info.get("hasPreviousPage") is True:
-                full_comments = fetch_all_pr_comments(repo, int(node["number"]), token)
+            for field, fetch in (("comments", fetch_all_pr_comments), ("reviews", fetch_all_pr_reviews)):
+                connection = node.get(field)
+                page_info = connection.get("pageInfo") if isinstance(connection, dict) else None
+                if not (isinstance(page_info, dict) and page_info.get("hasPreviousPage") is True):
+                    continue
+                try:
+                    full_nodes = fetch(repo, int(node["number"]), token)
+                except (RuntimeError, ValueError):
+                    # Keep the truncated connection so the draft is skipped as incomplete_history.
+                    continue
                 node = dict(node)
-                node["comments"] = {"pageInfo": {"hasPreviousPage": False}, "nodes": full_comments}
+                node[field] = {
+                    "pageInfo": {"hasPreviousPage": False, "hasNextPage": False},
+                    "totalCount": len(full_nodes),
+                    "nodes": full_nodes,
+                }
             drafts.append(node)
         info = page.get("pageInfo") or {}
         if info.get("hasNextPage") is False:
