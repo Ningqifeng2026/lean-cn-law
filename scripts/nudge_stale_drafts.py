@@ -757,6 +757,72 @@ def fetch_all_pr_comments(repo: str, number: int, token: str) -> list[dict[str, 
     return comments
 
 
+def fetch_all_pr_reviews(repo: str, number: int, token: str) -> list[dict[str, Any]]:
+    """Paginate REST pull-request reviews when a Draft PR has more reviews than one page."""
+    reviews: list[dict[str, Any]] = []
+    next_url: str | None = f"{API_BASE}/repos/{repo}/pulls/{number}/reviews?per_page=100"
+    seen_urls: set[str] = set()
+    while next_url:
+        if next_url in seen_urls:
+            raise RuntimeError(f"Repeated pagination URL while fetching reviews for #{number}")
+        seen_urls.add(next_url)
+        rows, headers = _gh_request("GET", next_url, token)
+        if not isinstance(rows, list):
+            raise RuntimeError(f"Unexpected review list response for #{number}")
+        for row in rows:
+            if not isinstance(row, dict):
+                raise RuntimeError(f"Unexpected review entry for #{number}")
+            user = row.get("user") if isinstance(row.get("user"), dict) else {}
+            reviews.append(
+                {
+                    "state": row.get("state"),
+                    "body": row.get("body"),
+                    "submittedAt": row.get("submitted_at"),
+                    "author": {"login": user.get("login") or "", "__typename": user.get("type") or ""},
+                }
+            )
+        match = LINK_NEXT_RE.search(headers.get("link", ""))
+        next_url = match.group(1) if match else None
+    return reviews
+
+
+def _history_connection_truncated(pr: dict[str, Any], field: str) -> bool:
+    connection = pr.get(field)
+    if not isinstance(connection, dict):
+        return False
+    page_info = connection.get("pageInfo")
+    return isinstance(page_info, dict) and page_info.get("hasPreviousPage") is True
+
+
+def backfill_truncated_live_history(
+    live_pr: dict[str, Any],
+    *,
+    repo: str,
+    number: int,
+    token: str,
+) -> dict[str, Any]:
+    """Complete truncated comment/review connections on a live PR node before re-evaluating it.
+
+    A connection that cannot be completed (fetch error) is left truncated so the live recheck
+    keeps failing closed with ``incomplete_history`` instead of nudging on partial history.
+    """
+    completed = dict(live_pr)
+    fetchers = (("comments", fetch_all_pr_comments), ("reviews", fetch_all_pr_reviews))
+    for field, fetch in fetchers:
+        if not _history_connection_truncated(live_pr, field):
+            continue
+        try:
+            nodes = fetch(repo, number, token)
+        except (RuntimeError, ValueError):
+            continue
+        completed[field] = {
+            "pageInfo": {"hasPreviousPage": False, "hasNextPage": False},
+            "totalCount": len(nodes),
+            "nodes": nodes,
+        }
+    return completed
+
+
 def fetch_open_draft_prs(repo: str, token: str) -> list[dict[str, Any]]:
     """Fetch all open Draft PRs in ``repo`` using paginated GraphQL queries."""
     if not VALID_REPO_RE.fullmatch(repo):
@@ -917,6 +983,8 @@ def confirm_live_draft_nudge(
             detail="Missing or invalid expected head commit OID",
         )
     live_pr = fetch_live_draft_pr(repo, number, token)
+    if isinstance(live_pr, dict):
+        live_pr = backfill_truncated_live_history(live_pr, repo=repo, number=number, token=token)
     return recheck_live_draft_pr(
         live_pr,
         number=number,

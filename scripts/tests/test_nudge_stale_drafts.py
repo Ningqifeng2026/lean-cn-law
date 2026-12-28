@@ -796,6 +796,7 @@ class ApiPaginationAndApplyTests(unittest.TestCase):
                 with (
                     patch.object(nudge, "fetch_open_draft_prs", return_value=[scanned]),
                     patch.object(nudge, "_gh_graphql", return_value=self._gql_live_pr(live_pr)),
+                    patch.object(nudge, "_gh_request", side_effect=RuntimeError("offline")) as gh,
                     patch.object(nudge, "post_pr_comment") as post,
                 ):
                     summary, rc = nudge.execute_nudge_run(repo=nudge.DEFAULT_REPO, token="tok", apply=True, now=NOW)
@@ -804,10 +805,99 @@ class ApiPaginationAndApplyTests(unittest.TestCase):
                 self.assertEqual(summary["posted_count"], 0)
                 self.assertEqual(len(summary["skipped_at_apply"]), 1)
                 self.assertEqual(summary["skipped_at_apply"][0]["reason"], "incomplete_history")
-                with patch.object(nudge, "_gh_graphql", return_value=self._gql_live_pr(live_pr)):
+                if label in ("comments:truncated", "reviews:truncated"):
+                    # Truncated history is backfilled over REST before giving up; the offline stub keeps it fail-closed.
+                    self.assertEqual(gh.call_count, 1)
+                else:
+                    gh.assert_not_called()
+                with (
+                    patch.object(nudge, "_gh_graphql", return_value=self._gql_live_pr(live_pr)),
+                    patch.object(nudge, "_gh_request", side_effect=RuntimeError("offline")),
+                ):
                     self.assertFalse(
                         nudge.confirm_still_matching_draft(nudge.DEFAULT_REPO, 602, head, "tok", now=NOW)
                     )
+
+    def test_live_recheck_backfills_truncated_history_before_deciding(self) -> None:
+        head = "aaaa7777" + "0" * 32
+        scanned = _make_pr(603, head_oid=head, hours_ago=8.0, ci_state="SUCCESS")
+        truncated = _make_pr(603, head_oid=head, hours_ago=8.0, ci_state="SUCCESS")
+        truncated["comments"] = {"pageInfo": {"hasPreviousPage": True}, "nodes": []}
+        truncated["reviews"] = {"pageInfo": {"hasPreviousPage": True}, "nodes": []}
+
+        def rest_ok(method: str, url: str, token: str) -> tuple[object, dict[str, str]]:
+            if "/issues/603/comments" in url:
+                return (
+                    [
+                        {
+                            "body": f"讨论 {i}",
+                            "created_at": _iso(NOW - timedelta(minutes=30)),
+                            "user": {"login": "contributor1", "type": "User"},
+                        }
+                        for i in range(150)
+                    ],
+                    {},
+                )
+            if "/pulls/603/reviews" in url:
+                return (
+                    [
+                        {
+                            "state": "COMMENTED",
+                            "body": "LGTM",
+                            "user": {"login": "peer", "type": "User"},
+                            "submitted_at": _iso(NOW - timedelta(minutes=20)),
+                        }
+                    ],
+                    {},
+                )
+            raise AssertionError(f"unexpected REST call {method} {url}")
+
+        with (
+            patch.object(nudge, "fetch_open_draft_prs", return_value=[scanned]),
+            patch.object(nudge, "_gh_graphql", return_value=self._gql_live_pr(truncated)),
+            patch.object(nudge, "_gh_request", side_effect=rest_ok) as gh,
+            patch.object(nudge, "post_pr_comment") as post,
+        ):
+            summary, rc = nudge.execute_nudge_run(repo=nudge.DEFAULT_REPO, token="tok", apply=True, now=NOW)
+        self.assertEqual(rc, 0)
+        post.assert_called_once()
+        self.assertEqual(summary["posted_count"], 1)
+        self.assertEqual(gh.call_count, 2)
+        called_urls = [call.args[1] for call in gh.call_args_list]
+        self.assertTrue(any("/issues/603/comments" in url for url in called_urls))
+        self.assertTrue(any("/pulls/603/reviews" in url for url in called_urls))
+
+        def rest_with_reservation(method: str, url: str, token: str) -> tuple[object, dict[str, str]]:
+            if "/issues/603/comments" in url:
+                return (
+                    [
+                        {
+                            "body": "保留草稿，等我补充完再送审。",
+                            "created_at": _iso(NOW - timedelta(minutes=2)),
+                            "user": {"login": "contributor1", "type": "User"},
+                        }
+                    ],
+                    {},
+                )
+            if "/pulls/603/reviews" in url:
+                return ([], {})
+            raise AssertionError(f"unexpected REST call {method} {url}")
+
+        with (
+            patch.object(nudge, "_gh_graphql", return_value=self._gql_live_pr(truncated)),
+            patch.object(nudge, "_gh_request", side_effect=rest_with_reservation),
+        ):
+            decision = nudge.confirm_live_draft_nudge(nudge.DEFAULT_REPO, 603, head, "tok", now=NOW)
+        self.assertEqual(decision.action, "skip")
+        self.assertEqual(decision.reason, "opt_out")
+
+        with (
+            patch.object(nudge, "_gh_graphql", return_value=self._gql_live_pr(truncated)),
+            patch.object(nudge, "_gh_request", side_effect=RuntimeError("offline")),
+        ):
+            decision = nudge.confirm_live_draft_nudge(nudge.DEFAULT_REPO, 603, head, "tok", now=NOW)
+        self.assertEqual(decision.action, "skip")
+        self.assertEqual(decision.reason, "incomplete_history")
 
     def test_cli_json_output_and_flag_validation(self) -> None:
         sample = _make_pr(777, hours_ago=5.0, ci_state="SUCCESS")
