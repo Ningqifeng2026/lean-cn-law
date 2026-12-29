@@ -211,6 +211,33 @@ theorem standards_concretization_candidate_not_current :
     standardsConcretizationCandidate.isCurrent = false :=
   unverified_not_in_current _ standards_concretization_candidate_unverified
 
+/-- 组合模型登记的元组即公开的特别类别优先候选与具体化指引候选，位置不可互换。 -/
+theorem standards_reading_candidates_expected :
+    standardsReadingCandidates.expected =
+      (standardsSpecialPriorityCandidate, standardsConcretizationCandidate) := rfl
+
+theorem standards_reading_candidates_fst :
+    standardsReadingCandidates.expected.1 = standardsSpecialPriorityCandidate := rfl
+
+theorem standards_reading_candidates_snd :
+    standardsReadingCandidates.expected.2 = standardsConcretizationCandidate := rfl
+
+/-- 特别类别优先候选的 `holds` 与 `standards` 第一分量相连。 -/
+theorem standards_special_priority_candidate_holds_iff (f : StandardFacts) :
+    standardsSpecialPriorityCandidate.holds f ↔ (standards.expected f).1 = .established := by
+  rfl
+
+/-- 具体化指引候选的 `holds` 与 `standardsConcretization` 第一分量相连。 -/
+theorem standards_concretization_candidate_holds_iff (f : StandardFacts) :
+    standardsConcretizationCandidate.holds f ↔ (standardsConcretization.expected f).1 = .established := by
+  rfl
+
+theorem standards_special_priority_candidate_effective_date :
+    standardsSpecialPriorityCandidate.basis.effectiveDate = some 20100104 := by decide
+
+theorem standards_concretization_candidate_effective_date :
+    standardsConcretizationCandidate.basis.effectiveDate = some 20100104 := by decide
+
 /-- 分歧见证：变更撤回与无规定标准均成立、事项属第十二条第（二）项时，
 特别类别优先读法否定一般实际损失口径，具体化指引读法肯定该口径。 -/
 example : (standards.expected ⟨.established, .established, .established⟩).1 = .negated ∧
