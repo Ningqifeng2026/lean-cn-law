@@ -515,3 +515,34 @@ class Phase3HeadingProjectionTests(unittest.TestCase):
             base_md, current_md, "<h3>已有小节</h3><h3>已有小节</h3>"
         )
         self.assertEqual(errors, [])
+
+    def test_heading_level_change_after_marker_is_not_double_counted(self):
+        base_md = "<!-- phase:v0.3 -->\n\n### 已有三级小节\n\n正文\n"
+        current_md = "<!-- phase:v0.3 -->\n\n#### 已有三级小节\n\n正文\n"
+        errors = self._projection_errors(base_md, current_md, "<h4>已有三级小节</h4>")
+        self.assertEqual(errors, [])
+
+    def test_heading_inline_markup_change_after_marker_is_not_double_counted(self):
+        base_md = "<!-- phase:v0.3 -->\n\n### 已有三级小节\n\n正文\n"
+        current_md = "<!-- phase:v0.3 -->\n\n### **已有三级小节**\n\n正文\n"
+        errors = self._projection_errors(base_md, current_md, "<h4>已有三级小节</h4>")
+        self.assertEqual(errors, [])
+
+    def test_heading_moved_into_section_cannot_cover_new_heading_before_marker(self):
+        base_md = "### 已有三级小节\n\n<!-- phase:v0.3 -->\n\n## 已有小节\n\n正文\n"
+        current_md = (
+            "### [已有三级小节](https://example.org/review/phase3-new)\n\n<!-- phase:v0.3 -->\n\n"
+            "### 已有三级小节\n\n## 已有小节\n\n正文\n"
+        )
+        errors = self._projection_errors(
+            base_md, current_md, "<h3>已有小节</h3><h4>已有三级小节</h4>"
+        )
+        self.assertEqual(len(errors), 1)
+        self.assertIn("[已有三级小节]", errors[0])
+
+    def test_replaced_heading_in_section_still_requires_its_own_rendered_instance(self):
+        base_md = "<!-- phase:v0.3 -->\n\n### 已有三级小节\n\n正文\n"
+        current_md = "<!-- phase:v0.3 -->\n\n### 已有三级小节\n\n正文\n\n#### 已有三级小节\n\n补充\n"
+        errors = self._projection_errors(base_md, current_md, "<h4>已有三级小节</h4>")
+        self.assertEqual(len(errors), 1)
+        self.assertIn("已有三级小节", errors[0])

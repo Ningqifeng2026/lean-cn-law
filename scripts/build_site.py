@@ -2607,6 +2607,18 @@ def _phase3_rendered_heading(level: int, title: str, path: Path, lang: str) -> t
     )
 
 
+def _phase3_section_markdown(md: str) -> str:
+    """Return the markdown that renders inside the target section (the part after the phase marker).
+
+    A document without the phase marker is treated as wholly inside the target section, matching the
+    fixtures and the pre-split layout; ``split_by_phase`` would otherwise report an empty section.
+    """
+    marker = "<!-- phase:v0.3 -->"
+    if marker not in md:
+        return md
+    return split_by_phase(md, marker)[1]
+
+
 def check_phase3_heading_projection(root: Path, base: str | None, pages: dict[str, str]) -> list[str]:
     """Require every heading added to the Phase-3 research docs to render inside the matching anchor section.
 
@@ -2614,9 +2626,14 @@ def check_phase3_heading_projection(root: Path, base: str | None, pages: dict[st
     the base snapshot. Rendering the page in memory here still proves that each new subsection heading
     lands inside ``#findings`` or ``#amendments``, making that snapshot lag machine-visible.
 
-    Counts are occurrence-sensitive: a heading repeated before and after the phase marker counts as two
-    added instances, and the target section must render at least the base section count plus the number
-    of added instances for that rendered heading (level + plain text).
+    Counts are occurrence-sensitive and follow the markdown structure rather than rendered keys:
+
+    1. Every instance added to the document (by original level and title) must also be a net addition
+       of the target section (the part after the phase marker). A heading added before the marker, or
+       an old heading moved into the section to cover one, is reported.
+    2. For headings added or rewritten inside the section (including a level or inline-markup change),
+       the rendered HTML must contain at least as many headings for that rendered (level, plain text)
+       as the current section markdown produces; replacing an existing heading is not double counted.
     """
     if base is None:
         return []
@@ -2631,32 +2648,41 @@ def check_phase3_heading_projection(root: Path, base: str | None, pages: dict[st
             errors.append(str(exc))
             continue
         previous_md = previous or ""
-        added = Counter(_markdown_headings(path.read_text(encoding="utf-8"))) - Counter(
-            _markdown_headings(previous_md)
-        )
+        current_md = path.read_text(encoding="utf-8")
+        added = Counter(_markdown_headings(current_md)) - Counter(_markdown_headings(previous_md))
         if not added:
             continue
         section = _phase3_section(pages.get(lang, ""), anchor)
         if not section:
             errors.append(f"Cannot find section #{anchor} in the rendered phase-3 page for {rel}")
             continue
+        current_section = _markdown_headings(_phase3_section_markdown(current_md))
+        section_added = Counter(current_section) - Counter(
+            _markdown_headings(_phase3_section_markdown(previous_md))
+        )
+        misplaced = [
+            title
+            for (level, title), count in sorted(added.items())
+            if section_added.get((level, title), 0) < count
+        ]
+        if misplaced:
+            for title in misplaced:
+                errors.append(
+                    f"New heading in {rel} does not reach phase-3.html section #{anchor}: {title}"
+                )
+            continue
         rendered = Counter(
             (int(level), _plain_heading_text(inner))
             for level, inner in re.findall(r"<h([234])[^>]*>(.*?)</h\1>", section, flags=re.S)
         )
-        _, base_section_md = split_by_phase(previous_md, "<!-- phase:v0.3 -->")
-        base_section = Counter(
-            _phase3_rendered_heading(level, title, path, lang)
-            for level, title in _markdown_headings(base_section_md)
+        expected = Counter(
+            _phase3_rendered_heading(level, title, path, lang) for level, title in current_section
         )
-        required: Counter[tuple[int, str]] = Counter()
-        labels: dict[tuple[int, str], str] = {}
-        for (level, title), count in added.items():
-            key = _phase3_rendered_heading(level, title, path, lang)
-            required[key] += count
-            labels.setdefault(key, title)
-        for key, title in labels.items():
-            if rendered.get(key, 0) < required[key] + base_section.get(key, 0):
+        affected: dict[tuple[int, str], str] = {}
+        for level, title in section_added:
+            affected.setdefault(_phase3_rendered_heading(level, title, path, lang), title)
+        for key, title in affected.items():
+            if rendered.get(key, 0) < expected.get(key, 0):
                 errors.append(
                     f"New heading in {rel} does not reach phase-3.html section #{anchor}: {title}"
                 )
