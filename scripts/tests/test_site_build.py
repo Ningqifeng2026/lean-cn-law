@@ -456,3 +456,62 @@ class Phase3HeadingProjectionTests(unittest.TestCase):
                 build_site.check_phase3_heading_projection(root, None, {"zh": "<p>stale</p>"}),
                 [],
             )
+
+    def _projection_errors(self, base_md: str, current_md: str, findings_html: str) -> list[str]:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "docs").mkdir()
+            (root / "docs" / "findings-for-public.md").write_text(current_md, encoding="utf-8")
+            with patch.object(build_site, "read_base_file", return_value=base_md):
+                return build_site.check_phase3_heading_projection(
+                    root, "base", self._pages(findings_html)
+                )
+
+    def test_same_name_heading_before_and_after_marker_counts_as_two_instances(self):
+        base_md = "<!-- phase:v0.3 -->\n\n## 已有小节\n\n正文\n"
+        current_md = (
+            "## 新专题\n\n早期草稿\n\n<!-- phase:v0.3 -->\n\n## 已有小节\n\n正文\n\n## 新专题\n\n正文\n"
+        )
+        errors = self._projection_errors(base_md, current_md, "<h3>已有小节</h3><h3>新专题</h3>")
+        self.assertEqual(len(errors), 1)
+        self.assertIn("新专题", errors[0])
+
+    def test_duplicate_heading_before_marker_does_not_satisfy_added_instance(self):
+        base_md = "<!-- phase:v0.3 -->\n\n## 已有小节\n\n正文\n"
+        current_md = "## 已有小节\n\n草稿\n\n<!-- phase:v0.3 -->\n\n## 已有小节\n\n正文\n"
+        errors = self._projection_errors(base_md, current_md, "<h3>已有小节</h3>")
+        self.assertEqual(len(errors), 1)
+        self.assertIn("已有小节", errors[0])
+
+    def test_heading_before_marker_at_other_level_does_not_satisfy_added_instance(self):
+        base_md = "<!-- phase:v0.3 -->\n\n## 已有小节\n\n正文\n"
+        current_md = "### 已有小节\n\n草稿\n\n<!-- phase:v0.3 -->\n\n## 已有小节\n\n正文\n"
+        errors = self._projection_errors(base_md, current_md, "<h3>已有小节</h3>")
+        self.assertEqual(len(errors), 1)
+        self.assertIn("已有小节", errors[0])
+
+    def test_heading_colliding_with_section_label_does_not_satisfy_added_instance(self):
+        base_md = "<!-- phase:v0.3 -->\n\n## 已有小节\n\n正文\n"
+        current_md = "## 研究发现与复核\n\n草稿\n\n<!-- phase:v0.3 -->\n\n## 已有小节\n\n正文\n"
+        errors = self._projection_errors(base_md, current_md, "<h3>已有小节</h3>")
+        self.assertEqual(len(errors), 1)
+        self.assertIn("研究发现与复核", errors[0])
+
+    def test_inline_markup_heading_with_same_plain_text_still_needs_its_own_instance(self):
+        base_md = "<!-- phase:v0.3 -->\n\n## 已有小节 `foo`\n\n正文\n"
+        current_md = (
+            "### 已有小节 foo\n\n草稿\n\n<!-- phase:v0.3 -->\n\n## 已有小节 `foo`\n\n正文\n"
+        )
+        errors = self._projection_errors(
+            base_md, current_md, "<h3>已有小节 <code>foo</code></h3>"
+        )
+        self.assertEqual(len(errors), 1)
+        self.assertIn("已有小节 foo", errors[0])
+
+    def test_repeated_heading_after_marker_passes_when_section_renders_both_instances(self):
+        base_md = "<!-- phase:v0.3 -->\n\n## 已有小节\n\n正文\n"
+        current_md = "<!-- phase:v0.3 -->\n\n## 已有小节\n\n正文\n\n## 已有小节\n\n补充\n"
+        errors = self._projection_errors(
+            base_md, current_md, "<h3>已有小节</h3><h3>已有小节</h3>"
+        )
+        self.assertEqual(errors, [])

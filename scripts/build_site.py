@@ -2599,12 +2599,24 @@ def _plain_heading_text(fragment: str) -> str:
     return html.unescape(re.sub(r"<[^>]+>", "", fragment)).strip()
 
 
+def _phase3_rendered_heading(level: int, title: str, path: Path, lang: str) -> tuple[int, str]:
+    """Return the (level, plain text) a markdown heading becomes inside phase-3.html."""
+    return (
+        min(4, level + 1),
+        _plain_heading_text(render_inline(title, path, lang, in_research_page=True)),
+    )
+
+
 def check_phase3_heading_projection(root: Path, base: str | None, pages: dict[str, str]) -> list[str]:
-    """Require headings added to the Phase-3 research docs to render inside the matching anchor section.
+    """Require every heading added to the Phase-3 research docs to render inside the matching anchor section.
 
     ``site/{,en/}research/phase-3.html`` is a volatile page regenerated after merge, so a topic PR keeps
     the base snapshot. Rendering the page in memory here still proves that each new subsection heading
     lands inside ``#findings`` or ``#amendments``, making that snapshot lag machine-visible.
+
+    Counts are occurrence-sensitive: a heading repeated before and after the phase marker counts as two
+    added instances, and the target section must render at least the base section count plus the number
+    of added instances for that rendered heading (level + plain text).
     """
     if base is None:
         return []
@@ -2618,22 +2630,33 @@ def check_phase3_heading_projection(root: Path, base: str | None, pages: dict[st
         except TopicBaseError as exc:
             errors.append(str(exc))
             continue
-        current = _markdown_headings(path.read_text(encoding="utf-8"))
-        known = set(_markdown_headings(previous or ""))
-        added = [title for level, title in current if (level, title) not in known]
+        previous_md = previous or ""
+        added = Counter(_markdown_headings(path.read_text(encoding="utf-8"))) - Counter(
+            _markdown_headings(previous_md)
+        )
         if not added:
             continue
         section = _phase3_section(pages.get(lang, ""), anchor)
         if not section:
             errors.append(f"Cannot find section #{anchor} in the rendered phase-3 page for {rel}")
             continue
-        rendered = {
-            _plain_heading_text(inner)
-            for inner in re.findall(r"<h[234][^>]*>(.*?)</h[234]>", section, flags=re.S)
-        }
-        for title in added:
-            expected = _plain_heading_text(render_inline(title, path, lang, in_research_page=True))
-            if expected not in rendered:
+        rendered = Counter(
+            (int(level), _plain_heading_text(inner))
+            for level, inner in re.findall(r"<h([234])[^>]*>(.*?)</h\1>", section, flags=re.S)
+        )
+        _, base_section_md = split_by_phase(previous_md, "<!-- phase:v0.3 -->")
+        base_section = Counter(
+            _phase3_rendered_heading(level, title, path, lang)
+            for level, title in _markdown_headings(base_section_md)
+        )
+        required: Counter[tuple[int, str]] = Counter()
+        labels: dict[tuple[int, str], str] = {}
+        for (level, title), count in added.items():
+            key = _phase3_rendered_heading(level, title, path, lang)
+            required[key] += count
+            labels.setdefault(key, title)
+        for key, title in labels.items():
+            if rendered.get(key, 0) < required[key] + base_section.get(key, 0):
                 errors.append(
                     f"New heading in {rel} does not reach phase-3.html section #{anchor}: {title}"
                 )
