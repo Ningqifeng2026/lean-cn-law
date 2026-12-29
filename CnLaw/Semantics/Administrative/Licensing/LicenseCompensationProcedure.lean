@@ -247,4 +247,104 @@ example : (standards.expected ⟨.established, .established, .established⟩).1 
 example : (standards.expected ⟨.established, .established, .undetermined⟩).1 = .undetermined ∧
     (standardsConcretization.expected ⟨.established, .established, .undetermined⟩).1 = .established := by decide
 
+/-! ## 第十四条相邻分支：机关未经申请依职权主动作出补偿决定或主动拒绝补偿时的救济路径 -/
+
+/-- 第十四条救济路径的统一事实输入：在申请后两条路径的输入之外，增加机关未经申请
+依职权主动作出补偿决定、主动拒绝补偿两项事实。 -/
+@[legal_model] structure RemedyFacts where
+  changedUnderArt8 : FactStatus
+  onlyCompensation : FactStatus
+  applied : FactStatus
+  noReplyInPeriod : FactStatus
+  decision : FactStatus
+  exOfficioDecision : FactStatus
+  exOfficioRefusal : FactStatus
+  dissatisfied : FactStatus
+
+/-- 第十四条四条救济路径：申请后不答复、申请后对补偿决定不服两条路径，与机关未经申请
+依职权主动作出补偿决定、主动拒绝补偿两条路径；申请与未申请互斥，四路径不互相覆盖。 -/
+@[legal_model] def remedyBranches : LegalModel (RemedyFacts → FactStatus × FactStatus × FactStatus × FactStatus × FactStatus) :=
+  ⟨{ source := procedure.reading.source
+     methods := [.literal, .systematic]
+     conclusion := "申请后两条路径以已申请为条件；机关未经申请依职权主动作出补偿决定或主动拒绝补偿时，相对人不服的依职权路径以未经申请为条件；同一输入至多一条救济路径成立。"
+     scopeNote := "依职权路径为体系解释分支，先申请要求仅约束相对人仅主张补偿的申请路径；受案范围、起诉期限等其他起诉条件另行核定。"
+     supporting := procedure.reading.supporting
+     externalFacts := ["变更撤回、请求、申请、期限内不答复、决定、依职权决定或拒绝及不服由外部核定。"] },
+   fun f =>
+     let scope := f.changedUnderArt8.and f.onlyCompensation
+     (scope,
+       scope.and (f.applied.and f.noReplyInPeriod),
+       scope.and (f.applied.and (f.decision.and f.dissatisfied)),
+       scope.and (f.applied.not.and (f.exOfficioDecision.and f.dissatisfied)),
+       scope.and (f.applied.not.and (f.exOfficioRefusal.and f.dissatisfied)))⟩
+
+theorem remedy_branches_components (f : RemedyFacts) :
+    ((remedyBranches.expected f).1 = .established ↔ f.changedUnderArt8 = .established ∧ f.onlyCompensation = .established) ∧
+    ((remedyBranches.expected f).2.1 = .established ↔ f.changedUnderArt8 = .established ∧ f.onlyCompensation = .established ∧ f.applied = .established ∧ f.noReplyInPeriod = .established) ∧
+    ((remedyBranches.expected f).2.2.1 = .established ↔ f.changedUnderArt8 = .established ∧ f.onlyCompensation = .established ∧ f.applied = .established ∧ f.decision = .established ∧ f.dissatisfied = .established) ∧
+    ((remedyBranches.expected f).2.2.2.1 = .established ↔ f.changedUnderArt8 = .established ∧ f.onlyCompensation = .established ∧ f.applied = .negated ∧ f.exOfficioDecision = .established ∧ f.dissatisfied = .established) ∧
+    ((remedyBranches.expected f).2.2.2.2 = .established ↔ f.changedUnderArt8 = .established ∧ f.onlyCompensation = .established ∧ f.applied = .negated ∧ f.exOfficioRefusal = .established ∧ f.dissatisfied = .established) := by
+  simp only [remedyBranches, FactStatus.and_eq_established_iff, FactStatus.not_eq_established_iff,
+    and_assoc, iff_self, true_and]
+
+theorem remedy_branches_negated (f : RemedyFacts) :
+    ((remedyBranches.expected f).2.1 = .negated ↔ f.changedUnderArt8 = .negated ∨ f.onlyCompensation = .negated ∨ f.applied = .negated ∨ f.noReplyInPeriod = .negated) ∧
+    ((remedyBranches.expected f).2.2.1 = .negated ↔ f.changedUnderArt8 = .negated ∨ f.onlyCompensation = .negated ∨ f.applied = .negated ∨ f.decision = .negated ∨ f.dissatisfied = .negated) ∧
+    ((remedyBranches.expected f).2.2.2.1 = .negated ↔ f.changedUnderArt8 = .negated ∨ f.onlyCompensation = .negated ∨ f.applied = .established ∨ f.exOfficioDecision = .negated ∨ f.dissatisfied = .negated) ∧
+    ((remedyBranches.expected f).2.2.2.2 = .negated ↔ f.changedUnderArt8 = .negated ∨ f.onlyCompensation = .negated ∨ f.applied = .established ∨ f.exOfficioRefusal = .negated ∨ f.dissatisfied = .negated) := by
+  simp only [remedyBranches, FactStatus.and_eq_negated_iff, FactStatus.not_eq_negated_iff,
+    or_assoc, iff_self, true_and]
+
+/-- 依职权主动决定路径成立时，第十四条申请后两条路径均被否定。 -/
+theorem ex_officio_decision_excludes_application_paths (f : RemedyFacts)
+    (h : (remedyBranches.expected f).2.2.2.1 = .established) :
+    (remedyBranches.expected f).2.1 = .negated ∧ (remedyBranches.expected f).2.2.1 = .negated := by
+  have ha : f.applied = .negated := ((remedy_branches_components f).2.2.2.1.mp h).2.2.1
+  simp [remedyBranches, ha, FactStatus.negated_and, FactStatus.and_negated]
+
+/-- 依职权主动拒绝补偿路径成立时，第十四条申请后两条路径均被否定。 -/
+theorem ex_officio_refusal_excludes_application_paths (f : RemedyFacts)
+    (h : (remedyBranches.expected f).2.2.2.2 = .established) :
+    (remedyBranches.expected f).2.1 = .negated ∧ (remedyBranches.expected f).2.2.1 = .negated := by
+  have ha : f.applied = .negated := ((remedy_branches_components f).2.2.2.2.mp h).2.2.1
+  simp [remedyBranches, ha, FactStatus.negated_and, FactStatus.and_negated]
+
+/-- 第十四条申请后任一路径成立时，两条依职权路径均被否定。 -/
+theorem application_paths_exclude_ex_officio (f : RemedyFacts)
+    (h : (remedyBranches.expected f).2.1 = .established ∨ (remedyBranches.expected f).2.2.1 = .established) :
+    (remedyBranches.expected f).2.2.2.1 = .negated ∧ (remedyBranches.expected f).2.2.2.2 = .negated := by
+  have ha : f.applied = .established := by
+    rcases h with h | h
+    · exact ((remedy_branches_components f).2.1.mp h).2.2.1
+    · exact ((remedy_branches_components f).2.2.1.mp h).2.2.1
+  have hnot : FactStatus.established.not = .negated := rfl
+  simp [remedyBranches, ha, hnot, FactStatus.negated_and, FactStatus.and_negated]
+
+/-- 申请状态待核时，四条救济路径均不成立。 -/
+theorem remedy_branches_none_established_of_application_undetermined (f : RemedyFacts)
+    (h : f.applied = .undetermined) :
+    (remedyBranches.expected f).2.1 ≠ .established ∧
+    (remedyBranches.expected f).2.2.1 ≠ .established ∧
+    (remedyBranches.expected f).2.2.2.1 ≠ .established ∧
+    (remedyBranches.expected f).2.2.2.2 ≠ .established := by
+  refine ⟨?_, ?_, ?_, ?_⟩
+  · intro he; have hc := ((remedy_branches_components f).2.1.mp he).2.2.1; rw [h] at hc; exact absurd hc (by decide)
+  · intro he; have hc := ((remedy_branches_components f).2.2.1.mp he).2.2.1; rw [h] at hc; exact absurd hc (by decide)
+  · intro he; have hc := ((remedy_branches_components f).2.2.2.1.mp he).2.2.1; rw [h] at hc; exact absurd hc (by decide)
+  · intro he; have hc := ((remedy_branches_components f).2.2.2.2.mp he).2.2.1; rw [h] at hc; exact absurd hc (by decide)
+
+/-- 见证：未申请、机关依职权主动作出补偿决定、相对人不服时，依职权决定路径成立，
+第十四条申请后两条路径及主动拒绝路径均被否定。 -/
+example : (remedyBranches.expected ⟨.established, .established, .negated, .undetermined, .undetermined, .established, .negated, .established⟩).2.1 = .negated ∧
+    (remedyBranches.expected ⟨.established, .established, .negated, .undetermined, .undetermined, .established, .negated, .established⟩).2.2.1 = .negated ∧
+    (remedyBranches.expected ⟨.established, .established, .negated, .undetermined, .undetermined, .established, .negated, .established⟩).2.2.2.1 = .established ∧
+    (remedyBranches.expected ⟨.established, .established, .negated, .undetermined, .undetermined, .established, .negated, .established⟩).2.2.2.2 = .negated := by decide
+
+/-- 见证：未申请、机关依职权主动拒绝补偿、相对人不服时，依职权拒绝路径成立，
+第十四条申请后两条路径及主动决定路径均被否定。 -/
+example : (remedyBranches.expected ⟨.established, .established, .negated, .undetermined, .undetermined, .negated, .established, .established⟩).2.1 = .negated ∧
+    (remedyBranches.expected ⟨.established, .established, .negated, .undetermined, .undetermined, .negated, .established, .established⟩).2.2.1 = .negated ∧
+    (remedyBranches.expected ⟨.established, .established, .negated, .undetermined, .undetermined, .negated, .established, .established⟩).2.2.2.1 = .negated ∧
+    (remedyBranches.expected ⟨.established, .established, .negated, .undetermined, .undetermined, .negated, .established, .established⟩).2.2.2.2 = .established := by decide
+
 end CnLaw.Semantics.Administrative.Licensing.LicenseCompensationProcedure
