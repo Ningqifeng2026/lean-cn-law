@@ -189,7 +189,7 @@ theorem standards_readings_diverge_iff (f : StandardFacts) :
   rcases f with ⟨c, n, t⟩
   cases c <;> cases n <;> cases t <;> decide
 
-/-- 两读法在事项类别被否定时输出恒同：一般实际损失口径在两读法下均成立。 -/
+/-- 两读法在事项类别被否定时输出恒同：两读法第一分量同为变更撤回与无规定标准的合取。 -/
 theorem standards_readings_agree_of_item2_negated (f : StandardFacts) (h : f.art12Item2 = .negated) :
     standards.expected f = standardsConcretization.expected f := by
   rcases f with ⟨c, n, t⟩
